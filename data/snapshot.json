@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:12:02+00:00",
+  "generatedAt": "2026-11-29T05:23:27+00:00",
   "accountCount": 146,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -2827,8 +2827,8 @@
       "comment": ":3",
       "joinDate": "2026-09-19T23:22:47",
       "originalJoinDate": "2026-09-19T23:22:47",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-11-29T00:23:06",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4521,8 +4521,8 @@
       "comment": "+ tank/dps + mjs/mdwp/msod/msh",
       "joinDate": "2026-06-26T17:34:22",
       "originalJoinDate": "2026-06-26T17:34:22",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-11-29T00:16:49",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4563,7 +4563,7 @@
       "comment": "",
       "joinDate": "2026-09-22T17:52:45",
       "originalJoinDate": "2026-09-22T17:52:45",
-      "lastOnline": "2026-11-28T22:37:17",
+      "lastOnline": "2026-11-29T00:21:05",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -11337,6 +11337,15 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-11-29T00:22:41",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 10000000
+    },
     {
       "date": "2026-11-28T23:54:39",
       "player": "Elanor",
