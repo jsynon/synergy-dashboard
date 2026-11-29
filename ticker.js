@@ -146,12 +146,17 @@
         return moves;
       };
       const bank = snapshot.bankEvents || [];
-      // The guild leader's deposits stock the bank with donated
-      // funds, so his account is left out of the bank rankings
-      // here, just as on the Achievements boards.
-      const deposits = bank.filter(
-        (event) => event.action === "deposit" && String(event.account || "").trim().toLowerCase() !== "@zorlonix"
-      );
+      // The guild leader's bank record starts over on this date,
+      // here as on the Achievements boards: before it, his deposits
+      // stocked the bank with a departed member's donated items, so
+      // only his bank events from this date onward are ranked.
+      const LEADER_BANK_START = new Date(2026, 10, 29).getTime();
+      const bankBoardCounts = (event) => {
+        if (String(event.account || "").trim().toLowerCase() !== "@zorlonix") return true;
+        const when = tickerDate(event.date);
+        return when ? when.getTime() >= LEADER_BANK_START : false;
+      };
+      const deposits = bank.filter((event) => event.action === "deposit" && bankBoardCounts(event));
       const moveDeposits = bankMoveDeposits(bank);
       const countedDeposits = deposits.filter((event) => !moveDeposits.has(event));
       const totalsByAccount = (events, measure) => {
@@ -170,7 +175,7 @@
       // so the weekly figure is the week's change in net gold.
       const goldNet = new Map();
       bank
-        .filter((event) => event.item === "Copper" && String(event.account || "").trim().toLowerCase() !== "@zorlonix")
+        .filter((event) => event.item === "Copper" && bankBoardCounts(event))
         .map((event) => [event, tickerDate(event.date)])
         .filter((pair) => pair[1])
         .sort((a, b) => a[1] - b[1])
@@ -188,7 +193,7 @@
         const totals = new Map();
         bank.forEach((event) => {
           if (event.item !== "Copper" || event.action !== "deposit") return;
-          if (String(event.account || "").trim().toLowerCase() === "@zorlonix") return;
+          if (!bankBoardCounts(event)) return;
           if (weekOnly && !inWeek(event.date)) return;
           const entry = goldNet.get(event.account);
           if (entry && !totals.has(event.account)) totals.set(event.account, valueOf(entry));

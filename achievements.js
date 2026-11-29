@@ -160,6 +160,17 @@ function bankMoveDeposits(events) {
   return moves;
 }
 
+// The guild leader's bank record starts over on this date: before
+// it, his deposits stocked the bank with a departed member's
+// donated items, so only his bank events from this date onward
+// compete on the bank boards.
+const LEADER_BANK_START = new Date(2026, 10, 29);
+function bankBoardCounts(event) {
+  if (String(event.account || "").trim().toLowerCase() !== "@zorlonix") return true;
+  const when = parseDate(event.date);
+  return when ? when >= LEADER_BANK_START : false;
+}
+
 function buildBenefactor(snapshot) {
   const moves = bankMoveDeposits(snapshot.bankEvents || []);
   const depositsByAccount = new Map();
@@ -168,9 +179,7 @@ function buildBenefactor(snapshot) {
     if (moves.has(event)) continue;
     const key = String(event.account || "").trim().toLowerCase();
     if (!key) continue;
-    // The guild leader stocks the bank with donated funds, so his
-    // account does not compete on the bank boards.
-    if (key === "@zorlonix") continue;
+    if (!bankBoardCounts(event)) continue;
     if (!depositsByAccount.has(key)) {
       depositsByAccount.set(key, { account: event.account, count: 0, players: new Map(), first: null });
     }
@@ -218,7 +227,7 @@ function buildHighRoller(snapshot) {
     if (String(event.item || "").trim().toLowerCase() !== "copper") continue;
     const key = String(event.account || "").trim().toLowerCase();
     if (!key) continue;
-    if (key === "@zorlonix") continue;
+    if (!bankBoardCounts(event)) continue;
     const amount = Number(event.amount) || 0;
     if (amount <= 0) continue;
     if (!totalsByAccount.has(key)) {
