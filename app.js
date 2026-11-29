@@ -171,7 +171,8 @@
       const currentRank=rankNames[account.rankOrder]||'Rank '+account.rankOrder;
       const nextRankName=rankNames[nextRank]||'Rank '+nextRank;
       const stateLabel=account.eligibleDate<=now?'Eligible now':'Eligible '+formatDate(account.eligibleDate);
-      const lastOnlineLabel=(account.onlineNow||isSameCalendarDay(account.lastOnline,now))?'Today':account.lastOnline?formatDate(account.lastOnline):'—';
+      const lastOnlineDate=account.onlineNow&&state.generatedAt&&(!account.lastOnline||state.generatedAt>account.lastOnline)?state.generatedAt:account.lastOnline;
+      const lastOnlineLabel=lastOnlineDate?(isSameCalendarDay(lastOnlineDate,now)?'Today':formatDate(lastOnlineDate)):'—';
       const accountLink='<a href="#roster" class="promotion-account-link" data-account-query="'+escapeHtml(account.account)+'">'+escapeHtml(account.account)+'</a>';
       if(query){
         const characterDetails=account.characters.map(character=>'<span class="promotion-character"><b>'+escapeHtml(character.name)+'</b><small>'+escapeHtml(character.class)+' · '+escapeHtml(character.rank)+'</small></span>').join('');
