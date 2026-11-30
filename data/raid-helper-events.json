@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T22:30:15.450Z",
+  "generatedAt": "2026-11-30T08:54:35.096Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3336,
-  "postsFound": 133,
+  "messagesScanned": 3437,
+  "postsFound": 134,
   "unparsedPosts": 4,
   "botAuthors": [
     "Raid-Helper (579155972115660803)"
@@ -61,8 +61,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b0dc015&is=6b0c6e95&hm=db142e8961f43dbf7015744768062f27f263c5cf971f832f4f68d669b9e01d61&",
-            "proxy_url": "https://media.discordapp.net/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b0dc015&is=6b0c6e95&hm=db142e8961f43dbf7015744768062f27f263c5cf971f832f4f68d669b9e01d61&",
+            "url": "https://cdn.discordapp.com/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b0e68d5&is=6b0d1755&hm=b7667c8fde01e8ce585c82664d2a9dfa16d19537317b33e83dbc11540c505a8f&",
+            "proxy_url": "https://media.discordapp.net/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b0e68d5&is=6b0d1755&hm=b7667c8fde01e8ce585c82664d2a9dfa16d19537317b33e83dbc11540c505a8f&",
             "width": 1163,
             "height": 522,
             "content_type": "image/jpeg",
@@ -197,6 +197,178 @@
       ]
     },
     {
+      "id": "1576740171129426062",
+      "channel": "🔥│𝙳𝚎𝚟𝚘𝚞𝚛𝚎𝚛𝚜-𝙿𝚒𝚝",
+      "content": "",
+      "embeds": [
+        {
+          "type": "rich",
+          "description": "**<:A:675573195029479424> <:D:675573194890936341> <:P:675573195797037057> <:empty:592384590375550976> <:T:675573195436326923> <:R:675573195859820555> <:A:675573195029479424> <:I:675573195008507916> <:N:675573195796906005> <:I:675573195008507916> <:N:675573195796906005> <:G:675573195553636352> **\n\nMonday, the Pit. Still training, still learning him, still a good time. Sign up below.",
+          "color": 7419530,
+          "fields": [
+            {
+              "name": "‎",
+              "value": "<:LeaderX:1124529969926779050> Elanor\n<:DateX:1124529967611523272> __<t:1796065200:D>__",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:SignUpsX:1124529971428339752> **1**\n<:TimeX:1124529972883767398> __<t:1796065200:t>__",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1796065200:R>__",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `1` **Elanor**",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "-# **[Web View](https://raid-helper.xyz/event/1576740171129426062)** | **[Comp](https://raid-helper.xyz/raidplan/1576740171129426062)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20261130T190000Z%2F20261130T190000Z&text=ADP%20Training)** | [Premium](https://raid-helper.xyz/premium/)",
+              "inline": false
+            }
+          ],
+          "image": {
+            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1576740154066862253/da6d5ac7-4cb7-4f2b-8701-999528e19d32.png?ex=6b0e0533&is=6b0cb3b3&hm=e211c9cba0463e8aac8c207fe7f3c58df274fcedd43dff333cfd9fe017838e63&",
+            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1576740154066862253/da6d5ac7-4cb7-4f2b-8701-999528e19d32.png?ex=6b0e0533&is=6b0cb3b3&hm=e211c9cba0463e8aac8c207fe7f3c58df274fcedd43dff333cfd9fe017838e63&",
+            "width": 2016,
+            "height": 1152,
+            "content_type": "image/png",
+            "placeholder": "0EgGFIQJZZiNgoaEiYiokIYKeA==",
+            "placeholder_version": 1,
+            "flags": 0
+          }
+        }
+      ],
+      "components": [
+        {
+          "type": 1,
+          "id": 1,
+          "components": [
+            {
+              "type": 2,
+              "id": 2,
+              "custom_id": "event-878310168289505301-1",
+              "style": 1,
+              "label": "Tank",
+              "emoji": {
+                "id": "878310168289505301",
+                "name": "Tank"
+              }
+            },
+            {
+              "type": 2,
+              "id": 3,
+              "custom_id": "event-734439523328720913-2",
+              "style": 1,
+              "label": "Melee",
+              "emoji": {
+                "id": "734439523328720913",
+                "name": "Melee"
+              }
+            },
+            {
+              "type": 2,
+              "id": 4,
+              "custom_id": "event-592446395596931072-3",
+              "style": 1,
+              "label": "Ranged",
+              "emoji": {
+                "id": "592446395596931072",
+                "name": "Ranged"
+              }
+            },
+            {
+              "type": 2,
+              "id": 5,
+              "custom_id": "event-898011741735235645-4",
+              "style": 1,
+              "label": "Healer",
+              "emoji": {
+                "id": "898011741735235645",
+                "name": "Healer"
+              }
+            },
+            {
+              "type": 2,
+              "id": 6,
+              "custom_id": "event-878310168344035338-5",
+              "style": 1,
+              "label": "Support",
+              "emoji": {
+                "id": "878310168344035338",
+                "name": "Support"
+              }
+            }
+          ]
+        },
+        {
+          "type": 1,
+          "id": 7,
+          "components": [
+            {
+              "type": 2,
+              "id": 8,
+              "custom_id": "event-1551909915155767378-6",
+              "style": 2,
+              "label": "Bench",
+              "emoji": {
+                "id": "1551909915155767378",
+                "name": "Bench"
+              }
+            },
+            {
+              "type": 2,
+              "id": 9,
+              "custom_id": "event-1551909947820998698-7",
+              "style": 2,
+              "label": "Late",
+              "emoji": {
+                "id": "1551909947820998698",
+                "name": "Late"
+              }
+            },
+            {
+              "type": 2,
+              "id": 10,
+              "custom_id": "event-1551909992901378171-8",
+              "style": 2,
+              "label": "Tentative",
+              "emoji": {
+                "id": "1551909992901378171",
+                "name": "Tentative"
+              }
+            },
+            {
+              "type": 2,
+              "id": 11,
+              "custom_id": "event-1551910028926124052-9",
+              "style": 2,
+              "label": "Absence",
+              "emoji": {
+                "id": "1551910028926124052",
+                "name": "Absence"
+              }
+            },
+            {
+              "type": 2,
+              "id": 12,
+              "custom_id": "signupsettings-1576740171129426062",
+              "style": 2,
+              "emoji": {
+                "id": "1199145171707772949",
+                "name": "Settings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "1576033919155835014",
       "channel": "🔥│𝙳𝚎𝚟𝚘𝚞𝚛𝚎𝚛𝚜-𝙿𝚒𝚝",
       "content": "",
@@ -258,8 +430,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1576033904903586025/588a905c-9cd9-4391-8238-fc67887d018a.png?ex=6b0d6db4&is=6b0c1c34&hm=b6323dbf2d2dec284e15c874a33ad192cadc51fc376a0de0fe848ab2f4a36d37&",
-            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1576033904903586025/588a905c-9cd9-4391-8238-fc67887d018a.png?ex=6b0d6db4&is=6b0c1c34&hm=b6323dbf2d2dec284e15c874a33ad192cadc51fc376a0de0fe848ab2f4a36d37&",
+            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1576033904903586025/588a905c-9cd9-4391-8238-fc67887d018a.png?ex=6b0e1674&is=6b0cc4f4&hm=d6c22419eb8751b4b9a7d95ddd32f3784326caf955081be726123544e440e51e&",
+            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1576033904903586025/588a905c-9cd9-4391-8238-fc67887d018a.png?ex=6b0e1674&is=6b0cc4f4&hm=d6c22419eb8751b4b9a7d95ddd32f3784326caf955081be726123544e440e51e&",
             "width": 2016,
             "height": 1152,
             "content_type": "image/png",
@@ -387,8 +559,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1388380307912392726/1575970875042177144/21B0661A-2C35-40A5-B8B4-3AE9A6192EFD.png?ex=6b0ddbc0&is=6b0c8a40&hm=d44848f4ebfc3f0760c1d1de9c3a66055220fa738dbf1ba01a90584cd0e973b0&",
-            "proxy_url": "https://media.discordapp.net/attachments/1388380307912392726/1575970875042177144/21B0661A-2C35-40A5-B8B4-3AE9A6192EFD.png?ex=6b0ddbc0&is=6b0c8a40&hm=d44848f4ebfc3f0760c1d1de9c3a66055220fa738dbf1ba01a90584cd0e973b0&",
+            "url": "https://cdn.discordapp.com/attachments/1388380307912392726/1575970875042177144/21B0661A-2C35-40A5-B8B4-3AE9A6192EFD.png?ex=6b0e8480&is=6b0d3300&hm=ae1e07f8513e920a7052abf45fd1afddd15d1c37d635bac3d3230a9b9a8430e2&",
+            "proxy_url": "https://media.discordapp.net/attachments/1388380307912392726/1575970875042177144/21B0661A-2C35-40A5-B8B4-3AE9A6192EFD.png?ex=6b0e8480&is=6b0d3300&hm=ae1e07f8513e920a7052abf45fd1afddd15d1c37d635bac3d3230a9b9a8430e2&",
             "width": 1822,
             "height": 863,
             "content_type": "image/png",
@@ -461,6 +633,19 @@
     }
   ],
   "events": [
+    {
+      "id": "1576740171129426062",
+      "channelId": "1573157766456152145",
+      "channel": "🔥│𝙳𝚎𝚟𝚘𝚞𝚛𝚎𝚛𝚜-𝙿𝚒𝚝",
+      "postedAt": "2026-11-29T23:22:31.213000+00:00",
+      "title": "ADP TRAINING",
+      "eventDate": "2026-11-30",
+      "eventStart": "2026-11-30T19:00:00.000Z",
+      "organizer": "Elanor",
+      "participants": [
+        "Elanor"
+      ]
+    },
     {
       "id": "1576485168581976195",
       "channelId": "1450570265359548436",
@@ -2962,7 +3147,7 @@
     "lastFullScanAt": "2026-11-25T01:47:24.211Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1576703822988841083"
+        "newestMessageId": "1576881334494830695"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3010,7 +3195,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1576360232484077579"
+        "newestMessageId": "1576792036135149630"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
@@ -3247,7 +3432,7 @@
         "newestMessageId": "1564331521735659601"
       },
       "1573157766456152145": {
-        "newestMessageId": "1576033919155835014"
+        "newestMessageId": "1576740171129426062"
       },
       "1573158415876755486": {
         "newestMessageId": "1576591223198584963"
