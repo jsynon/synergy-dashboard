@@ -75,11 +75,14 @@ try {
 }
 
 // Keep a just-completed event through its final calendar day in Eastern time.
+// An event that has not ended yet is never kept this way: if Discord stops
+// returning it before it ends, it was deleted or cancelled.
 const currentIds = new Set(events.map((event) => event.id));
 for (const event of previousEvents) {
   if (currentIds.has(event.id)) continue;
   const lastMoment = event.endTime || event.startTime;
-  if (localDayKey(lastMoment) === todayLocal) events.push(event);
+  const lastTime = Date.parse(lastMoment || "");
+  if (Number.isFinite(lastTime) && lastTime <= now && localDayKey(lastMoment) === todayLocal) events.push(event);
 }
 
 events.sort((a, b) => Date.parse(a.startTime) - Date.parse(b.startTime));
