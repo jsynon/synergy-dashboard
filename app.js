@@ -51,10 +51,35 @@
     const promotionDueLabel=promotionDue?` · Promotion due: ${promotionDue}`:'';
     $('account-dialog-title').textContent=value||'Account details';
     $('account-dialog-summary').textContent=`${members.length.toLocaleString()} ${members.length===1?'character':'characters'} · Earliest verified guild join ${formatDate(joinDateValue)}${promotionDueLabel}`;
+    const historyNameAccounts=new Map();
+    for(const event of state.events){
+      const text=String(event.text||'');
+      let at=text.indexOf('@');
+      while(at!==-1){
+        const handleMatch=text.slice(at+1).match(/^[A-Za-z0-9._-]+(?:#[A-Za-z0-9]+)?/);
+        if(handleMatch){
+          const handleKey=normalizeAccountKey(handleMatch[0]);
+          const words=text.slice(0,at).split(/\s+/).filter(Boolean);
+          for(let n=1;n<=Math.min(4,words.length);n++){
+            const candidate=words.slice(-n).join(' ').replace(/^[^\p{L}\p{N}]+/u,'').trim().toLocaleLowerCase();
+            if(!candidate)continue;
+            if(!historyNameAccounts.has(candidate))historyNameAccounts.set(candidate,new Set());
+            historyNameAccounts.get(candidate).add(handleKey);
+          }
+        }
+        at=text.indexOf('@',at+1);
+      }
+    }
     $('account-dialog-characters').innerHTML=members.length?members.map(member=>{
       const memberName=String(member.name||'').trim().toLocaleLowerCase();
       const escapedActivityName=memberName.replace(/[.*+?^${}()|[\]\\]/g,'\$&');
       const longerNameSuffixes=[...new Set(state.roster.map(candidate=>String(candidate.name||'').trim()).filter(name=>name.length>memberName.length&&name.toLocaleLowerCase().startsWith(memberName+' ')).map(name=>name.slice(memberName.length).toLocaleLowerCase()))];
+      for(const [historyName,historyAccounts] of historyNameAccounts){
+        if(historyName.length>memberName.length&&historyName.startsWith(memberName+' ')&&!historyAccounts.has(normalizeAccountKey(member.account))){
+          const suffix=historyName.slice(memberName.length);
+          if(!longerNameSuffixes.includes(suffix))longerNameSuffixes.push(suffix);
+        }
+      }
       const eventMentionPattern=escapedActivityName?new RegExp('(^|[^\\p{L}\\p{N}_@])('+escapedActivityName+')(?=$|[^\\p{L}\\p{N}_])','giu'):null;
       const mentionsCharacter=text=>{
         if(!eventMentionPattern)return false;
