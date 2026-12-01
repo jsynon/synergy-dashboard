@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:16:29.457Z",
+  "generatedAt": "2026-12-01T02:59:48.931Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
   "messagesScanned": 3443,
@@ -214,7 +214,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **5**\n<:TimeX:1124529972883767398> __<t:1796238000:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **5** (+1)\n<:TimeX:1124529972883767398> __<t:1796238000:t>__",
               "inline": true
             },
             {
@@ -241,6 +241,11 @@
               "name": "‎",
               "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `3` **Elanor**",
               "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Tentative:1551909992901378171> Tentative (1) : <:Ranged:592446395596931072> `6` **Amaya**",
+              "inline": false
             },
             {
               "name": "‎",
@@ -421,7 +426,7 @@
               "inline": false
             }
           ],
-          "content_scan_version": 0
+          "content_scan_version": 4
         }
       ],
       "components": [
@@ -610,8 +615,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1576033904903586025/588a905c-9cd9-4391-8238-fc67887d018a.png?ex=6b0ebf34&is=6b0d6db4&hm=7529b521f2a9862b8165eeb0d8e89635a0d78738ef88b2a03d505a95037d29d4&",
-            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1576033904903586025/588a905c-9cd9-4391-8238-fc67887d018a.png?ex=6b0ebf34&is=6b0d6db4&hm=7529b521f2a9862b8165eeb0d8e89635a0d78738ef88b2a03d505a95037d29d4&",
+            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1576033904903586025/588a905c-9cd9-4391-8238-fc67887d018a.png?ex=6b0f67f4&is=6b0e1674&hm=a11ef3799767a1e5042fd524c0651db4145a793a7ccb3a5bc754bc96ce8274d9&",
+            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1576033904903586025/588a905c-9cd9-4391-8238-fc67887d018a.png?ex=6b0f67f4&is=6b0e1674&hm=a11ef3799767a1e5042fd524c0651db4145a793a7ccb3a5bc754bc96ce8274d9&",
             "width": 2016,
             "height": 1152,
             "content_type": "image/png",
