@@ -1,9 +1,29 @@
 {
   "source": "https://www.playneverwinter.com/en/news",
   "api": "https://api.arcgames.com/v1.0/games/nw/news",
-  "generatedAt": "2026-11-27T16:16:39.701Z",
+  "generatedAt": "2026-12-02T03:23:19.495Z",
   "count": 100,
   "articles": [
+    {
+      "id": "11584220",
+      "title": "Wonders of Gond",
+      "summary": "Gear up for Gond, the Lord of All Smiths!",
+      "date": "2026-12-01",
+      "url": "https://www.playneverwinter.com/en/news-details/11584220",
+      "image": "https://pwimages-a.akamaihd.net/arc/03/b9/03b95c1b2a551a38b0b8f868e1d7cebc1757930131.png",
+      "platforms": [
+        "pc",
+        "ps",
+        "xbox"
+      ],
+      "tags": [
+        "nw-launcher",
+        "nw-news",
+        "neverwinter",
+        "nw-xbox",
+        "nw-playstation"
+      ]
+    },
     {
       "id": "11584187",
       "title": "Ascendant Mode Preview",
@@ -1997,26 +2017,6 @@
         "xbox"
       ],
       "tags": [
-        "nw-news",
-        "neverwinter",
-        "nw-xbox",
-        "nw-playstation"
-      ]
-    },
-    {
-      "id": "11578851",
-      "title": "2x Dread Ring Currency & 2x Seals",
-      "summary": "Every time you would earn Dread Ring Currency, you’ll now receive twice the amount!",
-      "date": "2025-11-24",
-      "url": "https://www.playneverwinter.com/en/news-details/11578851",
-      "image": "https://pwimages-a.akamaihd.net/arc/b2/f7/b2f7fc1652c0e7a0ee10136cf89cf9481763979359.jpg",
-      "platforms": [
-        "pc",
-        "ps",
-        "xbox"
-      ],
-      "tags": [
-        "nw-launcher",
         "nw-news",
         "neverwinter",
         "nw-xbox",
