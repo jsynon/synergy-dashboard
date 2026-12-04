@@ -1,24 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:32:05.366Z",
+  "generatedAt": "2026-12-04T08:06:42.942Z",
   "guildId": "964991521524944956",
-  "events": [
-    {
-      "id": "1576486532108259428",
-      "guildId": "964991521524944956",
-      "name": "MSOD Runs",
-      "startTime": "2026-12-03T03:00:00+00:00",
-      "endTime": "2026-12-03T05:00:00+00:00",
-      "location": "https://discord.com/channels/964991521524944956/1450570265359548436/1576485168581976195",
-      "recurring": false
-    },
-    {
-      "id": "1577824817355431997",
-      "guildId": "964991521524944956",
-      "name": "ADP Training/Farm",
-      "startTime": "2026-12-03T19:00:00+00:00",
-      "endTime": "2026-12-03T21:00:00+00:00",
-      "location": "https://discord.com/channels/964991521524944956/1573157766456152145/1577824022534561913",
-      "recurring": false
-    }
-  ]
+  "events": []
 }

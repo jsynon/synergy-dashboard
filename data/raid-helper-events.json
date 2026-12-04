@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:34:04.606Z",
+  "generatedAt": "2026-12-04T08:07:48.136Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
   "messagesScanned": 3372,
@@ -66,8 +66,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b130615&is=6b11b495&hm=883bfb5f0277f7c2117198b7aa71028636f57c4dffefa617a12761f7b2d0b3d0&",
-            "proxy_url": "https://media.discordapp.net/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b130615&is=6b11b495&hm=883bfb5f0277f7c2117198b7aa71028636f57c4dffefa617a12761f7b2d0b3d0&",
+            "url": "https://cdn.discordapp.com/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b13aed5&is=6b125d55&hm=e82c7b9101ca58b76963187a09d104182a118b01224fd172d069feaf7ec6a668&",
+            "proxy_url": "https://media.discordapp.net/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b13aed5&is=6b125d55&hm=e82c7b9101ca58b76963187a09d104182a118b01224fd172d069feaf7ec6a668&",
             "width": 1163,
             "height": 522,
             "content_type": "image/jpeg",
@@ -3252,7 +3252,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1578105431882997872"
+        "newestMessageId": "1578297298096750753"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
