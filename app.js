@@ -18,8 +18,13 @@
   const isSameCalendarDay=(date,reference)=>Boolean(date)&&date.getFullYear()===reference.getFullYear()&&date.getMonth()===reference.getMonth()&&date.getDate()===reference.getDate();
   const escapeHtml=(s)=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const displayStatus=(m)=>{
-    if(!m.lastOnline)return m.onlineNow?'Today':'—';const days=Math.floor((new Date()-m.lastOnline)/86400000);
-    if(days<1)return 'Today';if(days===1)return 'Yesterday';if(days<30)return `${days} days ago`;return formatDate(m.lastOnline);
+    const lastOnlineDate=m.onlineNow&&state.generatedAt&&(!m.lastOnline||state.generatedAt>m.lastOnline)?state.generatedAt:m.lastOnline;
+    if(!lastOnlineDate)return '—';
+    const now=new Date();
+    if(isSameCalendarDay(lastOnlineDate,now))return 'Today';
+    const startOfDay=(date)=>new Date(date.getFullYear(),date.getMonth(),date.getDate());
+    const days=Math.round((startOfDay(now)-startOfDay(lastOnlineDate))/86400000);
+    if(days===1)return 'Yesterday';if(days>1&&days<30)return `${days} days ago`;return formatDate(lastOnlineDate);
   };
 
   const directoryAccountLink=(account)=>{
