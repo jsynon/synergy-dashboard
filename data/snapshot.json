@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:41:54+00:00",
+  "generatedAt": "2026-12-05T05:43:17+00:00",
   "accountCount": 147,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -11691,6 +11691,96 @@
       "amount": 4
     },
     {
+      "date": "2026-12-04T21:44:00",
+      "player": "Vicious Helltalon",
+      "account": "@hellscrye",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Shard of Empowerment",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-04T21:39:39",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Black Ice Beholder",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-04T21:39:38",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Black Ice Beholder",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-04T21:38:37",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Charm of the Serpent",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-04T21:38:36",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Charm of the Serpent",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-04T21:37:44",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Small Party Popper",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-04T21:36:42",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Boxes",
+      "item": "Buried Treasure Lockbox",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-04T21:36:16",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Alexandrite",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-04T21:09:31",
+      "player": "Vicious Helltalon",
+      "account": "@hellscrye",
+      "action": "deposit",
+      "category": "Artifacts",
+      "item": "Goat",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-04T21:09:19",
+      "player": "Vicious Helltalon",
+      "account": "@hellscrye",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Inferno Nightmare",
+      "amount": 1
+    },
+    {
       "date": "2026-12-04T15:04:36",
       "player": "Elanor",
       "account": "@zorlonix",
@@ -12015,6 +12105,141 @@
       "amount": 1
     },
     {
+      "date": "2026-12-03T21:10:51",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Boxes",
+      "item": "Buried Treasure Lockbox",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-03T21:10:30",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "deposit",
+      "category": "Companions",
+      "item": "Dancing Blade",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T21:10:27",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Dancing Blade",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T21:08:50",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Companions",
+      "item": "Armored Orc Wolf",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T21:08:30",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Winter Wolf",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T21:06:59",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Black Ice Ioun Stone",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T21:06:21",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Brilliant Diamond",
+      "amount": 2
+    },
+    {
+      "date": "2026-12-03T21:06:06",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Alexandrite",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-03T21:05:39",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Boxes",
+      "item": "Traveling Entertainer",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T20:59:42",
+      "player": "Zerospace",
+      "account": "@tofusurpr1se",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Brilliant Diamond",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-03T20:59:33",
+      "player": "Zerospace",
+      "account": "@tofusurpr1se",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Elixir of Corellon's Blood",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-03T17:45:47",
+      "player": "Zer0",
+      "account": "@tofusurpr1se",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Brilliant Diamond",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-03T17:45:41",
+      "player": "Zer0",
+      "account": "@tofusurpr1se",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Squash Soup",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-03T17:45:00",
+      "player": "Zero",
+      "account": "@tofusurpr1se",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Brilliant Diamond",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-03T17:44:47",
+      "player": "Zero",
+      "account": "@tofusurpr1se",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Brilliant Diamond",
+      "amount": 4
+    },
+    {
       "date": "2026-12-03T15:59:20",
       "player": "EvilImpulse69",
       "account": "@seulus",
@@ -12192,6 +12417,204 @@
       "action": "deposit",
       "category": "Events",
       "item": "Giant Crab",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:47:39",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Events",
+      "item": "Baphomet's Infernal Talisman",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:47:36",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Events",
+      "item": "Baphomet's Infernal Talisman",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:47:00",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Events",
+      "item": "Kenku Archer",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:46:48",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Events",
+      "item": "Inferno Nightmare",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:46:34",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Fashion",
+      "item": "Wild Hunt Rider",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:46:27",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Armored Giant Strider - Account",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:46:13",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Boxes",
+      "item": "Greenscale Bowman",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:46:09",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Boxes",
+      "item": "Chicken",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:46:07",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Boxes",
+      "item": "Black Horse",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:46:01",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Boxes",
+      "item": "Snow Leopard",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:45:58",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Boxes",
+      "item": "Traveling Entertainer",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:45:50",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Boxes",
+      "item": "Water Horse",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:45:48",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Boxes",
+      "item": "Cave Bear",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:45:44",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Boxes",
+      "item": "Giant Strider",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:45:36",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Mounts",
+      "item": "Medium Worg",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:45:36",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Giant Strider",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:45:29",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Mounts",
+      "item": "Giant Strider",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:45:29",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Medium Worg",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T15:45:04",
+      "player": "Himen",
+      "account": "@filamingom",
+      "action": "deposit",
+      "category": "Artifacts",
+      "item": "Goldfish",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T14:27:52",
+      "player": "Sulva",
+      "account": "@sullivanwarmonk1#5131",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Sunlord's Gift Elixir",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-03T13:01:05",
+      "player": "Silverbead",
+      "account": "@n00b#52235",
+      "action": "deposit",
+      "category": "Artifacts",
+      "item": "Gond's Anvil of Creation",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-03T12:58:50",
+      "player": "Vicious Helltalon",
+      "account": "@hellscrye",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Ring of Bel +5",
       "amount": 1
     },
     {
@@ -12373,6 +12796,96 @@
       "category": "Supplies",
       "item": "Brilliant Diamond",
       "amount": 3
+    },
+    {
+      "date": "2026-12-02T21:58:49",
+      "player": "Amethyst Felis-Koit",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Ruined Regent's Helm of the Drake",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-02T21:58:38",
+      "player": "Amethyst Felis-Koit",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Brilliant Diamond",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-02T21:58:32",
+      "player": "Amethyst Felis-Koit",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Boxes",
+      "item": "Buried Treasure Lockbox",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-02T20:58:58",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "deposit",
+      "category": "Companions",
+      "item": "Black Ice Ioun Stone",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-02T20:58:53",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Black Ice Ioun Stone",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-02T20:57:32",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "deposit",
+      "category": "Companions",
+      "item": "Moonshae Druid",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-02T20:57:27",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Moonshae Druid",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-02T20:57:19",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Boxes",
+      "item": "Buried Treasure Lockbox",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-02T20:56:41",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Brilliant Diamond",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-02T20:56:32",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Brilliant Diamond",
+      "amount": 4
     },
     {
       "date": "2026-12-02T16:10:47",
@@ -12760,6 +13273,60 @@
       "category": "Artifacts",
       "item": "Quickling",
       "amount": 1
+    },
+    {
+      "date": "2026-12-01T11:42:43",
+      "player": "Silverbead",
+      "account": "@n00b#52235",
+      "action": "withdraw",
+      "category": "Fashion",
+      "item": "Quickling",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-01T10:56:34",
+      "player": "Silverbead",
+      "account": "@n00b#52235",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 300000
+    },
+    {
+      "date": "2026-12-01T10:56:22",
+      "player": "Silverbead",
+      "account": "@n00b#52235",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Preservation Ward",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-01T10:08:14",
+      "player": "IGLWarlock",
+      "account": "@wellimreallybad#1789",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 200000
+    },
+    {
+      "date": "2026-12-01T09:52:35",
+      "player": "Vicious Helltalon",
+      "account": "@hellscrye",
+      "action": "deposit",
+      "category": "Fashion",
+      "item": "Emperor Beetle - Account",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-01T08:05:21",
+      "player": "PegLeg Paddy",
+      "account": "@wellimreallybad#1789",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 200000
     },
     {
       "date": "2026-12-01T01:17:54",
