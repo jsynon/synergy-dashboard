@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T21:08:02.825Z",
+  "generatedAt": "2026-12-05T08:18:18.979Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3375,
+  "messagesScanned": 3376,
   "postsFound": 139,
   "unparsedPosts": 4,
   "botAuthors": [
@@ -66,8 +66,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b145795&is=6b130615&hm=7b9c1efed5c5df009eb1c8bbd2650e72285fe8905c0ceab896c0fcab7b9ddef0&",
-            "proxy_url": "https://media.discordapp.net/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b145795&is=6b130615&hm=7b9c1efed5c5df009eb1c8bbd2650e72285fe8905c0ceab896c0fcab7b9ddef0&",
+            "url": "https://cdn.discordapp.com/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b150055&is=6b13aed5&hm=199f278f6e49bd30484c40d2c9b819c5f4eee41bb75cd85f23256768118a9c7f&",
+            "proxy_url": "https://media.discordapp.net/attachments/1445848335721435338/1576484749437050950/valkariel.jpg?ex=6b150055&is=6b13aed5&hm=199f278f6e49bd30484c40d2c9b819c5f4eee41bb75cd85f23256768118a9c7f&",
             "width": 1163,
             "height": 522,
             "content_type": "image/jpeg",
@@ -155,7 +155,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **2**\n<:TimeX:1124529972883767398> __<t:1796583600:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **3** (+1)\n<:TimeX:1124529972883767398> __<t:1796583600:t>__",
               "inline": true
             },
             {
@@ -165,8 +165,23 @@
             },
             {
               "name": "‎",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (1)**\n<:Ranged:592446395596931072> `3` **crisem97**",
+              "inline": true
+            },
+            {
+              "name": "‎",
               "value": "<:Healer:898011741735235645>   **__Healer__ (2)**\n<:Healer:898011741735235645> `1` **Elanor**\n<:Healer:898011741735235645> `2` **☠️BloodyVoid6**",
               "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "‎",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Late:1551909947820998698> Late (1) : <:Melee:734439523328720913> `4` **Damar9292**",
+              "inline": false
             },
             {
               "name": "‎",
@@ -183,8 +198,7 @@
             "placeholder": "0UgGDIIGOKiLdpSCiI+mkHYOaQ==",
             "placeholder_version": 1,
             "flags": 0
-          },
-          "content_scan_version": 4
+          }
         }
       ],
       "components": [
@@ -328,12 +342,17 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **3**\n<:TimeX:1124529972883767398> __<t:1796497200:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **4** (+2)\n<:TimeX:1124529972883767398> __<t:1796497200:t>__",
               "inline": true
             },
             {
               "name": "‎",
               "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1796497200:R>__",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Tank:878310168289505301>   **__Tank__ (1)**\n<:Tank:878310168289505301> `7` **thorhammern**",
               "inline": true
             },
             {
@@ -348,8 +367,8 @@
             },
             {
               "name": "‎",
-              "value": "‎",
-              "inline": true
+              "value": "<:Tentative:1551909992901378171> Tentative (2) : <:Ranged:592446395596931072> `5` **Mezotis@Mezotis#65885**, <:Healer:898011741735235645> `6` **Ellena**\n<:Absence:1551910028926124052> Absence (1) :  `4` **Reinds/sojo12**",
+              "inline": false
             },
             {
               "name": "‎",
@@ -531,8 +550,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1111531337116041266/1577860507745128509/PUNC2.png?ex=6b1412dc&is=6b12c15c&hm=3e6546efbcb7bdfdd3099c194672c7134385f3455bba7c62315ecfaf8b7a9dcd&",
-            "proxy_url": "https://media.discordapp.net/attachments/1111531337116041266/1577860507745128509/PUNC2.png?ex=6b1412dc&is=6b12c15c&hm=3e6546efbcb7bdfdd3099c194672c7134385f3455bba7c62315ecfaf8b7a9dcd&",
+            "url": "https://cdn.discordapp.com/attachments/1111531337116041266/1577860507745128509/PUNC2.png?ex=6b14bb9c&is=6b136a1c&hm=c028d8135e8974fd1b338e9eccd8e351d401af9c28f4b66d04cbf72efb50f2e5&",
+            "proxy_url": "https://media.discordapp.net/attachments/1111531337116041266/1577860507745128509/PUNC2.png?ex=6b14bb9c&is=6b136a1c&hm=c028d8135e8974fd1b338e9eccd8e351d401af9c28f4b66d04cbf72efb50f2e5&",
             "width": 1448,
             "height": 1086,
             "content_type": "image/png",
@@ -639,8 +658,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1577824010253639783/9837349f-6deb-4480-bc5c-c257bb6fae33.webp?ex=6b13f0de&is=6b129f5e&hm=cf80fbd5c872cd954abc23bdbffc6dcb47f64f4aa67d5cbf64456bf0d385e2c5&",
-            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1577824010253639783/9837349f-6deb-4480-bc5c-c257bb6fae33.webp?ex=6b13f0de&is=6b129f5e&hm=cf80fbd5c872cd954abc23bdbffc6dcb47f64f4aa67d5cbf64456bf0d385e2c5&",
+            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1577824010253639783/9837349f-6deb-4480-bc5c-c257bb6fae33.webp?ex=6b14999e&is=6b13481e&hm=55eaf2709783580485efd1f08b543ff14488bc65d5f9e9311096326ab0e0f359&",
+            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1577824010253639783/9837349f-6deb-4480-bc5c-c257bb6fae33.webp?ex=6b14999e&is=6b13481e&hm=55eaf2709783580485efd1f08b543ff14488bc65d5f9e9311096326ab0e0f359&",
             "width": 2240,
             "height": 1120,
             "content_type": "image/webp",
@@ -723,8 +742,10 @@
       "eventStart": "2026-12-06T19:00:00.000Z",
       "organizer": "Elanor",
       "participants": [
+        "crisem97",
         "Elanor",
-        "☠️BloodyVoid6"
+        "☠️BloodyVoid6",
+        "Damar9292"
       ]
     },
     {
@@ -737,6 +758,7 @@
       "eventStart": "2026-12-05T19:00:00.000Z",
       "organizer": "crisem97",
       "participants": [
+        "thorhammern",
         "crisem97",
         "Mr Formula 1",
         "Elanor"
@@ -3326,7 +3348,7 @@
     "lastFullScanAt": "2026-12-02T03:23:39.200Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1578505913365700701"
+        "newestMessageId": "1578670972586819696"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3374,7 +3396,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1578297298096750753"
+        "newestMessageId": "1578643024911667261"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
@@ -3611,7 +3633,7 @@
         "newestMessageId": "1564331521735659601"
       },
       "1573157766456152145": {
-        "newestMessageId": "1578364959774081115"
+        "newestMessageId": "1578659272932200459"
       },
       "1573158415876755486": {
         "newestMessageId": "1576591223198584963"
