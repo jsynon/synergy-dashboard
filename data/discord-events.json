@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:00:36.185Z",
+  "generatedAt": "2026-12-06T20:51:10.523Z",
   "guildId": "964991521524944956",
   "events": [
     {
@@ -9,6 +9,15 @@
       "startTime": "2026-12-06T19:00:00+00:00",
       "endTime": "2026-12-06T20:30:00+00:00",
       "location": "https://discord.com/channels/964991521524944956/1470322933766426715/1578509292795994213",
+      "recurring": false
+    },
+    {
+      "id": "1579195822996848711",
+      "guildId": "964991521524944956",
+      "name": "MJS Farm",
+      "startTime": "2026-12-09T18:00:00+00:00",
+      "endTime": "2026-12-09T19:00:00+00:00",
+      "location": "https://discord.com/channels/964991521524944956/1499641964243452025",
       "recurring": false
     }
   ]
