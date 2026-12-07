@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T13:37:06.627Z",
+  "generatedAt": "2026-12-07T14:53:52.226Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3482,
+  "messagesScanned": 3483,
   "postsFound": 143,
   "unparsedPosts": 4,
   "botAuthors": [
@@ -694,7 +694,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **2** (+3)\n<:TimeX:1124529972883767398> __<t:1796929200:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **3** (+3)\n<:TimeX:1124529972883767398> __<t:1796929200:t>__",
               "inline": true
             },
             {
@@ -709,7 +709,7 @@
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (1)**\n<:Ranged:592446395596931072> `1` **crisem97**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (2)**\n<:Ranged:592446395596931072> `1` **crisem97**\n<:Ranged:592446395596931072> `6` **Jade Providance/J**",
               "inline": true
             },
             {
@@ -873,7 +873,8 @@
       "organizer": "crisem97",
       "participants": [
         "Mio-Ava tonk (Mi",
-        "crisem97"
+        "crisem97",
+        "Jade Providance/J"
       ]
     },
     {
@@ -3554,7 +3555,7 @@
     "lastFullScanAt": "2026-12-02T03:23:39.200Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1579479222131621951"
+        "newestMessageId": "1579502854933192875"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3575,7 +3576,7 @@
         "newestMessageId": "1404436089262833764"
       },
       "1201999851802591273": {
-        "newestMessageId": "1579431186932043781"
+        "newestMessageId": "1579501859645947905"
       },
       "1202325116147740743": {
         "newestMessageId": "1573024449609994310"
@@ -3839,7 +3840,7 @@
         "newestMessageId": "1564331521735659601"
       },
       "1573157766456152145": {
-        "newestMessageId": "1579399254852509788"
+        "newestMessageId": "1579503822760321065"
       },
       "1573158415876755486": {
         "newestMessageId": "1576591223198584963"
