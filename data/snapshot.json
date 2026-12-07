@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T13:15:33+00:00",
-  "accountCount": 147,
+  "generatedAt": "2026-12-07T13:34:08+00:00",
+  "accountCount": 144,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
     "@acckund": "2026-08-26T01:34:35",
@@ -596,8 +596,8 @@
       "comment": "",
       "joinDate": "2026-11-25T04:36:25",
       "originalJoinDate": "2026-11-25T04:36:25",
-      "lastOnline": "2026-12-07T07:53:00",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -974,8 +974,8 @@
       "comment": "",
       "joinDate": "2026-09-29T21:21:56",
       "originalJoinDate": "2026-09-29T11:36:33",
-      "lastOnline": "2026-12-07T07:08:59",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1772,8 +1772,8 @@
       "comment": "",
       "joinDate": "2024-12-20T15:17:39",
       "originalJoinDate": "2024-12-20T15:17:39",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-07T08:28:52",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1983,20 +1983,6 @@
       "joinDate": "2026-10-02T11:48:36",
       "originalJoinDate": "2026-02-13T09:40:40",
       "lastOnline": "2026-12-01T17:41:28",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "- ainz -",
-      "account": "@tobiha#3012",
-      "rank": "Initiate",
-      "rankOrder": 1,
-      "class": "Warlock",
-      "level": "20",
-      "comment": "hello I'm new, be nice",
-      "joinDate": "2026-11-10T11:12:37",
-      "originalJoinDate": "2026-11-10T11:12:37",
-      "lastOnline": "2026-11-30T11:34:12",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2319,20 +2305,6 @@
       "joinDate": "2025-06-20T13:58:03",
       "originalJoinDate": "2025-06-20T13:58:03",
       "lastOnline": "2026-12-07T07:00:51",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Spartacus",
-      "account": "@sovrasta#3005",
-      "rank": "Initiate",
-      "rankOrder": 1,
-      "class": "Fighter",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-11-21T14:51:00",
-      "originalJoinDate": "2026-11-21T14:51:00",
-      "lastOnline": "2026-11-30T10:19:21",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -5207,20 +5179,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Graves StoneHammer",
-      "account": "@CasualDeath1995#37924",
-      "rank": "Initiate",
-      "rankOrder": 1,
-      "class": "Fighter",
-      "level": "12",
-      "comment": "",
-      "joinDate": "2026-11-30T13:18:20",
-      "originalJoinDate": "2026-11-30T13:18:20",
-      "lastOnline": "2026-12-01T08:08:29",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Bardy Crouch Jr",
       "account": "@Zixx_76#82208",
       "rank": "Veteran",
@@ -5268,7 +5226,7 @@
       "rank": "Initiate",
       "rankOrder": 1,
       "class": "Warlock",
-      "level": "4",
+      "level": "5",
       "comment": "",
       "joinDate": "2026-12-07T08:06:51",
       "originalJoinDate": "2026-12-07T08:06:51",
@@ -5278,6 +5236,21 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-07T08:23:59",
+      "kind": "exit",
+      "text": "Graves StoneHammer@CasualDeath1995#37924 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-07T08:23:07",
+      "kind": "exit",
+      "text": "Spartacus@sovrasta#3005 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-07T08:22:34",
+      "kind": "exit",
+      "text": "- ainz -@tobiha#3012 was kicked from the guild by Elanor@zorlonix"
+    },
     {
       "date": "2026-12-07T08:06:51",
       "kind": "join",
