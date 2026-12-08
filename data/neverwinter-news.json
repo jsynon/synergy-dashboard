@@ -1,9 +1,51 @@
 {
   "source": "https://www.playneverwinter.com/en/news",
   "api": "https://api.arcgames.com/v1.0/games/nw/news",
-  "generatedAt": "2026-12-04T02:32:04.985Z",
+  "generatedAt": "2026-12-08T18:06:28.539Z",
   "count": 100,
   "articles": [
+    {
+      "id": "11584394",
+      "title": "Patch Notes for 12/08/2026",
+      "summary": "Check out all the exciting changes coming to Neverwinter in our latest patch notes!",
+      "date": "2026-12-08",
+      "url": "https://www.playneverwinter.com/en/news-details/11584394",
+      "image": "https://pwimages-a.akamaihd.net/arc/3d/94/3d94ddae47e8502ca2521258ba0c78fb1795430082.png",
+      "platforms": [
+        "pc",
+        "ps",
+        "xbox"
+      ],
+      "tags": [
+        "nw-launcher",
+        "nw-patch-notes",
+        "nw-news",
+        "neverwinter",
+        "patch-notes",
+        "nw-xbox",
+        "nw-playstation"
+      ]
+    },
+    {
+      "id": "11584349",
+      "title": "Release: Ascendant Mode",
+      "summary": "Bahamut calls upon the mightiest heroes of the land to prove themselves against challenges beyond even the greatest of mortal trials!",
+      "date": "2026-12-08",
+      "url": "https://www.playneverwinter.com/en/news-details/11584349",
+      "image": "https://pwimages-a.akamaihd.net/arc/5d/30/5d302e383ddaefede8148f82013215d31796392328.png",
+      "platforms": [
+        "pc",
+        "ps",
+        "xbox"
+      ],
+      "tags": [
+        "nw-launcher",
+        "nw-news",
+        "neverwinter",
+        "nw-xbox",
+        "nw-playstation"
+      ]
+    },
     {
       "id": "11584301",
       "title": "Patch Notes for 12/03/2026",
@@ -1984,46 +2026,6 @@
         "neverwinter",
         "nw-xbox",
         "nw-playstation"
-      ]
-    },
-    {
-      "id": "11578554",
-      "title": "Trial: Soul Harvest",
-      "summary": "“Even the stars whisper my name now!”",
-      "date": "2025-11-25",
-      "url": "https://www.playneverwinter.com/en/news-details/11578554",
-      "image": "https://pwimages-a.akamaihd.net/arc/dc/e8/dce86eb67661c8aeb8e7dbc614adbace1762787248.png",
-      "platforms": [
-        "pc",
-        "ps",
-        "xbox"
-      ],
-      "tags": [
-        "nw-launcher",
-        "nw-news",
-        "nw-xbox",
-        "nw-playstation"
-      ]
-    },
-    {
-      "id": "11578905",
-      "title": "VAT Update - November 24, 2025",
-      "summary": "",
-      "date": "2025-11-30",
-      "url": "https://www.playneverwinter.com/en/news-details/11578905",
-      "image": "https://pwimages-a.akamaihd.net/arc/74/69/74699e909e7928725e8ba2702cceafc11764021158.jpg",
-      "platforms": [
-        "pc"
-      ],
-      "tags": [
-        "sto-news",
-        "pwi-news",
-        "sto-launcher",
-        "co-news",
-        "co-launcher",
-        "nw-launcher",
-        "nw-news",
-        "arc-news"
       ]
     }
   ]
