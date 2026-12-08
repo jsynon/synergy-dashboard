@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:53:52.226Z",
+  "generatedAt": "2026-12-08T02:30:33.867Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
   "messagesScanned": 3483,
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **3**\n<:TimeX:1124529972883767398> __<t:1796864400:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **3** (+1)\n<:TimeX:1124529972883767398> __<t:1796864400:t>__",
               "inline": true
             },
             {
@@ -48,6 +48,11 @@
               "name": "‎",
               "value": "‎",
               "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Tentative:1551909992901378171> Tentative (1) : <:Ranged:592446395596931072> `4` **Evilyn**\n<:Absence:1551910028926124052> Absence (1) :  `5` **thorhammern**",
+              "inline": false
             },
             {
               "name": "‎",
@@ -199,7 +204,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **2**\n<:TimeX:1124529972883767398> __<t:1796756400:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **3**\n<:TimeX:1124529972883767398> __<t:1796756400:t>__",
               "inline": true
             },
             {
@@ -209,7 +214,7 @@
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (1)**\n<:Ranged:592446395596931072> `1` **crisem97**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (2)**\n<:Ranged:592446395596931072> `1` **crisem97**\n<:Ranged:592446395596931072> `4` **Regdar**",
               "inline": true
             },
             {
@@ -417,8 +422,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1578509280565272777/9837349f-6deb-4480-bc5c-c257bb6fae33.webp?ex=6b17c093&is=6b166f13&hm=1837e5998dbae95cba4a5ca7b3c10a4cb3869ac751486b22baf8ba6e0fef0d4f&",
-            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1578509280565272777/9837349f-6deb-4480-bc5c-c257bb6fae33.webp?ex=6b17c093&is=6b166f13&hm=1837e5998dbae95cba4a5ca7b3c10a4cb3869ac751486b22baf8ba6e0fef0d4f&",
+            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1578509280565272777/9837349f-6deb-4480-bc5c-c257bb6fae33.webp?ex=6b186953&is=6b1717d3&hm=6e294300f269fc256d60a34d40aae28763dcb92b634a9b273d2a0e08ae67fb18&",
+            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1578509280565272777/9837349f-6deb-4480-bc5c-c257bb6fae33.webp?ex=6b186953&is=6b1717d3&hm=6e294300f269fc256d60a34d40aae28763dcb92b634a9b273d2a0e08ae67fb18&",
             "width": 2240,
             "height": 1120,
             "content_type": "image/webp",
@@ -506,7 +511,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **6**\n<:TimeX:1124529972883767398> __<t:1796839200:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **8**\n<:TimeX:1124529972883767398> __<t:1796839200:t>__",
               "inline": true
             },
             {
@@ -521,12 +526,12 @@
             },
             {
               "name": "‎",
-              "value": "<:Melee:734439523328720913>   **__Melee__ (2)**\n<:Melee:734439523328720913> `2` **Guardian Ang**\n<:Melee:734439523328720913> `4` **avion**",
+              "value": "<:Melee:734439523328720913>   **__Melee__ (3)**\n<:Melee:734439523328720913> `2` **Guardian Ang**\n<:Melee:734439523328720913> `4` **avion**\n<:Melee:734439523328720913> `8` **Hoss (kara)**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (2)**\n<:Ranged:592446395596931072> `1` **Amaya**\n<:Ranged:592446395596931072> `3` **Elanor**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (3)**\n<:Ranged:592446395596931072> `1` **Amaya**\n<:Ranged:592446395596931072> `3` **Elanor**\n<:Ranged:592446395596931072> `7` **Jade Providan**",
               "inline": true
             },
             {
@@ -549,8 +554,7 @@
             "placeholder": "EJYFCoI1CLdpklinG4D0Jxk=",
             "placeholder_version": 1,
             "flags": 0
-          },
-          "content_scan_version": 4
+          }
         }
       ],
       "components": [
@@ -694,7 +698,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **3** (+3)\n<:TimeX:1124529972883767398> __<t:1796929200:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **5** (+3)\n<:TimeX:1124529972883767398> __<t:1796929200:t>__",
               "inline": true
             },
             {
@@ -709,12 +713,17 @@
             },
             {
               "name": "‎",
+              "value": "<:Melee:734439523328720913>   **__Melee__ (1)**\n<:Melee:734439523328720913> `7` **Sulva@sullivanwar**",
+              "inline": true
+            },
+            {
+              "name": "‎",
               "value": "<:Ranged:592446395596931072>   **__Ranged__ (2)**\n<:Ranged:592446395596931072> `1` **crisem97**\n<:Ranged:592446395596931072> `6` **Jade Providance/J**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "‎",
+              "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `8` **Arasys**",
               "inline": true
             },
             {
@@ -873,8 +882,10 @@
       "organizer": "crisem97",
       "participants": [
         "Mio-Ava tonk (Mi",
+        "Sulva@sullivanwar",
         "crisem97",
-        "Jade Providance/J"
+        "Jade Providance/J",
+        "Arasys"
       ]
     },
     {
@@ -903,6 +914,7 @@
       "organizer": "crisem97",
       "participants": [
         "crisem97",
+        "Regdar",
         "Elanor",
         "thorhammern"
       ]
@@ -920,8 +932,10 @@
         "Mio-Ava tonk",
         "Guardian Ang",
         "avion",
+        "Hoss (kara)",
         "Amaya",
         "Elanor",
+        "Jade Providan",
         "Temu Op@iTzC"
       ]
     },
@@ -3555,7 +3569,7 @@
     "lastFullScanAt": "2026-12-02T03:23:39.200Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1579502854933192875"
+        "newestMessageId": "1579681748630118481"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
