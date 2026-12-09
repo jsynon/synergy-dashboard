@@ -1,80 +1,74 @@
 {
-  "generatedAt": "2026-12-08T18:58:25.864Z",
+  "generatedAt": "2026-12-09T11:57:06.725Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3483,
-  "postsFound": 143,
+  "messagesScanned": 23231,
+  "postsFound": 140,
   "unparsedPosts": 4,
   "botAuthors": [
     "Raid-Helper (579155972115660803)"
   ],
   "samples": [
     {
-      "id": "1578509292795994213",
-      "channel": "🎓│𝙰𝚕𝚞𝚖𝚗𝚒-𝙷𝚊𝚕𝚕",
+      "id": "1069451706041118820",
+      "channel": "💬│𝙶𝚎𝚗𝚎𝚛𝚊𝚕-𝙲𝚑𝚊𝚝",
+      "content": "",
+      "embeds": [],
+      "components": []
+    },
+    {
+      "id": "1531519235627683911",
+      "channel": "🕸️│𝙳𝚎𝚖𝚘𝚗𝚠𝚎𝚋",
       "content": "",
       "embeds": [
         {
           "type": "rich",
-          "description": "**<:A:675573195029479424> <:D:675573194890936341> <:P:675573195797037057> <:empty:592384590375550976> <:F:675573195465555979> <:A:675573195029479424> <:R:675573195859820555> <:M:675573195826397195> **\n\nLet's get some marks and upgrade our gear!",
+          "url": "https://discord.com/channels/964991521524944956/1450566544575959210/1531519235627683911",
+          "title": "MDWP first clear/farm",
+          "description": "just switching things up from AJS/MJS this week. lets have some fun",
           "color": 16711680,
           "fields": [
             {
               "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> Elanor\n<:Date:593930359985405983> __<t:1796583600:D>__",
+              "value": "<:LeaderX:1124529969926779050> Elenara\n<:Date:593930359985405983> __<t:1785466800:D>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:SignUps:593930418932285440> **8** (+1)\n<:Time:593930235658108939> __<t:1796583600:t>__",
+              "value": "<:SignUps:593930418932285440> **2** (+1)\n<:Time:593930235658108939> __<t:1785466800:t>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "⠀\n<:Countdown:858794526176444467> __<t:1796583600:R>__",
+              "value": "⠀\n<:Countdown:858794526176444467> __<t:1785466800:R>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Tank:878310168289505301>   **__Tank__ (2)**\n<:Tank:878310168289505301> `7` **Mio-Ava tonk**\n<:Tank:878310168289505301> `8` **thorhammern**",
+              "value": "<:Tank:878310168289505301>   **__Tank__ (1)**\n<:Tank:878310168289505301> `2` **Ragnar@Dokrahm#9**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Melee:734439523328720913>   **__Melee__ (1)**\n<:Melee:734439523328720913> `9` **Rilay**",
+              "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `1` **Elenara**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (3)**\n<:Ranged:592446395596931072> `3` **crisem97**\n<:Ranged:592446395596931072> `5` **Amaya**\n<:Ranged:592446395596931072> `6` **Evilyn**",
+              "value": "‎",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Healer:898011741735235645>   **__Healer__ (2)**\n<:Healer:898011741735235645> `1` **Elanor**\n<:Healer:898011741735235645> `2` **☠️BloodyVoid6**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Late:1551909947820998698> Late (1) : <:Melee:734439523328720913> `4` **Damar9292**",
+              "value": "<:Tentative:676284492754976788> Tentative (1) : <:Ranged:592446395596931072> `3` **Rilay**",
               "inline": false
             },
             {
               "name": "‎",
-              "value": "-# **[Web View](https://raid-helper.xyz/event/1578509292795994213)** | **[Comp](https://raid-helper.xyz/raidplan/1578509292795994213)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20261206T190000Z%2F20261206T190000Z&text=ADP%20Farm)** | [Premium](https://raid-helper.xyz/premium/)",
+              "value": "-# **[Web View](https://raid-helper.xyz/event/1531519235627683911)** | **[Comp](https://raid-helper.xyz/raidplan/1531519235627683911)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20260731T030000Z%2F20260731T030000Z&text=MDWP%20first%20clear/farm)** | [Premium](https://raid-helper.xyz/premium/)",
               "inline": false
             }
           ],
-          "image": {
-            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1578509280565272777/9837349f-6deb-4480-bc5c-c257bb6fae33.webp?ex=6b191213&is=6b17c093&hm=34f201612dfa883144cd1082a26746723d0e56ddc3ad69275e3f82fe4c9c9b8c&",
-            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1578509280565272777/9837349f-6deb-4480-bc5c-c257bb6fae33.webp?ex=6b191213&is=6b17c093&hm=34f201612dfa883144cd1082a26746723d0e56ddc3ad69275e3f82fe4c9c9b8c&",
-            "width": 2240,
-            "height": 1120,
-            "content_type": "image/webp",
-            "placeholder": "0UgGDIIGOKiLdpSCiI+mkHYOaQ==",
-            "placeholder_version": 1,
-            "flags": 0
-          },
           "content_scan_version": 4
         }
       ],
@@ -86,7 +80,7 @@
             {
               "type": 3,
               "id": 2,
-              "custom_id": "event-1578509292795994213",
+              "custom_id": "event-1531519235627683911",
               "placeholder": "This event is closed.",
               "min_values": 1,
               "max_values": 1,
@@ -139,434 +133,48 @@
       ]
     },
     {
-      "id": "1579195085038293043",
-      "channel": "🧊│𝙹𝚘𝚝𝚞𝚗𝚜𝚔𝚊𝚛",
+      "id": "1528532276806156359",
+      "channel": "🕸️│𝙳𝚎𝚖𝚘𝚗𝚠𝚎𝚋",
       "content": "",
       "embeds": [
         {
           "type": "rich",
-          "description": "**<:M:675573195826397195> <:J:675573195402641409> <:S:675573196396691496> <:empty:592384590375550976> <:F:675573195465555979> <:A:675573195029479424> <:R:675573195859820555> <:M:675573195826397195> **\n\nOpen farm for anyone who still needs gear",
-          "color": 3447003,
-          "fields": [
-            {
-              "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> Amaya\n<:DateX:1124529967611523272> __<t:1796839200:D>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **8**\n<:TimeX:1124529972883767398> __<t:1796839200:t>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1796839200:R>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Tank:878310168289505301>   **__Tank__ (1)**\n<:Tank:878310168289505301> `5` **Mio-Ava tonk**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Melee:734439523328720913>   **__Melee__ (3)**\n<:Melee:734439523328720913> `2` **Guardian Ang**\n<:Melee:734439523328720913> `4` **avion**\n<:Melee:734439523328720913> `8` **Hoss (kara)**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (3)**\n<:Ranged:592446395596931072> `1` **Amaya**\n<:Ranged:592446395596931072> `3` **Elanor**\n<:Ranged:592446395596931072> `7` **Jade Providan**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `6` **Temu Op@iTzC**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "-# **[Web View](https://raid-helper.xyz/event/1579195085038293043)** | **[Comp](https://raid-helper.xyz/raidplan/1579195085038293043)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20261209T180000Z%2F20261209T180000Z&text=MJS%20Farm)** | [Premium](https://raid-helper.xyz/premium/) | <#964991521524944960>",
-              "inline": false
-            }
-          ],
-          "image": {
-            "url": "https://massivelyop.com/2026/06/26/neverwinter-makes-dungeon-jotunskar-itemization-adjustments-with-its-latest-patch/",
-            "proxy_url": "https://images-ext-1.discordapp.net/external/_rbDr7CxZ9yJ2jN02tSGxpT7BA9ZX_0b8tShr1uvguk/https/massivelyop.com/2026/06/26/neverwinter-makes-dungeon-jotunskar-itemization-adjustments-with-its-latest-patch/",
-            "width": 880,
-            "height": 290,
-            "content_type": "image/jpeg",
-            "placeholder": "EJYFCoI1CLdpklinG4D0Jxk=",
-            "placeholder_version": 1,
-            "flags": 0
-          },
-          "content_scan_version": 4
-        }
-      ],
-      "components": [
-        {
-          "type": 1,
-          "id": 1,
-          "components": [
-            {
-              "type": 2,
-              "id": 2,
-              "custom_id": "event-878310168289505301-1",
-              "style": 1,
-              "label": "Tank",
-              "emoji": {
-                "id": "878310168289505301",
-                "name": "Tank"
-              }
-            },
-            {
-              "type": 2,
-              "id": 3,
-              "custom_id": "event-734439523328720913-2",
-              "style": 1,
-              "label": "Melee",
-              "emoji": {
-                "id": "734439523328720913",
-                "name": "Melee"
-              }
-            },
-            {
-              "type": 2,
-              "id": 4,
-              "custom_id": "event-592446395596931072-3",
-              "style": 1,
-              "label": "Ranged",
-              "emoji": {
-                "id": "592446395596931072",
-                "name": "Ranged"
-              }
-            },
-            {
-              "type": 2,
-              "id": 5,
-              "custom_id": "event-898011741735235645-4",
-              "style": 1,
-              "label": "Healer",
-              "emoji": {
-                "id": "898011741735235645",
-                "name": "Healer"
-              }
-            },
-            {
-              "type": 2,
-              "id": 6,
-              "custom_id": "event-878310168344035338-5",
-              "style": 1,
-              "label": "Support",
-              "emoji": {
-                "id": "878310168344035338",
-                "name": "Support"
-              }
-            }
-          ]
-        },
-        {
-          "type": 1,
-          "id": 7,
-          "components": [
-            {
-              "type": 2,
-              "id": 8,
-              "custom_id": "event-1551909915155767378-6",
-              "style": 2,
-              "label": "Bench",
-              "emoji": {
-                "id": "1551909915155767378",
-                "name": "Bench"
-              }
-            },
-            {
-              "type": 2,
-              "id": 9,
-              "custom_id": "event-1551909947820998698-7",
-              "style": 2,
-              "label": "Late",
-              "emoji": {
-                "id": "1551909947820998698",
-                "name": "Late"
-              }
-            },
-            {
-              "type": 2,
-              "id": 10,
-              "custom_id": "event-1551909992901378171-8",
-              "style": 2,
-              "label": "Tentative",
-              "emoji": {
-                "id": "1551909992901378171",
-                "name": "Tentative"
-              }
-            },
-            {
-              "type": 2,
-              "id": 11,
-              "custom_id": "event-1551910028926124052-9",
-              "style": 2,
-              "label": "Absence",
-              "emoji": {
-                "id": "1551910028926124052",
-                "name": "Absence"
-              }
-            },
-            {
-              "type": 2,
-              "id": 12,
-              "custom_id": "signupsettings-1579195085038293043",
-              "style": 2,
-              "emoji": {
-                "id": "1199145171707772949",
-                "name": "Settings"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1579399254852509788",
-      "channel": "🔥│𝙳𝚎𝚟𝚘𝚞𝚛𝚎𝚛𝚜-𝙿𝚒𝚝",
-      "content": "",
-      "embeds": [
-        {
-          "type": "rich",
-          "description": "**<:A:675573195029479424> <:D:675573194890936341> <:P:675573195797037057> <:empty:592384590375550976> <:T:675573195436326923> <:R:675573195859820555> <:A:675573195029479424> <:I:675573195008507916> <:N:675573195796906005> <:I:675573195008507916> <:N:675573195796906005> <:G:675573195553636352> **\n\nadp training",
-          "color": 7419530,
-          "fields": [
-            {
-              "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> crisem97\n<:DateX:1124529967611523272> __<t:1796929200:D>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **7** (+3)\n<:TimeX:1124529972883767398> __<t:1796929200:t>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1796929200:R>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Tank:878310168289505301>   **__Tank__ (2)**\n<:Tank:878310168289505301> `3` **Mio-Ava tonk (Mi**\n<:Tank:878310168289505301> `9` **It'sPhysStream**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Melee:734439523328720913>   **__Melee__ (2)**\n<:Melee:734439523328720913> `7` **Sulva@sullivanwar**\n<:Melee:734439523328720913> `10` **Tuldar**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (2)**\n<:Ranged:592446395596931072> `1` **crisem97**\n<:Ranged:592446395596931072> `6` **Jade Providance/J**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `8` **Arasys**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Bench:1551909915155767378> Bench (2) : <:Tank:878310168289505301> `2` **Vas612**, <:Healer:898011741735235645> `4` **Elanor**",
-              "inline": false
-            },
-            {
-              "name": "‎",
-              "value": "<:Tentative:1551909992901378171> Tentative (1) : <:Tank:878310168289505301> `5` **Persia**",
-              "inline": false
-            },
-            {
-              "name": "‎",
-              "value": "-# **[Web View](https://raid-helper.xyz/event/1579399254852509788)** | **[Comp](https://raid-helper.xyz/raidplan/1579399254852509788)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20261210T190000Z%2F20261210T190000Z&text=adp%20training)** | [Premium](https://raid-helper.xyz/premium/)",
-              "inline": false
-            }
-          ],
-          "content_scan_version": 0
-        }
-      ],
-      "components": [
-        {
-          "type": 1,
-          "id": 1,
-          "components": [
-            {
-              "type": 2,
-              "id": 2,
-              "custom_id": "event-878310168289505301-1",
-              "style": 1,
-              "label": "Tank",
-              "emoji": {
-                "id": "878310168289505301",
-                "name": "Tank"
-              }
-            },
-            {
-              "type": 2,
-              "id": 3,
-              "custom_id": "event-734439523328720913-2",
-              "style": 1,
-              "label": "Melee",
-              "emoji": {
-                "id": "734439523328720913",
-                "name": "Melee"
-              }
-            },
-            {
-              "type": 2,
-              "id": 4,
-              "custom_id": "event-592446395596931072-3",
-              "style": 1,
-              "label": "Ranged",
-              "emoji": {
-                "id": "592446395596931072",
-                "name": "Ranged"
-              }
-            },
-            {
-              "type": 2,
-              "id": 5,
-              "custom_id": "event-898011741735235645-4",
-              "style": 1,
-              "label": "Healer",
-              "emoji": {
-                "id": "898011741735235645",
-                "name": "Healer"
-              }
-            },
-            {
-              "type": 2,
-              "id": 6,
-              "custom_id": "event-878310168344035338-5",
-              "style": 1,
-              "label": "Support",
-              "emoji": {
-                "id": "878310168344035338",
-                "name": "Support"
-              }
-            }
-          ]
-        },
-        {
-          "type": 1,
-          "id": 7,
-          "components": [
-            {
-              "type": 2,
-              "id": 8,
-              "custom_id": "event-1551909915155767378-6",
-              "style": 2,
-              "label": "Bench",
-              "emoji": {
-                "id": "1551909915155767378",
-                "name": "Bench"
-              }
-            },
-            {
-              "type": 2,
-              "id": 9,
-              "custom_id": "event-1551909947820998698-7",
-              "style": 2,
-              "label": "Late",
-              "emoji": {
-                "id": "1551909947820998698",
-                "name": "Late"
-              }
-            },
-            {
-              "type": 2,
-              "id": 10,
-              "custom_id": "event-1551909992901378171-8",
-              "style": 2,
-              "label": "Tentative",
-              "emoji": {
-                "id": "1551909992901378171",
-                "name": "Tentative"
-              }
-            },
-            {
-              "type": 2,
-              "id": 11,
-              "custom_id": "event-1551910028926124052-9",
-              "style": 2,
-              "label": "Absence",
-              "emoji": {
-                "id": "1551910028926124052",
-                "name": "Absence"
-              }
-            },
-            {
-              "type": 2,
-              "id": 12,
-              "custom_id": "signupsettings-1579399254852509788",
-              "style": 2,
-              "emoji": {
-                "id": "1199145171707772949",
-                "name": "Settings"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1578364717452230718",
-      "channel": "🔥│𝙳𝚎𝚟𝚘𝚞𝚛𝚎𝚛𝚜-𝙿𝚒𝚝",
-      "content": "",
-      "embeds": [
-        {
-          "type": "rich",
-          "description": "**<:A:675573195029479424> <:D:675573194890936341> <:P:675573195797037057> <:empty:592384590375550976> <:T:675573195436326923> <:R:675573195859820555> <:A:675573195029479424> <:I:675573195008507916> <:N:675573195796906005> <:I:675573195008507916> <:N:675573195796906005> <:G:675573195553636352> **\n\nadp training maybe farming",
+          "description": "**<:M:675573195826397195> <:D:675573194890936341> <:W:675573196128256003> <:P:675573195797037057> <:empty:592384590375550976> <:F:675573195465555979> <:I:675573195008507916> <:R:675573195859820555> <:S:675573196396691496> <:T:675573195436326923> <:empty:592384590375550976> <:B:675573195138662420> <:O:675573195885248512> <:S:675573196396691496> <:S:675573196396691496> <:empty:592384590375550976> <:F:675573195465555979> <:A:675573195029479424> <:R:675573195859820555> <:M:675573195826397195> **\n\nlet's get lucky 🙂",
           "color": 16711680,
           "fields": [
             {
               "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> crisem97\n<:Date:593930359985405983> __<t:1796497200:D>__",
+              "value": "<:LeaderX:1124529969926779050> Elenara\n<:Date:593930359985405983> __<t:1784652300:D>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:SignUps:593930418932285440> **13** (+3)\n<:Time:593930235658108939> __<t:1796497200:t>__",
+              "value": "<:SignUps:593930418932285440> **2**\n<:Time:593930235658108939> __<t:1784652300:t>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "⠀\n<:Countdown:858794526176444467> __<t:1796497200:R>__",
+              "value": "⠀\n<:Countdown:858794526176444467> __<t:1784652300:R>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Tank:878310168289505301>   **__Tank__ (2)**\n<:Tank:878310168289505301> `9` **Gyda Thorunn**\n<:Tank:878310168289505301> `17` **SirAlwayne**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (1)**\n<:Ranged:592446395596931072> `2` **Elanor**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Melee:734439523328720913>   **__Melee__ (3)**\n<:Melee:734439523328720913> `11` **Nithys**\n<:Melee:734439523328720913> `14` **Guardian Angel**\n<:Melee:734439523328720913> `18` **Sulva@sullivanwar**",
+              "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `1` **Elenara**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (6)**\n<:Ranged:592446395596931072> `1` **crisem97**\n<:Ranged:592446395596931072> `3` **Mr Formula 1**\n<:Ranged:592446395596931072> `7` **Strider.hyperloam**\n<:Ranged:592446395596931072> `10` **Jade Providance/**\n<:Ranged:592446395596931072> `16` **paranoidgnome**\n<:Ranged:592446395596931072> `19` **Cadabbra**",
+              "value": "‎",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Healer:898011741735235645>   **__Healer__ (2)**\n<:Healer:898011741735235645> `2` **Elanor**\n<:Healer:898011741735235645> `15` **ITzCrusader90**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Tentative:1551909992901378171> Tentative (3) : <:Ranged:592446395596931072> `5` **Mezotis@Mezotis#65885**, <:Tank:878310168289505301> `6` **thorhammern**, <:Tank:878310168289505301> `12` **Azazel@eatsomewaffles**\n<:Absence:1551910028926124052> Absence (3) :  `4` **Reinds/sojo12**,  `8` **Ellena**,  `13` **Healery C**",
-              "inline": false
-            },
-            {
-              "name": "‎",
-              "value": "-# **[Web View](https://raid-helper.xyz/event/1578364717452230718)** | **[Comp](https://raid-helper.xyz/raidplan/1578364717452230718)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20261205T190000Z%2F20261205T190000Z&text=adp%20training)** | [Premium](https://raid-helper.xyz/premium/)",
+              "value": "-# **[Web View](https://raid-helper.xyz/event/1528532276806156359)** | **[Comp](https://raid-helper.xyz/raidplan/1528532276806156359)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20260721T164500Z%2F20260721T164500Z&text=MDWP%20first%20boss%20farm)** | [Premium](https://raid-helper.xyz/premium/)",
               "inline": false
             }
           ],
@@ -581,7 +189,7 @@
             {
               "type": 3,
               "id": 2,
-              "custom_id": "event-1578364717452230718",
+              "custom_id": "event-1528532276806156359",
               "placeholder": "This event is closed.",
               "min_values": 1,
               "max_values": 1,
@@ -634,61 +242,56 @@
       ]
     },
     {
-      "id": "1577860524719210639",
-      "channel": "🔥│𝙳𝚎𝚟𝚘𝚞𝚛𝚎𝚛𝚜-𝙿𝚒𝚝",
+      "id": "1509496498675777556",
+      "channel": "🕸️│𝙳𝚎𝚖𝚘𝚗𝚠𝚎𝚋",
       "content": "",
       "embeds": [
         {
           "type": "rich",
-          "description": "**<:M:675573195826397195> <:D:675573194890936341> <:P:675573195797037057> <:E:675573195243388930> <:X:675573195889180686> <:P:675573195797037057> <:E:675573195243388930> <:R:675573195859820555> <:T:675573195436326923> <:R:675573195859820555> <:U:675573195486789643> <:N:675573195796906005> **",
+          "description": "**<:M:675573195826397195> <:D:675573194890936341> <:W:675573196128256003> <:P:675573195797037057> <:empty:592384590375550976> <:F:675573195465555979> <:U:675573195486789643> <:L:675573195704631296> <:L:675573195704631296> <:empty:592384590375550976> <:R:675573195859820555> <:U:675573195486789643> <:N:675573195796906005> **\n\nDo it and do it and do it and do it and do it all again! Demonweb invaders must die!  https://www.youtube.com/watch?v=EiqFcc_l_Kk",
           "color": 16711680,
           "fields": [
             {
               "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> Ellena\n<:Date:593930359985405983> __<t:1796298600:D>__",
+              "value": "<:LeaderX:1124529969926779050> Mio-Ava tonk\n<:Date:593930359985405983> __<t:1779991200:D>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:SignUps:593930418932285440> **1**\n<:Time:593930235658108939> __<t:1796298600:t>__",
+              "value": "<:SignUps:593930418932285440> **5**\n<:Time:593930235658108939> __<t:1779991200:t>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "⠀\n<:Countdown:858794526176444467> __<t:1796298600:R>__",
+              "value": "⠀\n<:Countdown:858794526176444467> __<t:1779991200:R>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Special:606127767528144917>   **__Tank__ (0):**",
+              "value": "<:Tank:878310168289505301>   **__Tank__ (1)**\n<:Tank:878310168289505301> `1` **Mio-Avatonk**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Black:606120236479021062>   **__ Paladin Healer/Cleric/Bard/Warlock Healer__ (0):**",
+              "value": "<:Melee:734439523328720913>   **__Melee__ (2)**\n<:Melee:734439523328720913> `4` **Reinds/sojo/sojo12**\n<:Melee:734439523328720913> `5` **BalvorFordragon**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:White:606120236743262238>   **__ DPS__ (1):**\n<:White:606120236743262238> `1` **Ellena**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (1)**\n<:Ranged:592446395596931072> `2` **Andealous**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "-# **[Web View](https://raid-helper.xyz/event/1577860524719210639)** | **[Comp](https://raid-helper.xyz/raidplan/1577860524719210639)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20261203T115000Z%2F20261203T115000Z&text=MDPexpertRUN)** | [Premium](https://raid-helper.xyz/premium/)",
+              "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `3` **Zagnafein**",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "-# **[Web View](https://raid-helper.xyz/event/1509496498675777556)** | **[Comp](https://raid-helper.xyz/raidplan/1509496498675777556)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20260528T180000Z%2F20260528T180000Z&text=MDWP%20full%20run)** | [Premium](https://raid-helper.xyz/premium/)",
               "inline": false
             }
           ],
-          "image": {
-            "url": "https://cdn.discordapp.com/attachments/1111531337116041266/1577860507745128509/PUNC2.png?ex=6b1958dc&is=6b18075c&hm=1b76b3aa38f6c16afcc6380d48f4663557a82f84f06d4765f7147addccd090c1&",
-            "proxy_url": "https://media.discordapp.net/attachments/1111531337116041266/1577860507745128509/PUNC2.png?ex=6b1958dc&is=6b18075c&hm=1b76b3aa38f6c16afcc6380d48f4663557a82f84f06d4765f7147addccd090c1&",
-            "width": 1448,
-            "height": 1086,
-            "content_type": "image/png",
-            "placeholder": "0TgGNYzGZTtvgpaFhZqIh39p+Hd2",
-            "placeholder_version": 1,
-            "flags": 0
-          },
           "content_scan_version": 4
         }
       ],
@@ -700,7 +303,7 @@
             {
               "type": 3,
               "id": 2,
-              "custom_id": "event-1577860524719210639",
+              "custom_id": "event-1509496498675777556",
               "placeholder": "This event is closed.",
               "min_values": 1,
               "max_values": 1,
@@ -708,26 +311,143 @@
               "options": [
                 {
                   "label": "Tank",
-                  "value": "606127767528144917-1",
+                  "value": "878310168289505301-1",
                   "emoji": {
-                    "id": "606127767528144917",
-                    "name": "Special"
+                    "id": "878310168289505301",
+                    "name": "Tank"
                   }
                 },
                 {
-                  "label": "Paladin Healer/Cleric/Bard/Warlock Healer",
-                  "value": "606120236479021062-2",
+                  "label": "Melee",
+                  "value": "734439523328720913-2",
                   "emoji": {
-                    "id": "606120236479021062",
-                    "name": "Black"
+                    "id": "734439523328720913",
+                    "name": "Melee"
                   }
                 },
                 {
-                  "label": "DPS",
-                  "value": "606120236743262238-3",
+                  "label": "Ranged",
+                  "value": "592446395596931072-3",
                   "emoji": {
-                    "id": "606120236743262238",
-                    "name": "White"
+                    "id": "592446395596931072",
+                    "name": "Ranged"
+                  }
+                },
+                {
+                  "label": "Healer",
+                  "value": "898011741735235645-4",
+                  "emoji": {
+                    "id": "898011741735235645",
+                    "name": "Healer"
+                  }
+                },
+                {
+                  "label": "Support",
+                  "value": "878310168344035338-5",
+                  "emoji": {
+                    "id": "878310168344035338",
+                    "name": "Support"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1507406059193499680",
+      "channel": "🕸️│𝙳𝚎𝚖𝚘𝚗𝚠𝚎𝚋",
+      "content": "",
+      "embeds": [
+        {
+          "type": "rich",
+          "url": "https://discord.com/channels/964991521524944956/1450566544575959210/1507406059193499680",
+          "title": "MDWP FIRST BOSS FARM FOR ORE AND MARLITH HAIR",
+          "description": "Mdwp",
+          "color": 16711680,
+          "fields": [
+            {
+              "name": "‎",
+              "value": "<:LeaderX:1124529969926779050> Reinds/sojo/sojo1\n<:Date:593930359985405983> __<t:1779507000:D>__",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:SignUps:593930418932285440> **1**\n<:Time:593930235658108939> __<t:1779507000:t>__",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "⠀\n<:Countdown:858794526176444467> __<t:1779507000:R>__",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Melee:734439523328720913>   **__Melee__ (1)**\n<:Melee:734439523328720913> `1` **Reinds/sojo/sojo12**",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "-# **[Web View](https://raid-helper.xyz/event/1507406059193499680)** | **[Comp](https://raid-helper.xyz/raidplan/1507406059193499680)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20260523T033000Z%2F20260523T033000Z&text=MDWP%20FIRST%20BOSS%20FARM%20FOR%20ORE%20AND%20MARLITH%20HAIR)** | [Premium](https://raid-helper.xyz/premium/)",
+              "inline": false
+            }
+          ],
+          "content_scan_version": 4
+        }
+      ],
+      "components": [
+        {
+          "type": 1,
+          "id": 1,
+          "components": [
+            {
+              "type": 3,
+              "id": 2,
+              "custom_id": "event-1507406059193499680",
+              "placeholder": "This event is closed.",
+              "min_values": 1,
+              "max_values": 1,
+              "disabled": true,
+              "options": [
+                {
+                  "label": "Tank",
+                  "value": "878310168289505301-1",
+                  "emoji": {
+                    "id": "878310168289505301",
+                    "name": "Tank"
+                  }
+                },
+                {
+                  "label": "Melee",
+                  "value": "734439523328720913-2",
+                  "emoji": {
+                    "id": "734439523328720913",
+                    "name": "Melee"
+                  }
+                },
+                {
+                  "label": "Ranged",
+                  "value": "592446395596931072-3",
+                  "emoji": {
+                    "id": "592446395596931072",
+                    "name": "Ranged"
+                  }
+                },
+                {
+                  "label": "Healer",
+                  "value": "898011741735235645-4",
+                  "emoji": {
+                    "id": "898011741735235645",
+                    "name": "Healer"
+                  }
+                },
+                {
+                  "label": "Support",
+                  "value": "878310168344035338-5",
+                  "emoji": {
+                    "id": "878310168344035338",
+                    "name": "Support"
                   }
                 }
               ]
@@ -753,39 +473,7 @@
         "Sulva@sullivanwar",
         "Tuldar",
         "crisem97",
-        "Jade Providance/J",
-        "Arasys"
-      ]
-    },
-    {
-      "id": "1579398840870772839",
-      "channelId": "1470322933766426715",
-      "channel": "🎓│𝙰𝚕𝚞𝚖𝚗𝚒-𝙷𝚊𝚕𝚕",
-      "postedAt": "2026-12-07T07:27:07.475000+00:00",
-      "title": "MDP TRAINING",
-      "eventDate": "2026-12-09",
-      "eventStart": "2026-12-10T01:00:00.000Z",
-      "organizer": "crisem97",
-      "participants": [
-        "crisem97",
-        "Ellena",
-        "Elanor"
-      ]
-    },
-    {
-      "id": "1579398635161129003",
-      "channelId": "1470322933766426715",
-      "channel": "🎓│𝙰𝚕𝚞𝚖𝚗𝚒-𝙷𝚊𝚕𝚕",
-      "postedAt": "2026-12-07T07:26:18.430000+00:00",
-      "title": "ADP FARM",
-      "eventDate": "2026-12-08",
-      "eventStart": "2026-12-08T19:00:00.000Z",
-      "organizer": "crisem97",
-      "participants": [
-        "crisem97",
-        "Regdar",
-        "Elanor",
-        "thorhammern"
+        "Jade Providance/J"
       ]
     },
     {
@@ -884,29 +572,6 @@
         "Sakuya@aksa0",
         "Elanor",
         "☠️BloodyVoid6"
-      ]
-    },
-    {
-      "id": "1577020188111405127",
-      "channelId": "1573157766456152145",
-      "channel": "🔥│𝙳𝚎𝚟𝚘𝚞𝚛𝚎𝚛𝚜-𝙿𝚒𝚝",
-      "postedAt": "2026-11-30T17:55:12.464000+00:00",
-      "title": "ADP TRAINING",
-      "eventDate": "2026-12-02",
-      "eventStart": "2026-12-02T19:00:00.000Z",
-      "organizer": "crisem97",
-      "participants": [
-        "Gyda Thorunn",
-        "MegaBertz",
-        "ugur_ksk/OrKo",
-        "Guardian Angel",
-        "Hoss",
-        "Tuldar",
-        "melody@machrist0",
-        "crisem97",
-        "Pantomime",
-        "Jade Providance/",
-        "Elanor"
       ]
     },
     {
@@ -3435,10 +3100,10 @@
     }
   ],
   "scanState": {
-    "lastFullScanAt": "2026-12-02T03:23:39.200Z",
+    "lastFullScanAt": "2026-12-09T11:53:27.875Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1579681748630118481"
+        "newestMessageId": "1579981538332774511"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3486,7 +3151,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1579350909744447499"
+        "newestMessageId": "1579958688503042119"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
@@ -3537,7 +3202,7 @@
         "newestMessageId": "1414027790038073354"
       },
       "1249849511103168573": {
-        "newestMessageId": "1579294272090406959"
+        "newestMessageId": "1580022893750779984"
       },
       "1309413801652650045": {
         "newestMessageId": "1309424181967847488"
@@ -3630,7 +3295,7 @@
         "newestMessageId": "1578064412101841108"
       },
       "1470322933766426715": {
-        "newestMessageId": "1579932293039005709"
+        "newestMessageId": "1580118279798784073"
       },
       "1475844331330863124": {
         "newestMessageId": "1558369854896209993"
@@ -3684,7 +3349,7 @@
         "newestMessageId": "1579211441360208074"
       },
       "1502387375668465755": {
-        "newestMessageId": "1507585147048820817"
+        "newestMessageId": "1579959078162272357"
       },
       "1505861450218864730": {
         "newestMessageId": "1505861726284025966"
