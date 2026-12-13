@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:19:48+00:00",
+  "generatedAt": "2026-12-13T10:39:12+00:00",
   "accountCount": 147,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -334,7 +334,7 @@
       "comment": "will take break from game , only keys and dailies",
       "joinDate": "2026-07-20T01:51:20",
       "originalJoinDate": "2026-06-19T06:48:35",
-      "lastOnline": "2026-12-11T10:17:04",
+      "lastOnline": "2026-12-13T05:33:37",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -600,8 +600,8 @@
       "comment": "",
       "joinDate": "2026-11-25T04:36:25",
       "originalJoinDate": "2026-11-25T04:36:25",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-13T05:34:35",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1230,8 +1230,8 @@
       "comment": "mjs/msod",
       "joinDate": "2026-07-04T19:27:26",
       "originalJoinDate": "2026-07-04T19:27:26",
-      "lastOnline": "2026-12-13T05:13:15",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1300,8 +1300,8 @@
       "comment": "",
       "joinDate": "2026-07-06T21:16:23",
       "originalJoinDate": "2026-07-04T19:27:26",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-13T05:30:54",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -2189,8 +2189,8 @@
     {
       "name": "Cardostyle",
       "account": "@ricardo#6922",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Barbarian",
       "level": "20",
       "comment": "",
@@ -2203,8 +2203,8 @@
     {
       "name": "Ava Crown",
       "account": "@ricardo#6922",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Cleric",
       "level": "20",
       "comment": "",
@@ -2343,8 +2343,8 @@
     {
       "name": "Crazy Eisklotz",
       "account": "@ricardo#6922",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Wizard",
       "level": "20",
       "comment": "",
@@ -2700,7 +2700,7 @@
       "comment": "",
       "joinDate": "2024-11-22T14:36:51",
       "originalJoinDate": "2024-11-22T14:36:51",
-      "lastOnline": "2026-12-13T05:11:31",
+      "lastOnline": "2026-12-13T05:26:42",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2728,7 +2728,7 @@
       "comment": "",
       "joinDate": "2024-11-22T14:37:44",
       "originalJoinDate": "2024-11-22T14:36:51",
-      "lastOnline": "2026-12-13T05:11:18",
+      "lastOnline": "2026-12-13T05:26:32",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2763,8 +2763,8 @@
     {
       "name": "Lucinda Marinca",
       "account": "@elipa#5429",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Warlock",
       "level": "20",
       "comment": "mjs/msh/adp",
@@ -2910,7 +2910,7 @@
       "comment": "Your guild clown/troll",
       "joinDate": "2026-06-09T12:05:29",
       "originalJoinDate": "2026-06-09T12:05:29",
-      "lastOnline": "2026-12-12T12:01:19",
+      "lastOnline": "2026-12-13T05:28:20",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3400,7 +3400,7 @@
       "comment": "",
       "joinDate": "2025-12-18T08:55:07",
       "originalJoinDate": "2025-09-23T05:13:34",
-      "lastOnline": "2026-12-13T05:06:40",
+      "lastOnline": "2026-12-13T05:21:38",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3764,8 +3764,8 @@
       "comment": "MJS/ADP/ASH",
       "joinDate": "2026-11-22T16:20:40",
       "originalJoinDate": "2026-11-22T16:20:40",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-13T05:27:02",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4044,7 +4044,7 @@
       "comment": "",
       "joinDate": "2026-04-21T11:56:34",
       "originalJoinDate": "2024-11-22T14:36:51",
-      "lastOnline": "2026-12-13T05:11:44",
+      "lastOnline": "2026-12-13T05:26:54",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4744,7 +4744,7 @@
       "comment": "",
       "joinDate": "2026-10-14T03:07:46",
       "originalJoinDate": "2026-10-14T03:07:46",
-      "lastOnline": "2026-12-13T05:03:11",
+      "lastOnline": "2026-12-13T05:29:43",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4940,8 +4940,8 @@
       "comment": "",
       "joinDate": "2026-10-13T21:57:23",
       "originalJoinDate": "2026-10-13T21:57:23",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-13T05:33:46",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -5052,8 +5052,8 @@
       "comment": "",
       "joinDate": "2026-11-26T14:28:45",
       "originalJoinDate": "2026-11-26T14:28:45",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-13T05:17:25",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -5290,8 +5290,8 @@
       "comment": "",
       "joinDate": "2026-12-04T17:29:48",
       "originalJoinDate": "2026-10-14T03:07:46",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-13T05:27:58",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -5338,6 +5338,26 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-13T05:37:56",
+      "kind": "rank",
+      "text": "Crazy Eisklotz@ricardo#6922's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-13T05:37:53",
+      "kind": "rank",
+      "text": "Cardostyle@ricardo#6922's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-13T05:37:50",
+      "kind": "rank",
+      "text": "Ava Crown@ricardo#6922's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-13T05:35:58",
+      "kind": "rank",
+      "text": "Lucinda Marinca@elipa#5429's guild rank is now Wayfarer"
+    },
     {
       "date": "2026-12-12T22:07:43",
       "kind": "join",
@@ -11815,6 +11835,24 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-13T05:26:11",
+      "player": "Silverbead",
+      "account": "@n00b#52235",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Barbarian Shaman",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-13T05:25:39",
+      "player": "Silverbead",
+      "account": "@n00b#52235",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 400000
+    },
     {
       "date": "2026-12-13T05:18:04",
       "player": "Elanor",
