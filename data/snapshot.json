@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T18:14:15+00:00",
-  "accountCount": 147,
+  "generatedAt": "2026-12-14T18:20:43+00:00",
+  "accountCount": 146,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
     "@acckund": "2026-08-26T01:34:35",
@@ -1457,8 +1457,8 @@
       "comment": "",
       "joinDate": "2026-08-13T00:06:00",
       "originalJoinDate": "2026-01-18T14:34:53",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-14T13:19:35",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -2484,20 +2484,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Silent",
-      "account": "@cheekiefemail",
-      "rank": "Officer",
-      "rankOrder": 6,
-      "class": "Wizard",
-      "level": "20",
-      "comment": "Main Dps",
-      "joinDate": "2024-03-19T14:42:19",
-      "originalJoinDate": "2024-03-19T14:42:19",
-      "lastOnline": "2026-09-14T15:26:41",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Nightmare OP",
       "account": "@gonnaeatu#7347",
       "rank": "Veteran",
@@ -2508,34 +2494,6 @@
       "joinDate": "2026-06-06T16:31:14",
       "originalJoinDate": "2026-04-25T21:27:06",
       "lastOnline": "2026-12-14T09:12:27",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "ToneDeaf",
-      "account": "@cheekiefemail",
-      "rank": "Officer",
-      "rankOrder": 6,
-      "class": "Bard",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2024-04-08T18:56:06",
-      "originalJoinDate": "2024-03-19T14:42:19",
-      "lastOnline": "2026-09-14T15:05:58",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Luna",
-      "account": "@cheekiefemail",
-      "rank": "Officer",
-      "rankOrder": 6,
-      "class": "Paladin",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2024-05-22T14:03:55",
-      "originalJoinDate": "2024-03-19T14:42:19",
-      "lastOnline": "2026-09-14T15:15:34",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2564,34 +2522,6 @@
       "joinDate": "2025-03-15T05:09:46",
       "originalJoinDate": "2025-03-15T05:09:46",
       "lastOnline": "2026-12-14T11:24:33",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Merlina",
-      "account": "@cheekiefemail",
-      "rank": "Officer",
-      "rankOrder": 6,
-      "class": "Cleric",
-      "level": "20",
-      "comment": "Main Heal",
-      "joinDate": "2024-06-18T17:14:19",
-      "originalJoinDate": "2024-03-19T14:42:19",
-      "lastOnline": "2026-09-14T15:15:16",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Itzy-Bitzy",
-      "account": "@cheekiefemail",
-      "rank": "Officer",
-      "rankOrder": 6,
-      "class": "Fighter",
-      "level": "20",
-      "comment": "Main Melee",
-      "joinDate": "2024-06-18T17:13:58",
-      "originalJoinDate": "2024-03-19T14:42:19",
-      "lastOnline": "2026-09-14T15:05:40",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2862,20 +2792,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Val",
-      "account": "@cheekiefemail",
-      "rank": "Officer",
-      "rankOrder": 6,
-      "class": "Warlock",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2024-11-10T20:04:11",
-      "originalJoinDate": "2024-03-19T14:42:19",
-      "lastOnline": "2026-09-14T15:05:22",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "sora",
       "account": "@standingkotabear",
       "rank": "Stalwart",
@@ -3114,34 +3030,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "BishBash",
-      "account": "@cheekiefemail",
-      "rank": "Officer",
-      "rankOrder": 6,
-      "class": "Barbarian",
-      "level": "20",
-      "comment": "Workshop, Invoke, Events",
-      "joinDate": "2025-04-01T07:38:32",
-      "originalJoinDate": "2024-03-19T14:42:19",
-      "lastOnline": "2026-09-14T15:05:03",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "RoRo",
-      "account": "@cheekiefemail",
-      "rank": "Officer",
-      "rankOrder": 6,
-      "class": "Rogue",
-      "level": "20",
-      "comment": "Invoke, Event and Guild",
-      "joinDate": "2025-04-01T07:38:16",
-      "originalJoinDate": "2024-03-19T14:42:19",
-      "lastOnline": "2026-09-14T15:04:46",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Drauga Belaruus",
       "account": "@wolfsonge",
       "rank": "Veteran",
@@ -3320,20 +3208,6 @@
       "joinDate": "2026-08-02T19:29:04",
       "originalJoinDate": "2026-01-20T20:54:47",
       "lastOnline": "2026-12-12T11:49:35",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Story",
-      "account": "@cheekiefemail",
-      "rank": "Officer",
-      "rankOrder": 6,
-      "class": "Bard",
-      "level": "2",
-      "comment": "Silent's Storage",
-      "joinDate": "2026-05-10T12:54:59",
-      "originalJoinDate": "2024-03-19T14:42:19",
-      "lastOnline": "2026-09-14T15:14:56",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4066,20 +3940,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Cheekie",
-      "account": "@cheekiefemail",
-      "rank": "Officer",
-      "rankOrder": 6,
-      "class": "Ranger",
-      "level": "20",
-      "comment": "Guild, Invoke, Events",
-      "joinDate": "2026-04-21T12:32:23",
-      "originalJoinDate": "2024-03-19T14:42:19",
-      "lastOnline": "2026-09-14T15:04:27",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Veyl",
       "account": "@zorlonix",
       "rank": "Officer",
@@ -4677,8 +4537,8 @@
       "comment": "",
       "joinDate": "2026-06-24T15:06:32",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": "2026-12-14T13:08:11",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4971,8 +4831,8 @@
       "comment": "",
       "joinDate": "2026-09-07T09:29:24",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-14T13:15:27",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -5341,6 +5201,56 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-14T13:17:33",
+      "kind": "exit",
+      "text": "Val@cheekiefemail was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-14T13:17:30",
+      "kind": "exit",
+      "text": "ToneDeaf@cheekiefemail was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-14T13:17:27",
+      "kind": "exit",
+      "text": "Story@cheekiefemail was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-14T13:17:25",
+      "kind": "exit",
+      "text": "Silent@cheekiefemail was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-14T13:17:23",
+      "kind": "exit",
+      "text": "RoRo@cheekiefemail was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-14T13:17:21",
+      "kind": "exit",
+      "text": "Merlina@cheekiefemail was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-14T13:17:19",
+      "kind": "exit",
+      "text": "Luna@cheekiefemail was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-14T13:17:16",
+      "kind": "exit",
+      "text": "Itzy-Bitzy@cheekiefemail was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-14T13:17:13",
+      "kind": "exit",
+      "text": "Cheekie@cheekiefemail was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-14T13:17:11",
+      "kind": "exit",
+      "text": "BishBash@cheekiefemail was kicked from the guild by Elanor@zorlonix"
+    },
     {
       "date": "2026-12-14T13:13:48",
       "kind": "rank",
