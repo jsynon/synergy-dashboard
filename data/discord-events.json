@@ -1,5 +1,24 @@
 {
-  "generatedAt": "2026-12-14T14:46:44.836Z",
+  "generatedAt": "2026-12-15T02:52:03.281Z",
   "guildId": "964991521524944956",
-  "events": []
+  "events": [
+    {
+      "id": "1582170801526939749",
+      "guildId": "964991521524944956",
+      "name": "MJS Farm Reschedule",
+      "startTime": "2026-12-15T22:00:00+00:00",
+      "endTime": "2026-12-15T23:00:00+00:00",
+      "location": "https://discord.com/channels/964991521524944956/1499641964243452025",
+      "recurring": false
+    },
+    {
+      "id": "1582143462176858182",
+      "guildId": "964991521524944956",
+      "name": "AJS/MJS",
+      "startTime": "2026-12-19T22:00:00+00:00",
+      "endTime": "2026-12-20T00:00:00+00:00",
+      "location": "https://discord.com/channels/964991521524944956/1499641964243452025/1582142457615745035",
+      "recurring": false
+    }
+  ]
 }
