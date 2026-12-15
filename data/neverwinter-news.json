@@ -1,9 +1,31 @@
 {
   "source": "https://www.playneverwinter.com/en/news",
   "api": "https://api.arcgames.com/v1.0/games/nw/news",
-  "generatedAt": "2026-12-09T11:53:06.569Z",
+  "generatedAt": "2026-12-15T17:06:39.452Z",
   "count": 100,
   "articles": [
+    {
+      "id": "11584523",
+      "title": "Patch Notes for 12/15/2026",
+      "summary": "Check out all the exciting changes coming to Neverwinter in our latest patch notes!",
+      "date": "2026-12-15",
+      "url": "https://www.playneverwinter.com/en/news-details/11584523",
+      "image": "https://pwimages-a.akamaihd.net/arc/3d/94/3d94ddae47e8502ca2521258ba0c78fb1795430082.png",
+      "platforms": [
+        "pc",
+        "ps",
+        "xbox"
+      ],
+      "tags": [
+        "nw-launcher",
+        "nw-patch-notes",
+        "nw-news",
+        "neverwinter",
+        "patch-notes",
+        "nw-xbox",
+        "nw-playstation"
+      ]
+    },
     {
       "id": "11584394",
       "title": "Patch Notes for 12/08/2026",
@@ -2003,25 +2025,6 @@
       ],
       "tags": [
         "nw-launcher",
-        "nw-news",
-        "neverwinter",
-        "nw-xbox",
-        "nw-playstation"
-      ]
-    },
-    {
-      "id": "11578725",
-      "title": "Red Harvest II: The Soul Collector is here",
-      "summary": "Red Harvest II: The Soul Collector will allow players to explore what remains of Szass Tam’s dreaded Doomvault.",
-      "date": "2025-11-26",
-      "url": "https://www.playneverwinter.com/en/news-details/11578725",
-      "image": "https://pwimages-a.akamaihd.net/arc/ea/45/ea45b2da20114d6bd4a148b92994ed7b1763473589.png",
-      "platforms": [
-        "pc",
-        "ps",
-        "xbox"
-      ],
-      "tags": [
         "nw-news",
         "neverwinter",
         "nw-xbox",

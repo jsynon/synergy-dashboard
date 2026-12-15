@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:53:02.812Z",
+  "generatedAt": "2026-12-15T17:07:49.268Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
   "messagesScanned": 3393,
@@ -66,15 +66,16 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b21a826&is=6b2056a6&hm=adadb138ee84cdc74bea99acc5bd769ad05e97721027c72641dccea7505241d3&",
-            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b21a826&is=6b2056a6&hm=adadb138ee84cdc74bea99acc5bd769ad05e97721027c72641dccea7505241d3&",
+            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b2250e6&is=6b20ff66&hm=c688a5336a420b354eac5993260d18462d804e7525002ecd67021a77ddc532fe&",
+            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b2250e6&is=6b20ff66&hm=c688a5336a420b354eac5993260d18462d804e7525002ecd67021a77ddc532fe&",
             "width": 512,
             "height": 512,
             "content_type": "image/jpeg",
             "placeholder": "27YJDwIWH2d2lniJNJiId2aIp894+4YJ",
             "placeholder_version": 1,
             "flags": 0
-          }
+          },
+          "content_scan_version": 4
         }
       ],
       "components": [
@@ -253,15 +254,16 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1284936923537870899/1582139841435664575/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b21aa0c&is=6b20588c&hm=0204df3d3ef47a5f61780d6ec30ff732454c27c725775f26d068494d6c953d57&",
-            "proxy_url": "https://media.discordapp.net/attachments/1284936923537870899/1582139841435664575/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b21aa0c&is=6b20588c&hm=0204df3d3ef47a5f61780d6ec30ff732454c27c725775f26d068494d6c953d57&",
+            "url": "https://cdn.discordapp.com/attachments/1284936923537870899/1582139841435664575/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b2252cc&is=6b21014c&hm=2ac17425e85aa8ea2d9cf533c05280a5c6629bfe05a2ca40500a0febe26c14e6&",
+            "proxy_url": "https://media.discordapp.net/attachments/1284936923537870899/1582139841435664575/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b2252cc&is=6b21014c&hm=2ac17425e85aa8ea2d9cf533c05280a5c6629bfe05a2ca40500a0febe26c14e6&",
             "width": 768,
             "height": 253,
             "content_type": "image/jpeg",
             "placeholder": "EJYFCoI1CLdpklinG4D0Fxk=",
             "placeholder_version": 1,
             "flags": 0
-          }
+          },
+          "content_scan_version": 4
         }
       ],
       "components": [
@@ -430,8 +432,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1284936923537870899/1581090713142173748/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b21cd79&is=6b207bf9&hm=e25d305de1a901161cd44ffcf8435062247054e6d7f5927f3135811845bc6f0e&",
-            "proxy_url": "https://media.discordapp.net/attachments/1284936923537870899/1581090713142173748/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b21cd79&is=6b207bf9&hm=e25d305de1a901161cd44ffcf8435062247054e6d7f5927f3135811845bc6f0e&",
+            "url": "https://cdn.discordapp.com/attachments/1284936923537870899/1581090713142173748/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b227639&is=6b2124b9&hm=0f1deb29c27e52f12272cdabe4a44133c113215527fcb37136460ee0484d30b7&",
+            "proxy_url": "https://media.discordapp.net/attachments/1284936923537870899/1581090713142173748/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b227639&is=6b2124b9&hm=0f1deb29c27e52f12272cdabe4a44133c113215527fcb37136460ee0484d30b7&",
             "width": 768,
             "height": 253,
             "content_type": "image/jpeg",
@@ -3225,7 +3227,7 @@
         "newestMessageId": "1404436089262833764"
       },
       "1201999851802591273": {
-        "newestMessageId": "1580974787516309747"
+        "newestMessageId": "1582412827052740812"
       },
       "1202325116147740743": {
         "newestMessageId": "1580964562596008132"
