@@ -130,8 +130,8 @@
     },
     {
       "name": "Winter Festival",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-31"
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-30"
     },
     {
       "name": "Earn Double Progress!",
@@ -145,8 +145,8 @@
     },
     {
       "name": "Winter Festival's Zenith!",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-07"
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-06"
     },
     {
       "name": "Wonders of Gond",
@@ -159,17 +159,12 @@
       "endDate": "2026-12-17"
     },
     {
-      "name": "Zone Expansion",
-      "startDate": "2027-01-11",
-      "endDate": "2027-01-11"
-    },
-    {
       "name": "Guild Mark Costs Discounted!",
       "startDate": "2027-01-21",
       "endDate": "2027-01-28"
     },
     {
-      "name": "Feast of Lanterns",
+      "name": "The Feast of Lanterns",
       "startDate": "2027-02-04",
       "endDate": "2027-02-11"
     },
@@ -177,6 +172,41 @@
       "name": "April Fowls",
       "startDate": "2027-03-25",
       "endDate": "2027-04-08"
+    },
+    {
+      "name": "Winter Gifts",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-24"
+    },
+    {
+      "name": "Astral Casket",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-24"
+    },
+    {
+      "name": "2x Currency: Icewind Dale",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-07"
+    },
+    {
+      "name": "2x Currency: Descent into Avernus",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-14"
+    },
+    {
+      "name": "Double Professions",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-14"
+    },
+    {
+      "name": "Siege of Neverwinter",
+      "startDate": "2027-01-13",
+      "endDate": "2027-02-03"
+    },
+    {
+      "name": "2x Currency: Storm King's Thunder",
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-21"
     }
   ]
 }
