@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T17:07:49.268Z",
+  "generatedAt": "2026-12-16T08:05:43.917Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3393,
+  "messagesScanned": 3392,
   "postsFound": 144,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **5** (+3)\n<:TimeX:1124529972883767398> __<t:1797717600:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **5** (+4)\n<:TimeX:1124529972883767398> __<t:1797717600:t>__",
               "inline": true
             },
             {
@@ -51,12 +51,12 @@
             },
             {
               "name": "‎",
-              "value": "<:Bench:1551909915155767378> Bench (2) : <:Melee:734439523328720913> `2` **DCooked**, <:Melee:734439523328720913> `3` **EsKay**",
+              "value": "<:Bench:1551909915155767378> Bench (3) : <:Melee:734439523328720913> `2` **DCooked**, <:Melee:734439523328720913> `3` **EsKay**, <:Healer:898011741735235645> `10` **Zerospace**",
               "inline": false
             },
             {
               "name": "‎",
-              "value": "<:Tentative:1551909992901378171> Tentative (1) : <:Ranged:592446395596931072> `6` **Amaya**",
+              "value": "<:Tentative:1551909992901378171> Tentative (1) : <:Ranged:592446395596931072> `6` **Amaya**\n<:Absence:1551910028926124052> Absence (1) :  `9` **Balvor Fordragon**",
               "inline": false
             },
             {
@@ -66,8 +66,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b2250e6&is=6b20ff66&hm=c688a5336a420b354eac5993260d18462d804e7525002ecd67021a77ddc532fe&",
-            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b2250e6&is=6b20ff66&hm=c688a5336a420b354eac5993260d18462d804e7525002ecd67021a77ddc532fe&",
+            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b22f9a6&is=6b21a826&hm=47c53530265e483098e4e19f189b0591546705f21f426973de4182ff543f8d85&",
+            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b22f9a6&is=6b21a826&hm=47c53530265e483098e4e19f189b0591546705f21f426973de4182ff543f8d85&",
             "width": 512,
             "height": 512,
             "content_type": "image/jpeg",
@@ -197,276 +197,6 @@
                 "id": "1199145171707772949",
                 "name": "Settings"
               }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1582140055936307403",
-      "channel": "🧊│𝙹𝚘𝚝𝚞𝚗𝚜𝚔𝚊𝚛",
-      "content": "",
-      "embeds": [
-        {
-          "type": "rich",
-          "description": "**<:M:675573195826397195> <:J:675573195402641409> <:S:675573196396691496> <:empty:592384590375550976> <:F:675573195465555979> <:A:675573195029479424> <:R:675573195859820555> <:M:675573195826397195> <:empty:592384590375550976> <:R:675573195859820555> <:E:675573195243388930> <:S:675573196396691496> <:C:675573195100782593> <:H:675573195365154853> <:E:675573195243388930> <:D:675573194890936341> <:U:675573195486789643> <:L:675573195704631296> <:E:675573195243388930> **\n\nLet's actually farm some MJS this time",
-          "color": 3447003,
-          "fields": [
-            {
-              "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> Amaya\n<:DateX:1124529967611523272> __<t:1797372000:D>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **5** (+1)\n<:TimeX:1124529972883767398> __<t:1797372000:t>__ - <t:1797375600:t>",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1797372000:R>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Melee:734439523328720913>   **__Melee__ (1)**\n<:Melee:734439523328720913> `3` **EsKay**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (3)**\n<:Ranged:592446395596931072> `1` **Amaya**\n<:Ranged:592446395596931072> `2` **Alune**\n<:Ranged:592446395596931072> `5` **Mezotis@Mezo**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Support:878310168344035338>   **__Support__ (1)**\n<:Support:878310168344035338> `6` **Jade Providan**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Tentative:1551909992901378171> Tentative (1) : <:Ranged:592446395596931072> `4` **Elanor**",
-              "inline": false
-            },
-            {
-              "name": "‎",
-              "value": "-# **[Web View](https://raid-helper.xyz/event/1582140055936307403)** | **[Comp](https://raid-helper.xyz/raidplan/1582140055936307403)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20261215T220000Z%2F20261215T230000Z&text=MJS%20Farm%20reschedule)** | [Premium](https://raid-helper.xyz/premium/)",
-              "inline": false
-            }
-          ],
-          "image": {
-            "url": "https://cdn.discordapp.com/attachments/1284936923537870899/1582139841435664575/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b2252cc&is=6b21014c&hm=2ac17425e85aa8ea2d9cf533c05280a5c6629bfe05a2ca40500a0febe26c14e6&",
-            "proxy_url": "https://media.discordapp.net/attachments/1284936923537870899/1582139841435664575/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b2252cc&is=6b21014c&hm=2ac17425e85aa8ea2d9cf533c05280a5c6629bfe05a2ca40500a0febe26c14e6&",
-            "width": 768,
-            "height": 253,
-            "content_type": "image/jpeg",
-            "placeholder": "EJYFCoI1CLdpklinG4D0Fxk=",
-            "placeholder_version": 1,
-            "flags": 0
-          },
-          "content_scan_version": 4
-        }
-      ],
-      "components": [
-        {
-          "type": 1,
-          "id": 1,
-          "components": [
-            {
-              "type": 2,
-              "id": 2,
-              "custom_id": "event-878310168289505301-1",
-              "style": 1,
-              "label": "Tank",
-              "emoji": {
-                "id": "878310168289505301",
-                "name": "Tank"
-              }
-            },
-            {
-              "type": 2,
-              "id": 3,
-              "custom_id": "event-734439523328720913-2",
-              "style": 1,
-              "label": "Melee",
-              "emoji": {
-                "id": "734439523328720913",
-                "name": "Melee"
-              }
-            },
-            {
-              "type": 2,
-              "id": 4,
-              "custom_id": "event-592446395596931072-3",
-              "style": 1,
-              "label": "Ranged",
-              "emoji": {
-                "id": "592446395596931072",
-                "name": "Ranged"
-              }
-            },
-            {
-              "type": 2,
-              "id": 5,
-              "custom_id": "event-898011741735235645-4",
-              "style": 1,
-              "label": "Healer",
-              "emoji": {
-                "id": "898011741735235645",
-                "name": "Healer"
-              }
-            },
-            {
-              "type": 2,
-              "id": 6,
-              "custom_id": "event-878310168344035338-5",
-              "style": 1,
-              "label": "Support",
-              "emoji": {
-                "id": "878310168344035338",
-                "name": "Support"
-              }
-            }
-          ]
-        },
-        {
-          "type": 1,
-          "id": 7,
-          "components": [
-            {
-              "type": 2,
-              "id": 8,
-              "custom_id": "event-1551909915155767378-6",
-              "style": 2,
-              "label": "Bench",
-              "emoji": {
-                "id": "1551909915155767378",
-                "name": "Bench"
-              }
-            },
-            {
-              "type": 2,
-              "id": 9,
-              "custom_id": "event-1551909947820998698-7",
-              "style": 2,
-              "label": "Late",
-              "emoji": {
-                "id": "1551909947820998698",
-                "name": "Late"
-              }
-            },
-            {
-              "type": 2,
-              "id": 10,
-              "custom_id": "event-1551909992901378171-8",
-              "style": 2,
-              "label": "Tentative",
-              "emoji": {
-                "id": "1551909992901378171",
-                "name": "Tentative"
-              }
-            },
-            {
-              "type": 2,
-              "id": 11,
-              "custom_id": "event-1551910028926124052-9",
-              "style": 2,
-              "label": "Absence",
-              "emoji": {
-                "id": "1551910028926124052",
-                "name": "Absence"
-              }
-            },
-            {
-              "type": 2,
-              "id": 12,
-              "custom_id": "signupsettings-1582140055936307403",
-              "style": 2,
-              "emoji": {
-                "id": "1199145171707772949",
-                "name": "Settings"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1581090855639453777",
-      "channel": "🧊│𝙹𝚘𝚝𝚞𝚗𝚜𝚔𝚊𝚛",
-      "content": "",
-      "embeds": [
-        {
-          "type": "rich",
-          "description": "**<:M:675573195826397195> <:J:675573195402641409> <:S:675573196396691496> <:empty:592384590375550976> <:F:675573195465555979> <:A:675573195029479424> <:R:675573195859820555> <:M:675573195826397195> **\n\nlets farm some dust and gear!",
-          "color": 16711680,
-          "fields": [
-            {
-              "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> Amaya\n<:Date:593930359985405983> __<t:1797199200:D>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:SignUps:593930418932285440> **4** (+1)\n<:Time:593930235658108939> __<t:1797199200:t>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "⠀\n<:Countdown:858794526176444467> __<t:1797199200:R>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Yes:596014739398721536> `1` **Alune**\n<:Yes:596014739398721536> `2` **Hoss (kara)**\n<:Yes:596014739398721536> `4` **Mezotis@Mezotis#65885**\n<:Yes:596014739398721536> `5` **avion**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Tentative:1551909992901378171> Tentative (1) :  `6` **Zerospace**\n<:Absence:1551910028926124052> Absence (5) :  `3` **ShadowSage**,  `7` **Rilay**,  `8` **Amaya**,  `9` **Elanor**,  `10` **EsKay**",
-              "inline": false
-            },
-            {
-              "name": "‎",
-              "value": "-# **[Web View](https://raid-helper.xyz/event/1581090855639453777)** | **[Comp](https://raid-helper.xyz/raidplan/1581090855639453777)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20261213T220000Z%2F20261213T220000Z&text=MJS%20Farm)** | [Premium](https://raid-helper.xyz/premium/) | <#964991521524944960>",
-              "inline": false
-            }
-          ],
-          "image": {
-            "url": "https://cdn.discordapp.com/attachments/1284936923537870899/1581090713142173748/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b227639&is=6b2124b9&hm=0f1deb29c27e52f12272cdabe4a44133c113215527fcb37136460ee0484d30b7&",
-            "proxy_url": "https://media.discordapp.net/attachments/1284936923537870899/1581090713142173748/neverwinter-bitingcold-768x253-1523624894.jpg?ex=6b227639&is=6b2124b9&hm=0f1deb29c27e52f12272cdabe4a44133c113215527fcb37136460ee0484d30b7&",
-            "width": 768,
-            "height": 253,
-            "content_type": "image/jpeg",
-            "placeholder": "EJYFCoI1CLdpklinG4D0Jxk=",
-            "placeholder_version": 1,
-            "flags": 0
-          },
-          "content_scan_version": 4
-        }
-      ],
-      "components": [
-        {
-          "type": 1,
-          "id": 1,
-          "components": [
-            {
-              "type": 3,
-              "id": 2,
-              "custom_id": "event-1581090855639453777",
-              "placeholder": "This event is closed.",
-              "min_values": 1,
-              "max_values": 1,
-              "disabled": true,
-              "options": [
-                {
-                  "label": "Yes",
-                  "value": "596014739398721536-1",
-                  "emoji": {
-                    "id": "596014739398721536",
-                    "name": "Yes"
-                  }
-                }
-              ]
             }
           ]
         }
@@ -3254,7 +2984,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1581625931582410794"
+        "newestMessageId": "1582501446476374099"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
@@ -3449,7 +3179,7 @@
         "newestMessageId": "1516871022614413363"
       },
       "1499641964243452025": {
-        "newestMessageId": "1582144211334201500"
+        "newestMessageId": "1582487847389364397"
       },
       "1502387375668465755": {
         "newestMessageId": "1579959078162272357"
