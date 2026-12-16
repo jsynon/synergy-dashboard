@@ -1,9 +1,29 @@
 {
   "source": "https://www.playneverwinter.com/en/news",
   "api": "https://api.arcgames.com/v1.0/games/nw/news",
-  "generatedAt": "2026-12-15T17:06:39.452Z",
+  "generatedAt": "2026-12-16T18:57:36.220Z",
   "count": 100,
   "articles": [
+    {
+      "id": "11584346",
+      "title": "The Winter Festival of Simril",
+      "summary": "It’s time for the return of Simril’s Winter Festival!",
+      "date": "2026-12-16",
+      "url": "https://www.playneverwinter.com/en/news-details/11584346",
+      "image": "https://pwimages-a.akamaihd.net/arc/3d/84/3d847051b469d45e08110f4ce403640b1765466747.png",
+      "platforms": [
+        "pc",
+        "ps",
+        "xbox"
+      ],
+      "tags": [
+        "nw-news",
+        "neverwinter",
+        "nw-events",
+        "nw-xbox",
+        "nw-playstation"
+      ]
+    },
     {
       "id": "11584523",
       "title": "Patch Notes for 12/15/2026",
@@ -2007,26 +2027,6 @@
         "nw-news",
         "neverwinter",
         "patch-notes",
-        "nw-xbox",
-        "nw-playstation"
-      ]
-    },
-    {
-      "id": "11578950",
-      "title": "2x Descent Into Avernus Currency",
-      "summary": "No devil or demon can stop you from completing the Descent Into Avernus Campaign!",
-      "date": "2025-12-01",
-      "url": "https://www.playneverwinter.com/en/news-details/11578950",
-      "image": "https://pwimages-a.akamaihd.net/arc/40/84/40846f1e1b40ef391fa807609e4776fb1764585427.jpg",
-      "platforms": [
-        "pc",
-        "ps",
-        "xbox"
-      ],
-      "tags": [
-        "nw-launcher",
-        "nw-news",
-        "neverwinter",
         "nw-xbox",
         "nw-playstation"
       ]
