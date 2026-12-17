@@ -363,6 +363,19 @@ function signupTotal(event) {
   return event.attestedFilled ? Math.max(count, MIN_RUN_SIGNUPS) : count;
 }
 
+// A sign-up post for a run that has not happened yet is not a hosted
+// or attended run. Posts carry the run's start instant when the
+// collector could read it; otherwise fall back to the run's Eastern
+// calendar date compared with today in Eastern.
+function runHasHappened(event) {
+  const start = parseDate(event.eventStart);
+  if (start) return start <= new Date();
+  const date = String(event.eventDate || "").slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return true;
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  return date <= today;
+}
+
 // Runs restored from an organizer's own Raid-Helper records, for
 // sign-up posts that no longer exist (their channels were deleted in
 // the late-2025 reorganization). The collector never writes the
@@ -382,6 +395,7 @@ function buildEventHost(raidData) {
     const raw = String(event.organizer || "").trim();
     if (!raw || INELIGIBLE_HOSTS.has(raw)) continue;
     const name = HOST_NAME_ALIASES.get(raw) || raw;
+    if (!runHasHappened(event)) continue;
     if (signupTotal(event) < MIN_RUN_SIGNUPS) continue;
     if (!byHost.has(name)) byHost.set(name, { name, count: 0, first: null, latest: null });
     const entry = byHost.get(name);
@@ -457,6 +471,7 @@ const INELIGIBLE_PARTICIPANTS = new Set(["Vega", "Sakuya@aksa07", "HenryTheHorse
 function buildParticipants(raidData) {
   const byMember = new Map();
   for (const event of raidData.events || []) {
+    if (!runHasHappened(event)) continue;
     const names = new Set();
     for (const raw of event.participants || []) {
       const trimmed = String(raw || "").trim();

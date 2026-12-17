@@ -310,6 +310,16 @@
       const signupTotal = (event) => event.attestedFilled
         ? Math.max(5, (event.participants || []).length)
         : (event.participants || []).length;
+      // Like the boards: a sign-up post for a run that has not
+      // happened yet does not count as hosted or attended.
+      const runHasHappened = (event) => {
+        const start = event.eventStart ? new Date(event.eventStart) : null;
+        if (start && !Number.isNaN(start.getTime())) return start <= new Date();
+        const date = String(event.eventDate || "").slice(0, 10);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return true;
+        const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+        return date <= today;
+      };
       const hostCounts = new Map();
       (raidEvents || []).forEach((event) => {
         const raw = String(event.organizer || "").trim();
@@ -317,6 +327,7 @@
         const name = hostAliases.get(raw) || raw;
         // Like the Event Host board: a run counts only when it drew
         // at least 5 sign-ups in total (standing rule, 2026-11-21).
+        if (!runHasHappened(event)) return;
         if (signupTotal(event) < 5) return;
         hostCounts.set(name, (hostCounts.get(name) || 0) + 1);
       });
@@ -371,6 +382,7 @@
       const ineligibleParticipants = new Set(["Vega", "Sakuya@aksa07", "HenryTheHorse"]);
       const participantCounts = new Map();
       (raidEvents || []).forEach((event) => {
+        if (!runHasHappened(event)) return;
         const names = new Set();
         (event.participants || []).forEach((rawName) => {
           const trimmed = String(rawName || "").trim();
