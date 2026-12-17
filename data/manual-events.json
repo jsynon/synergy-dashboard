@@ -210,8 +210,13 @@
     },
     {
       "name": "Zone Expansion",
-      "startDate": "2027-01-11",
-      "endDate": "2027-01-11"
+      "startDate": "2027-02-09",
+      "endDate": "2027-02-09"
+    },
+    {
+      "name": "Challenge of the Gods",
+      "startDate": "2027-05-12",
+      "endDate": "2027-05-19"
     }
   ]
 }
