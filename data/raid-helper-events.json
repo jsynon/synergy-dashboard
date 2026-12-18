@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T23:39:54.444Z",
-  "channelsScanned": 98,
+  "generatedAt": "2026-12-18T05:28:44.528Z",
+  "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3393,
+  "messagesScanned": 3380,
   "postsFound": 142,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -3147,13 +3147,10 @@
         "newestMessageId": "1565571928775721063"
       },
       "1555587717201403954": {
-        "newestMessageId": "1583248160296407071"
+        "newestMessageId": "1583284182526722171"
       },
       "1556404759613935718": {
         "newestMessageId": "1556406147022458890"
-      },
-      "1556493899801821295": {
-        "newestMessageId": "1578472605906763850"
       },
       "1557430233055891466": {
         "newestMessageId": "1562977876976865313"
