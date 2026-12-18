@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T12:51:15.668Z",
+  "generatedAt": "2026-12-18T13:55:37.849Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3385,
+  "messagesScanned": 3386,
   "postsFound": 143,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -26,12 +26,17 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **0**\n<:TimeX:1124529972883767398> __<t:1797706800:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **1**\n<:TimeX:1124529972883767398> __<t:1797706800:t>__",
               "inline": true
             },
             {
               "name": "‎",
               "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1797706800:R>__",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (1)**\n<:Ranged:592446395596931072> `1` **Mepikchulite**",
               "inline": true
             },
             {
@@ -184,12 +189,17 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **5** (+4)\n<:TimeX:1124529972883767398> __<t:1797717600:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **6** (+4)\n<:TimeX:1124529972883767398> __<t:1797717600:t>__",
               "inline": true
             },
             {
               "name": "‎",
               "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1797717600:R>__",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Tank:878310168289505301>   **__Tank__ (1)**\n<:Tank:878310168289505301> `11` **Tib**",
               "inline": true
             },
             {
@@ -200,11 +210,6 @@
             {
               "name": "‎",
               "value": "<:Support:878310168344035338>   **__Support__ (1)**\n<:Support:878310168344035338> `5` **Rilay**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "‎",
               "inline": true
             },
             {
@@ -371,7 +376,9 @@
       "eventDate": "2026-12-19",
       "eventStart": "2026-12-19T19:00:00.000Z",
       "organizer": "Mepikchulite",
-      "participants": []
+      "participants": [
+        "Mepikchulite"
+      ]
     },
     {
       "id": "1582142457615745035",
@@ -383,6 +390,7 @@
       "eventStart": "2026-12-19T22:00:00.000Z",
       "organizer": "Alune",
       "participants": [
+        "Tib",
         "Alune",
         "Elanor",
         "Mezotis@Mezo",
@@ -3193,7 +3201,7 @@
         "newestMessageId": "1474473646503231814"
       },
       "1450567085666074766": {
-        "newestMessageId": "1583442862354210949"
+        "newestMessageId": "1583481765069070439"
       },
       "1450567262959308851": {
         "newestMessageId": "1511353712256487515"
