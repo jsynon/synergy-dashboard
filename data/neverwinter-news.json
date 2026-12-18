@@ -1,9 +1,28 @@
 {
   "source": "https://www.playneverwinter.com/en/news",
   "api": "https://api.arcgames.com/v1.0/games/nw/news",
-  "generatedAt": "2026-12-16T18:57:36.220Z",
+  "generatedAt": "2026-12-18T12:50:23.186Z",
   "count": 100,
   "articles": [
+    {
+      "id": "11582595",
+      "title": "Neverwinter Roadmap",
+      "summary": "A look ahead!",
+      "date": "2026-12-18",
+      "url": "https://www.playneverwinter.com/en/news-details/11582595",
+      "image": "https://pwimages-a.akamaihd.net/arc/e6/3f/e63f18744c8ad4fa98d2518e9e816f541797590738.png",
+      "platforms": [
+        "pc",
+        "ps",
+        "xbox"
+      ],
+      "tags": [
+        "nw-news",
+        "neverwinter",
+        "nw-xbox",
+        "nw-playstation"
+      ]
+    },
     {
       "id": "11584346",
       "title": "The Winter Festival of Simril",
@@ -184,25 +203,6 @@
         "nw-news",
         "neverwinter",
         "patch-notes",
-        "nw-xbox",
-        "nw-playstation"
-      ]
-    },
-    {
-      "id": "11582595",
-      "title": "Neverwinter Roadmap",
-      "summary": "A look ahead!",
-      "date": "2026-11-18",
-      "url": "https://www.playneverwinter.com/en/news-details/11582595",
-      "image": "https://pwimages-a.akamaihd.net/arc/89/bd/89bdacae0692b65a9059ace7aa2653ba1795005903.png",
-      "platforms": [
-        "pc",
-        "ps",
-        "xbox"
-      ],
-      "tags": [
-        "nw-news",
-        "neverwinter",
         "nw-xbox",
         "nw-playstation"
       ]
