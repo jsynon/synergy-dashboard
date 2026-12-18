@@ -1,9 +1,29 @@
 {
   "source": "https://www.playneverwinter.com/en/news",
   "api": "https://api.arcgames.com/v1.0/games/nw/news",
-  "generatedAt": "2026-12-18T12:50:23.186Z",
+  "generatedAt": "2026-12-18T18:08:54.991Z",
   "count": 100,
   "articles": [
+    {
+      "id": "11584718",
+      "title": "Recap: NW Next Stream - M34 Zone Expansion",
+      "summary": "Check out our latest Neverwinter Next stream!",
+      "date": "2026-12-18",
+      "url": "https://www.playneverwinter.com/en/news-details/11584718",
+      "image": "https://pwimages-a.akamaihd.net/arc/f4/67/f467567e485297ac245a29d14e8573341797603807.png",
+      "platforms": [
+        "pc",
+        "ps",
+        "xbox"
+      ],
+      "tags": [
+        "nw-launcher",
+        "nw-news",
+        "nw-events",
+        "nw-xbox",
+        "nw-playstation"
+      ]
+    },
     {
       "id": "11582595",
       "title": "Neverwinter Roadmap",
@@ -2005,28 +2025,6 @@
         "nw-launcher",
         "nw-news",
         "neverwinter",
-        "nw-xbox",
-        "nw-playstation"
-      ]
-    },
-    {
-      "id": "11578980",
-      "title": "Patch Notes For 12/02/25",
-      "summary": "Check out all the exciting changes coming to Neverwinter in our latest patch notes!",
-      "date": "2025-12-02",
-      "url": "https://www.playneverwinter.com/en/news-details/11578980",
-      "image": "https://pwimages-a.akamaihd.net/arc/27/92/27929a9c52e562d671588a0d9eded57d1764680219.png",
-      "platforms": [
-        "pc",
-        "ps",
-        "xbox"
-      ],
-      "tags": [
-        "nw-launcher",
-        "nw-patch-notes",
-        "nw-news",
-        "neverwinter",
-        "patch-notes",
         "nw-xbox",
         "nw-playstation"
       ]

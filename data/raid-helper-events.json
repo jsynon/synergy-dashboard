@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T13:55:37.849Z",
+  "generatedAt": "2026-12-18T18:10:05.100Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3386,
+  "messagesScanned": 3387,
   "postsFound": 143,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -45,7 +45,7 @@
               "inline": false
             }
           ],
-          "content_scan_version": 0
+          "content_scan_version": 4
         }
       ],
       "components": [
@@ -189,7 +189,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **6** (+4)\n<:TimeX:1124529972883767398> __<t:1797717600:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **7** (+4)\n<:TimeX:1124529972883767398> __<t:1797717600:t>__",
               "inline": true
             },
             {
@@ -204,7 +204,7 @@
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (4)**\n<:Ranged:592446395596931072> `1` **Alune**\n<:Ranged:592446395596931072> `4` **Elanor**\n<:Ranged:592446395596931072> `7` **Mezotis@Mezo**\n<:Ranged:592446395596931072> `8` **Jade Providan**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (5)**\n<:Ranged:592446395596931072> `1` **Alune**\n<:Ranged:592446395596931072> `4` **Elanor**\n<:Ranged:592446395596931072> `7` **Mezotis@Mezo**\n<:Ranged:592446395596931072> `8` **Jade Providan**\n<:Ranged:592446395596931072> `12` **Woodenwolf/**",
               "inline": true
             },
             {
@@ -395,6 +395,7 @@
         "Elanor",
         "Mezotis@Mezo",
         "Jade Providan",
+        "Woodenwolf/",
         "Rilay"
       ]
     },
@@ -3057,7 +3058,7 @@
     "lastFullScanAt": "2026-12-16T18:57:53.058Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1583265357987053690"
+        "newestMessageId": "1583535935629434982"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3078,7 +3079,7 @@
         "newestMessageId": "1404436089262833764"
       },
       "1201999851802591273": {
-        "newestMessageId": "1583437912794603540"
+        "newestMessageId": "1583492296777670670"
       },
       "1202325116147740743": {
         "newestMessageId": "1580964562596008132"
@@ -3201,7 +3202,7 @@
         "newestMessageId": "1474473646503231814"
       },
       "1450567085666074766": {
-        "newestMessageId": "1583481765069070439"
+        "newestMessageId": "1583518877860503573"
       },
       "1450567262959308851": {
         "newestMessageId": "1511353712256487515"
@@ -3249,7 +3250,7 @@
         "newestMessageId": "1578064412101841108"
       },
       "1470322933766426715": {
-        "newestMessageId": "1580457504196923553"
+        "newestMessageId": "1583543042239893606"
       },
       "1475844331330863124": {
         "newestMessageId": "1558369854896209993"
