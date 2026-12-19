@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:02:48.892Z",
+  "generatedAt": "2026-12-19T01:21:56.105Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
   "messagesScanned": 3389,
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **1**\n<:TimeX:1124529972883767398> __<t:1797706800:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **3**\n<:TimeX:1124529972883767398> __<t:1797706800:t>__",
               "inline": true
             },
             {
@@ -36,7 +36,7 @@
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (1)**\n<:Ranged:592446395596931072> `1` **Mepikchulite**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (3)**\n<:Ranged:592446395596931072> `1` **Mepikchulite**\n<:Ranged:592446395596931072> `2` **Amaya**\n<:Ranged:592446395596931072> `3` **Elanor**",
               "inline": true
             },
             {
@@ -377,7 +377,9 @@
       "eventStart": "2026-12-19T19:00:00.000Z",
       "organizer": "Mepikchulite",
       "participants": [
-        "Mepikchulite"
+        "Mepikchulite",
+        "Amaya",
+        "Elanor"
       ]
     },
     {
@@ -3250,7 +3252,7 @@
         "newestMessageId": "1578064412101841108"
       },
       "1470322933766426715": {
-        "newestMessageId": "1583543042239893606"
+        "newestMessageId": "1583637079642873868"
       },
       "1475844331330863124": {
         "newestMessageId": "1558369854896209993"
