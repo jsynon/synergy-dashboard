@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T07:58:09.195Z",
+  "generatedAt": "2026-12-19T14:15:19.199Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3389,
+  "messagesScanned": 3390,
   "postsFound": 143,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -229,8 +229,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b26ee26&is=6b259ca6&hm=1c3a1aac3328895ccfaa1ad8c64d20fe070aa1744db77a4ea9d892e41a8ba75b&",
-            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b26ee26&is=6b259ca6&hm=1c3a1aac3328895ccfaa1ad8c64d20fe070aa1744db77a4ea9d892e41a8ba75b&",
+            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b2796e6&is=6b264566&hm=92ef10a8cd835fb819db014793d02ad9e26efc120bc9843eaa3a8e8d86da6073&",
+            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b2796e6&is=6b264566&hm=92ef10a8cd835fb819db014793d02ad9e26efc120bc9843eaa3a8e8d86da6073&",
             "width": 512,
             "height": 512,
             "content_type": "image/jpeg",
@@ -3060,7 +3060,7 @@
     "lastFullScanAt": "2026-12-16T18:57:53.058Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1583557377314132081"
+        "newestMessageId": "1583849904466305275"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3108,7 +3108,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1583452775797489675"
+        "newestMessageId": "1583788971727528057"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
@@ -3252,7 +3252,7 @@
         "newestMessageId": "1578064412101841108"
       },
       "1470322933766426715": {
-        "newestMessageId": "1583738676553326603"
+        "newestMessageId": "1583847262247985374"
       },
       "1475844331330863124": {
         "newestMessageId": "1558369854896209993"
@@ -3327,7 +3327,7 @@
         "newestMessageId": "1565571928775721063"
       },
       "1555587717201403954": {
-        "newestMessageId": "1583591847329136814"
+        "newestMessageId": "1583831376556335240"
       },
       "1556404759613935718": {
         "newestMessageId": "1556406147022458890"
