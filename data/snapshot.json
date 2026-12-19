@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T00:48:19+00:00",
-  "accountCount": 147,
+  "generatedAt": "2026-12-19T00:59:48+00:00",
+  "accountCount": 146,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
     "@acckund": "2026-08-26T01:34:35",
@@ -226,8 +226,8 @@
       "comment": "Heals/DPS. +ASH/ADP/AJS",
       "joinDate": "2025-12-21T09:55:00",
       "originalJoinDate": "2025-12-21T09:55:00",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-18T19:56:35",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1248,8 +1248,8 @@
       "comment": "ASH,ADP & AJS",
       "joinDate": "2025-12-22T20:05:08",
       "originalJoinDate": "2025-12-21T09:55:00",
-      "lastOnline": "2026-12-18T19:33:14",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1458,8 +1458,8 @@
       "comment": "",
       "joinDate": "2026-08-13T00:06:00",
       "originalJoinDate": "2026-01-18T14:34:53",
-      "lastOnline": "2026-12-17T22:14:55",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2018,8 +2018,8 @@
       "comment": "Evilyn's baby boy ^^",
       "joinDate": "2026-07-02T13:21:49",
       "originalJoinDate": "2026-02-13T09:40:40",
-      "lastOnline": "2026-12-18T12:22:26",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2144,8 +2144,8 @@
       "comment": "+msh +mjs +adp",
       "joinDate": "2026-02-13T09:40:40",
       "originalJoinDate": "2026-02-13T09:40:40",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-18T19:57:13",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3978,8 +3978,8 @@
       "comment": "",
       "joinDate": "2026-11-26T16:10:55",
       "originalJoinDate": "2026-11-14T17:37:54",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-18T19:52:05",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4189,20 +4189,6 @@
       "joinDate": "2026-05-02T14:13:43",
       "originalJoinDate": "2026-05-02T14:13:43",
       "lastOnline": "2026-12-17T16:30:10",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "ninfea",
-      "account": "@aristotale#1731",
-      "rank": "Initiate",
-      "rankOrder": 1,
-      "class": "Warlock",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-12-09T12:05:39",
-      "originalJoinDate": "2026-12-09T12:05:39",
-      "lastOnline": "2026-12-11T12:44:09",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4608,8 +4594,8 @@
       "comment": "",
       "joinDate": "2026-12-18T16:55:32",
       "originalJoinDate": "2026-12-18T16:55:32",
-      "lastOnline": "2026-12-18T18:20:27",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -5244,6 +5230,11 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-18T19:53:11",
+      "kind": "exit",
+      "text": "ninfea@aristotale#1731 was kicked from the guild by Elanor@zorlonix"
+    },
     {
       "date": "2026-12-18T16:55:33",
       "kind": "join",
