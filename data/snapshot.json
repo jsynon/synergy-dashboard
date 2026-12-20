@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:24:42+00:00",
+  "generatedAt": "2026-12-20T12:30:17+00:00",
   "accountCount": 147,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -319,8 +319,8 @@
     {
       "name": "Duusk",
       "account": "@pasiss",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Rogue",
       "level": "20",
       "comment": "",
@@ -382,8 +382,8 @@
       "comment": "+Tank MJS/MDP",
       "joinDate": "2025-01-14T13:49:14",
       "originalJoinDate": "2025-01-14T13:49:14",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-20T06:57:40",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -550,7 +550,7 @@
       "comment": "confused arbiter",
       "joinDate": "2024-04-22T08:05:11",
       "originalJoinDate": "2024-04-22T08:05:11",
-      "lastOnline": "2026-12-19T12:12:50",
+      "lastOnline": "2026-12-20T07:03:38",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -564,8 +564,8 @@
       "comment": "ash/msh/mjs/msod/mtos",
       "joinDate": "2026-03-12T16:55:58",
       "originalJoinDate": "2026-03-12T16:55:58",
-      "lastOnline": "2026-12-20T05:34:09",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -599,8 +599,8 @@
     {
       "name": "Hades",
       "account": "@murdav",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Warlock",
       "level": "20",
       "comment": "",
@@ -781,8 +781,8 @@
     {
       "name": "Amadeus",
       "account": "@kyo#1079",
-      "rank": "Wayfarer",
-      "rankOrder": 2,
+      "rank": "Stalwart",
+      "rankOrder": 3,
       "class": "Cleric",
       "level": "20",
       "comment": "+heal AJS/MJS",
@@ -809,8 +809,8 @@
     {
       "name": "xBlindão_OP",
       "account": "@lockfighter",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Paladin",
       "level": "20",
       "comment": "",
@@ -823,8 +823,8 @@
     {
       "name": "Hallebooyah",
       "account": "@kyo#1079",
-      "rank": "Wayfarer",
-      "rankOrder": 2,
+      "rank": "Stalwart",
+      "rankOrder": 3,
       "class": "Paladin",
       "level": "20",
       "comment": "",
@@ -935,8 +935,8 @@
     {
       "name": "Blindão_GWF",
       "account": "@lockfighter",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Barbarian",
       "level": "20",
       "comment": "",
@@ -998,15 +998,15 @@
       "comment": "",
       "joinDate": "2026-09-05T15:40:50",
       "originalJoinDate": "2026-09-05T15:40:50",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-20T06:32:52",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
       "name": "Yxunomei",
       "account": "@kyo#1079",
-      "rank": "Wayfarer",
-      "rankOrder": 2,
+      "rank": "Stalwart",
+      "rankOrder": 3,
       "class": "Fighter",
       "level": "20",
       "comment": "",
@@ -1033,8 +1033,8 @@
     {
       "name": "Blindão_GF",
       "account": "@lockfighter",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Fighter",
       "level": "20",
       "comment": "",
@@ -1180,7 +1180,7 @@
       "comment": "-AFK-",
       "joinDate": "2025-09-23T05:13:34",
       "originalJoinDate": "2025-09-23T05:13:34",
-      "lastOnline": "2026-12-20T05:59:19",
+      "lastOnline": "2026-12-20T06:51:03",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1278,8 +1278,8 @@
       "comment": "",
       "joinDate": "2024-06-12T12:09:06",
       "originalJoinDate": "2024-06-12T12:09:06",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-20T06:24:41",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1586,8 +1586,8 @@
       "comment": "",
       "joinDate": "2026-11-14T16:14:22",
       "originalJoinDate": "2026-11-14T16:14:22",
-      "lastOnline": "2026-12-19T22:28:36",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1677,8 +1677,8 @@
     {
       "name": "Animated55",
       "account": "@animated55#7896",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Fighter",
       "level": "20",
       "comment": "",
@@ -1824,8 +1824,8 @@
       "comment": "",
       "joinDate": "2024-12-20T15:17:39",
       "originalJoinDate": "2024-12-20T15:17:39",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-20T07:11:03",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1964,7 +1964,7 @@
       "comment": "MJS/MSOD/MSH",
       "joinDate": "2026-09-20T16:29:31",
       "originalJoinDate": "2026-09-20T16:29:31",
-      "lastOnline": "2026-12-18T07:50:32",
+      "lastOnline": "2026-12-20T06:39:43",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2104,8 +2104,8 @@
       "comment": "Evil Impulse Alt",
       "joinDate": "2026-11-03T12:54:47",
       "originalJoinDate": "2025-05-15T00:00:00",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-20T06:47:16",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -2167,8 +2167,8 @@
     {
       "name": "Damaia",
       "account": "@pasiss",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Warlock",
       "level": "20",
       "comment": "Duusk's alt",
@@ -2188,8 +2188,8 @@
       "comment": "",
       "joinDate": "2026-12-10T11:31:41",
       "originalJoinDate": "2026-11-16T14:47:25",
-      "lastOnline": "2026-12-19T07:54:43",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2622,7 +2622,7 @@
       "comment": "",
       "joinDate": "2024-11-22T14:36:51",
       "originalJoinDate": "2024-11-22T14:36:51",
-      "lastOnline": "2026-12-20T05:53:22",
+      "lastOnline": "2026-12-20T07:23:48",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2650,8 +2650,8 @@
       "comment": "",
       "joinDate": "2024-11-22T14:37:44",
       "originalJoinDate": "2024-11-22T14:36:51",
-      "lastOnline": "2026-12-20T05:53:44",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2762,8 +2762,8 @@
       "comment": "+MSH",
       "joinDate": "2026-11-03T12:57:16",
       "originalJoinDate": "2025-05-15T00:00:00",
-      "lastOnline": "2026-12-20T04:43:54",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2818,7 +2818,7 @@
       "comment": "Your guild clown/troll",
       "joinDate": "2026-06-09T12:05:29",
       "originalJoinDate": "2026-06-09T12:05:29",
-      "lastOnline": "2026-12-20T05:37:53",
+      "lastOnline": "2026-12-20T06:41:11",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3028,8 +3028,8 @@
       "comment": "",
       "joinDate": "2025-12-18T14:42:37",
       "originalJoinDate": "2025-12-18T14:42:37",
-      "lastOnline": "2026-12-19T14:54:28",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -3063,14 +3063,14 @@
     {
       "name": "IGLWarlock",
       "account": "@wellimreallybad#1789",
-      "rank": "Wayfarer",
-      "rankOrder": 2,
+      "rank": "Stalwart",
+      "rankOrder": 3,
       "class": "Warlock",
       "level": "20",
       "comment": "MSOD/MJS",
       "joinDate": "2026-09-29T12:12:43",
       "originalJoinDate": "2026-09-29T12:12:43",
-      "lastOnline": "2026-12-20T05:52:48",
+      "lastOnline": "2026-12-20T07:08:32",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3098,7 +3098,7 @@
       "comment": "",
       "joinDate": "2026-07-14T20:02:24",
       "originalJoinDate": "2024-06-12T12:09:06",
-      "lastOnline": "2026-12-20T05:16:47",
+      "lastOnline": "2026-12-20T06:38:02",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3266,7 +3266,7 @@
       "comment": "",
       "joinDate": "2025-12-18T08:55:07",
       "originalJoinDate": "2025-09-23T05:13:34",
-      "lastOnline": "2026-12-20T05:55:44",
+      "lastOnline": "2026-12-20T06:48:19",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3511,8 +3511,8 @@
     {
       "name": "Raedra Obarskyr",
       "account": "@kyo#1079",
-      "rank": "Wayfarer",
-      "rankOrder": 2,
+      "rank": "Stalwart",
+      "rankOrder": 3,
       "class": "Rogue",
       "level": "20",
       "comment": "",
@@ -3546,8 +3546,8 @@
       "comment": "Dungeon novice",
       "joinDate": "2026-01-11T14:32:09",
       "originalJoinDate": "2026-01-11T14:32:09",
-      "lastOnline": "2026-12-20T01:02:17",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -3602,8 +3602,8 @@
       "comment": "MJS / MSH / MSOD",
       "joinDate": "2026-02-21T09:28:05",
       "originalJoinDate": "2026-02-21T09:28:05",
-      "lastOnline": "2026-12-19T11:36:45",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -3910,7 +3910,7 @@
       "comment": "",
       "joinDate": "2026-04-21T11:56:34",
       "originalJoinDate": "2024-11-22T14:36:51",
-      "lastOnline": "2026-12-20T05:53:32",
+      "lastOnline": "2026-12-20T07:23:58",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3924,8 +3924,8 @@
       "comment": "",
       "joinDate": "2026-04-26T20:41:12",
       "originalJoinDate": "2024-06-12T12:09:06",
-      "lastOnline": "2026-12-20T05:17:05",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4337,8 +4337,8 @@
     {
       "name": "Gyda Thorunn",
       "account": "@Oliver1416#77740",
-      "rank": "Stalwart",
-      "rankOrder": 3,
+      "rank": "Veteran",
+      "rankOrder": 4,
       "class": "Barbarian",
       "level": "20",
       "comment": "+ tank/dps + adp/mjs/mdwp/msod/msh",
@@ -4624,7 +4624,7 @@
       "comment": "",
       "joinDate": "2026-10-14T03:07:46",
       "originalJoinDate": "2026-10-14T03:07:46",
-      "lastOnline": "2026-12-20T06:23:20",
+      "lastOnline": "2026-12-20T06:52:54",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4848,8 +4848,8 @@
       "comment": "",
       "joinDate": "2026-10-13T21:57:23",
       "originalJoinDate": "2026-10-13T21:57:23",
-      "lastOnline": "2026-12-19T17:07:28",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4897,14 +4897,14 @@
     {
       "name": "Rizzard",
       "account": "@wellimreallybad#1789",
-      "rank": "Wayfarer",
-      "rankOrder": 2,
+      "rank": "Stalwart",
+      "rankOrder": 3,
       "class": "Wizard",
       "level": "20",
       "comment": "",
       "joinDate": "2026-12-06T15:59:14",
       "originalJoinDate": "2026-09-29T12:12:43",
-      "lastOnline": "2026-12-20T06:00:04",
+      "lastOnline": "2026-12-20T06:35:01",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4939,15 +4939,15 @@
     {
       "name": "PegLeg Paddy",
       "account": "@wellimreallybad#1789",
-      "rank": "Wayfarer",
-      "rankOrder": 2,
+      "rank": "Stalwart",
+      "rankOrder": 3,
       "class": "Fighter",
       "level": "20",
       "comment": "IGLWarlock Alt",
       "joinDate": "2026-10-30T17:38:36",
       "originalJoinDate": "2026-09-29T12:12:43",
-      "lastOnline": "2026-12-20T06:23:14",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -5023,8 +5023,8 @@
     {
       "name": "FOXY",
       "account": "@Foxiphy#44734",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Cleric",
       "level": "20",
       "comment": "",
@@ -5037,15 +5037,15 @@
     {
       "name": "Fíníneach",
       "account": "@wellimreallybad#1789",
-      "rank": "Wayfarer",
-      "rankOrder": 2,
+      "rank": "Stalwart",
+      "rankOrder": 3,
       "class": "Bard",
       "level": "20",
       "comment": "",
       "joinDate": "2026-12-03T17:01:22",
       "originalJoinDate": "2026-09-29T12:12:43",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-20T06:34:31",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -5100,15 +5100,15 @@
       "comment": "",
       "joinDate": "2026-11-07T07:07:17",
       "originalJoinDate": "2026-10-14T03:07:46",
-      "lastOnline": "2026-12-19T10:13:36",
+      "lastOnline": "2026-12-20T06:30:36",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
       "name": "Merky",
       "account": "@Dammit_Donut#24914",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Warlock",
       "level": "20",
       "comment": "",
@@ -5170,7 +5170,7 @@
       "comment": "",
       "joinDate": "2026-12-04T17:29:48",
       "originalJoinDate": "2026-10-14T03:07:46",
-      "lastOnline": "2026-12-19T07:03:52",
+      "lastOnline": "2026-12-20T06:47:52",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -5226,12 +5226,102 @@
       "comment": "",
       "joinDate": "2026-12-11T17:28:06",
       "originalJoinDate": "2026-10-14T03:07:46",
-      "lastOnline": "2026-12-20T06:17:15",
+      "lastOnline": "2026-12-20T07:29:42",
       "onlineNow": false,
       "leaveOfAbsence": false
     }
   ],
   "events": [
+    {
+      "date": "2026-12-20T07:27:53",
+      "kind": "rank",
+      "text": "Duusk@pasiss's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-20T07:27:50",
+      "kind": "rank",
+      "text": "Damaia@pasiss's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-20T07:27:16",
+      "kind": "rank",
+      "text": "xBlindão_OP@lockfighter's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-20T07:27:13",
+      "kind": "rank",
+      "text": "Blindão_GWF@lockfighter's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-20T07:27:10",
+      "kind": "rank",
+      "text": "Blindão_GF@lockfighter's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-20T07:26:18",
+      "kind": "rank",
+      "text": "Rizzard@wellimreallybad#1789's guild rank is now Stalwart"
+    },
+    {
+      "date": "2026-12-20T07:26:14",
+      "kind": "rank",
+      "text": "PegLeg Paddy@wellimreallybad#1789's guild rank is now Stalwart"
+    },
+    {
+      "date": "2026-12-20T07:26:02",
+      "kind": "rank",
+      "text": "IGLWarlock@wellimreallybad#1789's guild rank is now Stalwart"
+    },
+    {
+      "date": "2026-12-20T07:25:55",
+      "kind": "rank",
+      "text": "Fíníneach@wellimreallybad#1789's guild rank is now Stalwart"
+    },
+    {
+      "date": "2026-12-20T07:25:32",
+      "kind": "rank",
+      "text": "Yxunomei@kyo#1079's guild rank is now Stalwart"
+    },
+    {
+      "date": "2026-12-20T07:25:28",
+      "kind": "rank",
+      "text": "Raedra Obarskyr@kyo#1079's guild rank is now Stalwart"
+    },
+    {
+      "date": "2026-12-20T07:25:25",
+      "kind": "rank",
+      "text": "Hallebooyah@kyo#1079's guild rank is now Stalwart"
+    },
+    {
+      "date": "2026-12-20T07:25:21",
+      "kind": "rank",
+      "text": "Amadeus@kyo#1079's guild rank is now Stalwart"
+    },
+    {
+      "date": "2026-12-20T07:23:55",
+      "kind": "rank",
+      "text": "Animated55@animated55#7896's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-20T07:23:21",
+      "kind": "rank",
+      "text": "FOXY@Foxiphy#44734's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-20T07:22:51",
+      "kind": "rank",
+      "text": "Merky@Dammit_Donut#24914's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-20T07:22:13",
+      "kind": "rank",
+      "text": "Hades@murdav's guild rank is now Wayfarer"
+    },
+    {
+      "date": "2026-12-20T07:13:05",
+      "kind": "rank",
+      "text": "Gyda Thorunn@Oliver1416#77740's guild rank is now Veteran"
+    },
     {
       "date": "2026-12-19T23:59:04",
       "kind": "join",
@@ -12064,6 +12154,51 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-20T07:19:28",
+      "player": "PegLeg Paddy",
+      "account": "@wellimreallybad#1789",
+      "action": "deposit",
+      "category": "Mounts",
+      "item": "Demon Sled",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-20T07:19:14",
+      "player": "PegLeg Paddy",
+      "account": "@wellimreallybad#1789",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Demon Sled",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-20T07:19:13",
+      "player": "PegLeg Paddy",
+      "account": "@wellimreallybad#1789",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Frozen Demon Sled",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-20T07:18:46",
+      "player": "PegLeg Paddy",
+      "account": "@wellimreallybad#1789",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 200000
+    },
+    {
+      "date": "2026-12-20T07:17:59",
+      "player": "Incantation Station",
+      "account": "@hrc02",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Black Owlbear",
+      "amount": 1
+    },
     {
       "date": "2026-12-20T05:30:35",
       "player": "Emerald Acrux",
