@@ -145,7 +145,7 @@ const parseEventStart = (embed) => {
 // Sign-ups live in the embed's role fields: a header line names the
 // section ("**__Tank__ (1)**", "**__Support__ (2)**", …) and each entry
 // line carries a slot number in backticks followed by the member's name
-// in bold: "`2` **Ragnar@Dokrahm#9**". Tentative and benched sections
+// in bold: "`2` **Ragnar@Dokrahm#9**". Tentative, benched, and absent sections
 // list people who did not take part, so a field whose header names one
 // of those never counts; every other role field does, Support included.
 // Names are stored as written; merging spelling variants of the same
@@ -160,7 +160,7 @@ const parseParticipants = (embed) => {
     const entries = [...value.matchAll(/`(\d+)`\s*\*\*([^*]+)\*\*/g)];
     if (!entries.length) continue;
     const header = value.slice(0, entries[0].index);
-    if (/tentative|bench/i.test(header)) continue;
+    if (/tentative|bench|absent/i.test(header)) continue;
     for (const entry of entries) {
       const name = entry[2].trim();
       if (name && !seen.has(name)) {
