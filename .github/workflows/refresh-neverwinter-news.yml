@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      full_raid_helper_scan:
+        description: "Force a full Raid-Helper rescan"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -52,6 +57,7 @@ jobs:
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_GUILD_ID: ${{ vars.DISCORD_GUILD_ID }}
+          RAID_HELPER_FULL_SCAN: ${{ inputs.full_raid_helper_scan && '1' || '' }}
         run: node scripts/fetch-raid-helper-events.mjs
 
       - name: Commit feed changes
