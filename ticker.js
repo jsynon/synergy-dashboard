@@ -458,7 +458,7 @@
       const todayKey = new Date().toLocaleDateString("en-CA");
       // "Next up" is the soonest event that has not started yet. A
       // manual event starts at 10:30 AM Eastern on its start date —
-      // the calendar's rule — except an event carrying an endTime
+      // the calendar's rule — except an event carrying a startTime
       // (the Mysterious Merchant), which starts at that time of day,
       // its seven days running from when the structure was built.
       // easternInstant mirrors the calendar's helper in news.js.
@@ -486,7 +486,7 @@
       const upcoming = [];
       (manualEvents || []).forEach((event) => {
         if (!event.startDate) return;
-        const override = /^(\d{1,2}):(\d{2})$/.exec(event.endTime || "");
+        const override = /^(\d{1,2}):(\d{2})$/.exec(event.startTime || "");
         const valid = override && Number(override[1]) <= 23 && Number(override[2]) <= 59;
         const start = valid
           ? easternInstant(event.startDate, Number(override[1]), Number(override[2]))
@@ -529,12 +529,16 @@
         const endDate = event.endDate || event.startDate;
         if (!event.startDate || !endDate) return;
         if (event.startDate > todayKey || endDate < todayKey || endDate > soonKey) return;
-        const override = /^(\d{1,2}):(\d{2})$/.exec(event.endTime || "");
-        const valid = override && Number(override[1]) <= 23 && Number(override[2]) <= 59;
-        const hour = valid ? Number(override[1]) : 10;
-        const minute = valid ? Number(override[2]) : 30;
-        const start = easternInstant(event.startDate, hour, minute);
-        const end = easternInstant(endDate, hour, minute);
+        const parseTime = (value) => {
+          const match = /^(\d{1,2}):(\d{2})$/.exec(value || "");
+          return match && Number(match[1]) <= 23 && Number(match[2]) <= 59
+            ? { hour: Number(match[1]), minute: Number(match[2]) }
+            : null;
+        };
+        const startOverride = parseTime(event.startTime);
+        const endOverride = parseTime(event.endTime);
+        const start = easternInstant(event.startDate, startOverride ? startOverride.hour : 10, startOverride ? startOverride.minute : 30);
+        const end = easternInstant(endDate, endOverride ? endOverride.hour : 10, endOverride ? endOverride.minute : 30);
         if (start && end && start.getTime() <= Date.now() && end.getTime() >= Date.now() - 60000) {
           addEnding(endDate, event.name);
         }
