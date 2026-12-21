@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T23:53:03+00:00",
-  "accountCount": 148,
+  "generatedAt": "2026-12-21T00:15:12+00:00",
+  "accountCount": 141,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
     "@acckund": "2026-08-26T01:34:35",
@@ -515,20 +515,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Sonicfire",
-      "account": "@krismasters93",
-      "rank": "Initiate",
-      "rankOrder": 1,
-      "class": "Warlock",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-12-05T22:15:04",
-      "originalJoinDate": "2026-12-05T22:15:04",
-      "lastOnline": "2026-12-14T12:32:46",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Korvan",
       "account": "@drumus",
       "rank": "Elder",
@@ -916,8 +902,8 @@
       "comment": "",
       "joinDate": "2026-11-22T16:26:02",
       "originalJoinDate": "2026-11-22T16:26:02",
-      "lastOnline": "2026-12-20T18:39:09",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1140,7 +1126,7 @@
       "comment": "",
       "joinDate": "2026-07-13T16:38:06",
       "originalJoinDate": "2026-07-13T16:38:06",
-      "lastOnline": "2026-12-20T10:04:44",
+      "lastOnline": "2026-12-20T19:12:56",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1296,20 +1282,6 @@
       "originalJoinDate": "2024-06-12T12:09:06",
       "lastOnline": null,
       "onlineNow": true,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Renids",
-      "account": "@richest11",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Barbarian",
-      "level": "20",
-      "comment": "+asod and mlmd",
-      "joinDate": "2026-04-30T09:07:19",
-      "originalJoinDate": "2026-04-21T12:36:14",
-      "lastOnline": "2026-11-17T23:10:18",
-      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1547,20 +1519,6 @@
       "joinDate": "2026-06-26T05:52:23",
       "originalJoinDate": "2025-03-31T09:32:35",
       "lastOnline": "2026-12-20T02:09:38",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Clanker",
-      "account": "@whomid#7073",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Ranger",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-07-25T09:07:31",
-      "originalJoinDate": "2026-01-15T00:00:00",
-      "lastOnline": "2026-11-18T00:06:49",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2055,48 +2013,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "NIEDORTH",
-      "account": "@rm080481209#58515",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Fighter",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-08-07T22:38:50",
-      "originalJoinDate": "2026-08-04T22:11:03",
-      "lastOnline": "2026-10-26T15:09:30",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Niedorth the Fallen",
-      "account": "@rm080481209#58515",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Warlock",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-08-04T22:11:03",
-      "originalJoinDate": "2026-08-04T22:11:03",
-      "lastOnline": "2026-11-19T19:02:58",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Niedorth's Wisdom",
-      "account": "@rm080481209#58515",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Wizard",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-08-14T10:47:50",
-      "originalJoinDate": "2026-08-04T22:11:03",
-      "lastOnline": "2026-10-26T15:12:43",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Devils Kraken69",
       "account": "@seulus",
       "rank": "Officer",
@@ -2415,20 +2331,6 @@
       "joinDate": "2025-05-10T15:48:36",
       "originalJoinDate": "2025-05-10T15:48:36",
       "lastOnline": "2026-12-20T12:37:54",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Zefrina",
-      "account": "@Zefrina#08174",
-      "rank": "Elder",
-      "rankOrder": 5,
-      "class": "Rogue",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-08-23T17:02:21",
-      "originalJoinDate": "2026-08-23T17:02:21",
-      "lastOnline": "2026-11-14T16:31:47",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2951,34 +2853,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "xxxPARADOXxxx",
-      "account": "@malapa6#80217",
-      "rank": "Elder",
-      "rankOrder": 5,
-      "class": "Wizard",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2025-11-27T06:05:24",
-      "originalJoinDate": "2025-03-25T03:44:21",
-      "lastOnline": "2026-07-07T03:37:54",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Morik",
-      "account": "@malapa6#80217",
-      "rank": "Elder",
-      "rankOrder": 5,
-      "class": "Rogue",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2025-03-25T03:44:21",
-      "originalJoinDate": "2025-03-25T03:44:21",
-      "lastOnline": "2026-07-02T03:04:29",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Zephyr",
       "account": "@eatsomewaffles",
       "rank": "Officer",
@@ -3105,34 +2979,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Pardon",
-      "account": "@malapa6#80217",
-      "rank": "Elder",
-      "rankOrder": 5,
-      "class": "Paladin",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2025-12-09T01:57:44",
-      "originalJoinDate": "2025-03-25T03:44:21",
-      "lastOnline": "2026-07-07T03:57:03",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "-PinkRiot-",
-      "account": "@malapa6#80217",
-      "rank": "Elder",
-      "rankOrder": 5,
-      "class": "Bard",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2025-11-20T01:49:02",
-      "originalJoinDate": "2025-03-25T03:44:21",
-      "lastOnline": "2026-05-11T05:43:43",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Shadow",
       "account": "@nagyadi9494#2027",
       "rank": "Elder",
@@ -3143,20 +2989,6 @@
       "joinDate": "2025-03-15T15:18:46",
       "originalJoinDate": "2025-03-15T15:18:46",
       "lastOnline": "2026-12-18T07:23:25",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Tatanka",
-      "account": "@malapa6#80217",
-      "rank": "Elder",
-      "rankOrder": 5,
-      "class": "Fighter",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2025-04-09T08:37:11",
-      "originalJoinDate": "2025-03-25T03:44:21",
-      "lastOnline": "2026-11-09T05:58:12",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3469,34 +3301,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Clanker GF",
-      "account": "@whomid#7073",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Fighter",
-      "level": "20",
-      "comment": "beep boop",
-      "joinDate": "2026-07-25T14:43:15",
-      "originalJoinDate": "2026-01-15T00:00:00",
-      "lastOnline": "2026-11-18T00:59:34",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Clanker B",
-      "account": "@whomid#7073",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Bard",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-07-24T12:29:26",
-      "originalJoinDate": "2026-01-15T00:00:00",
-      "lastOnline": "2026-11-16T21:14:38",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Raedra Obarskyr",
       "account": "@kyo#1079",
       "rank": "Stalwart",
@@ -3716,8 +3520,8 @@
       "comment": "",
       "joinDate": "2026-11-23T22:07:06",
       "originalJoinDate": "2026-11-23T22:07:06",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-20T19:04:52",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3969,20 +3773,6 @@
       "joinDate": "2026-11-26T16:10:55",
       "originalJoinDate": "2026-11-14T17:37:54",
       "lastOnline": "2026-12-20T17:34:21",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "sojo12",
-      "account": "@richest11",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Wizard",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-04-21T12:36:14",
-      "originalJoinDate": "2026-04-21T12:36:14",
-      "lastOnline": "2026-09-09T02:46:25",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4561,20 +4351,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Fighting Theo",
-      "account": "@theoden#2099",
-      "rank": "Stalwart",
-      "rankOrder": 3,
-      "class": "Fighter",
-      "level": "20",
-      "comment": "Tank - mjs",
-      "joinDate": "2026-08-02T18:34:20",
-      "originalJoinDate": "2026-08-02T18:34:20",
-      "lastOnline": "2026-11-22T08:01:59",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "HardPunch",
       "account": "@Alicolak2#49993",
       "rank": "Stalwart",
@@ -4715,20 +4491,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Baby Nie",
-      "account": "@rm080481209#58515",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Warlock",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-08-31T12:01:10",
-      "originalJoinDate": "2026-08-04T22:11:03",
-      "lastOnline": "2026-10-26T15:10:15",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Ragnar The Bard",
       "account": "@dokrahm#9634",
       "rank": "Stalwart",
@@ -4785,34 +4547,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Clanker TR",
-      "account": "@whomid#7073",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Rogue",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-09-19T23:21:26",
-      "originalJoinDate": "2026-01-15T00:00:00",
-      "lastOnline": "2026-11-15T22:50:06",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Clanker OP",
-      "account": "@whomid#7073",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Paladin",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-09-06T20:17:34",
-      "originalJoinDate": "2026-01-15T00:00:00",
-      "lastOnline": "2026-11-15T22:50:19",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Shadowbane",
       "account": "@pompeyphil",
       "rank": "Veteran",
@@ -4841,20 +4575,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Singing Theo",
-      "account": "@theoden#2099",
-      "rank": "Stalwart",
-      "rankOrder": 3,
-      "class": "Bard",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-09-06T11:38:29",
-      "originalJoinDate": "2026-08-02T18:34:20",
-      "lastOnline": "2026-11-22T07:54:29",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Lirael Remembrancer",
       "account": "@jyncat22",
       "rank": "Veteran",
@@ -4864,8 +4584,8 @@
       "comment": "",
       "joinDate": "2026-09-07T09:29:24",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-20T19:02:28",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4878,8 +4598,8 @@
       "comment": "",
       "joinDate": "2026-09-07T09:31:27",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-20T18:58:24",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4963,20 +4683,6 @@
       "joinDate": "2026-10-04T08:34:42",
       "originalJoinDate": "2026-05-31T11:25:19",
       "lastOnline": "2026-11-29T10:37:46",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Clanker XS",
-      "account": "@whomid#7073",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Ranger",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-10-09T17:51:50",
-      "originalJoinDate": "2026-01-15T00:00:00",
-      "lastOnline": "2026-11-15T23:21:04",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -5186,8 +4892,8 @@
       "comment": "",
       "joinDate": "2026-12-13T16:38:19",
       "originalJoinDate": "2026-12-13T16:38:19",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-20T19:12:42",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -5220,6 +4926,111 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-20T19:12:43",
+      "kind": "exit",
+      "text": "Singing Theo@theoden#2099 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:12:41",
+      "kind": "exit",
+      "text": "Fighting Theo@theoden#2099 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:11:52",
+      "kind": "exit",
+      "text": "Sonicfire@krismasters93 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:09:58",
+      "kind": "exit",
+      "text": "Niedorth's Wisdom@rm080481209#58515 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:09:56",
+      "kind": "exit",
+      "text": "Niedorth the Fallen@rm080481209#58515 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:09:54",
+      "kind": "exit",
+      "text": "NIEDORTH@rm080481209#58515 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:09:51",
+      "kind": "exit",
+      "text": "Baby Nie@rm080481209#58515 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:07:53",
+      "kind": "exit",
+      "text": "Clanker XS@whomid#7073 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:07:51",
+      "kind": "exit",
+      "text": "Clanker TR@whomid#7073 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:07:49",
+      "kind": "exit",
+      "text": "Clanker OP@whomid#7073 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:07:47",
+      "kind": "exit",
+      "text": "Clanker GF@whomid#7073 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:07:41",
+      "kind": "exit",
+      "text": "Clanker B@whomid#7073 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:07:26",
+      "kind": "exit",
+      "text": "Clanker@whomid#7073 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:03:48",
+      "kind": "exit",
+      "text": "sojo12@richest11 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:03:46",
+      "kind": "exit",
+      "text": "Renids@richest11 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:02:25",
+      "kind": "exit",
+      "text": "Zefrina@Zefrina#08174 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:00:04",
+      "kind": "exit",
+      "text": "xxxPARADOXxxx@malapa6#80217 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T18:59:58",
+      "kind": "exit",
+      "text": "Tatanka@malapa6#80217 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T18:59:56",
+      "kind": "exit",
+      "text": "Pardon@malapa6#80217 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T18:59:53",
+      "kind": "exit",
+      "text": "Morik@malapa6#80217 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T18:59:49",
+      "kind": "exit",
+      "text": "-PinkRiot-@malapa6#80217 was kicked from the guild by Elanor@zorlonix"
+    },
     {
       "date": "2026-12-20T18:51:34",
       "kind": "join",
