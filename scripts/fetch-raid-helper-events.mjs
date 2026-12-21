@@ -234,7 +234,11 @@ const main = async () => {
   // unknown), when the recorded posts predate the eventStart field (so their
   // start times still need backfilling), or when the last full scan is over
   // a week old.
-  let fullScan = !previous;
+  // A manual full rescan can be forced with
+  // RAID_HELPER_FULL_SCAN=1, for when parsing rules change and
+  // stored participant lists need rebuilding right away rather
+  // than at the next weekly full scan.
+  let fullScan = !previous || process.env.RAID_HELPER_FULL_SCAN === "1";
   if (previous && !previousState) {
     if (!Array.isArray(previous.channelsUnreadable) || previous.channelsUnreadable.length > 0
       || !Number.isFinite(Date.parse(previous.generatedAt))) {
