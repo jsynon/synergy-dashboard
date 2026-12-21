@@ -90,8 +90,8 @@
     }
   };
 
-  const endTimeOverride = (event) => {
-    const override = /^(\d{1,2}):(\d{2})$/.exec(event.endTime || "");
+  const timeOverride = (value) => {
+    const override = /^(\d{1,2}):(\d{2})$/.exec(value || "");
     return override && Number(override[1]) <= 23 && Number(override[2]) <= 59
       ? { hour: Number(override[1]), minute: Number(override[2]) }
       : null;
@@ -103,10 +103,11 @@
       return Number.isNaN(start.valueOf()) ? null : start;
     }
     if (event.startDate) {
-      // An event carrying an endTime starts at that time on its start
-      // date (the Mysterious Merchant runs from when its structure was
-      // built); other in-game events start at 10:30 AM Eastern.
-      const override = endTimeOverride(event);
+      // An event carrying a startTime starts at that time on its
+      // start date (the Mysterious Merchant runs from when its
+      // structure was built); other in-game events start at
+      // 10:30 AM Eastern. endTime alone never moves the start.
+      const override = timeOverride(event.startTime);
       return easternInstant(event.startDate, override ? override.hour : 10, override ? override.minute : 30);
     }
     return null;
@@ -118,7 +119,7 @@
       return Number.isNaN(end.valueOf()) ? null : end;
     }
     if (event.endDate) {
-      const override = endTimeOverride(event);
+      const override = timeOverride(event.endTime);
       return easternInstant(event.endDate, override ? override.hour : 10, override ? override.minute : 30);
     }
     return null;
