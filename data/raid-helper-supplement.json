@@ -1,5 +1,5 @@
 {
-  "note": "Runs restored from the organizer's own Raid-Helper DM records. Their sign-up posts stood in channels deleted during the late-2025 reorganization, so the collector can no longer read them, and their rosters did not survive. attestedFilled records that the organizer attests the run filled (at least 5 sign-ups); participants lists only the organizer, the one attendee the record proves. Event IDs are the original Raid-Helper event IDs. The collector never writes this file.",
+  "note": "Runs restored from the organizer's own Raid-Helper DM records. Their sign-up posts stood in channels deleted during the late-2025 reorganization, so the collector can no longer read them, and their rosters did not survive. attestedFilled records that the organizer attests the run filled (at least 5 sign-ups), so each run counts on the Event Host board. participants is empty on purpose: restored runs give no Top Participants credit, since nobody else's attendance can be restored this way and crediting only the organizer there would not be fair. Event IDs are the original Raid-Helper event IDs. The collector never writes this file.",
   "events": [
     {
       "id": "1436808872101679224",
@@ -7,9 +7,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-11-09",
       "eventStart": "2025-11-09T19:00:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -18,9 +16,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-11-16",
       "eventStart": "2025-11-16T17:30:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -29,9 +25,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-11-22",
       "eventStart": "2025-11-22T19:00:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -40,9 +34,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-11-23",
       "eventStart": "2025-11-23T18:30:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -51,9 +43,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-12-02",
       "eventStart": "2025-12-02T20:00:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -62,9 +52,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-12-03",
       "eventStart": "2025-12-03T20:00:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -73,9 +61,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-12-04",
       "eventStart": "2025-12-04T20:00:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -84,9 +70,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-12-05",
       "eventStart": "2025-12-05T20:00:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -95,9 +79,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-12-06",
       "eventStart": "2025-12-06T20:00:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -106,9 +88,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-12-07",
       "eventStart": "2025-12-07T18:30:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -117,9 +97,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-12-12",
       "eventStart": "2025-12-12T20:00:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -128,9 +106,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-12-13",
       "eventStart": "2025-12-13T20:00:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     },
     {
@@ -139,9 +115,7 @@
       "organizer": "Elanor",
       "eventDate": "2025-12-14",
       "eventStart": "2025-12-14T18:30:00.000Z",
-      "participants": [
-        "Elanor"
-      ],
+      "participants": [],
       "attestedFilled": true
     }
   ]
