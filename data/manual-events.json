@@ -26,12 +26,12 @@
       "endDate": "2026-11-17"
     },
     {
-      "name": "Of Minds and Madness – Last Chance!",
+      "name": "Of Minds and Madness \u2013 Last Chance!",
       "startDate": "2026-11-17",
       "endDate": "2026-11-25"
     },
     {
-      "name": "Monoliths of Madness – Last Chance!",
+      "name": "Monoliths of Madness \u2013 Last Chance!",
       "startDate": "2026-11-24",
       "endDate": "2026-12-01"
     },
@@ -217,6 +217,12 @@
       "name": "Challenge of the Gods",
       "startDate": "2027-05-12",
       "endDate": "2027-05-19"
+    },
+    {
+      "name": "25% Bonus Zen & 30% Zen Market Sale",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-08",
+      "endTime": "15:00"
     }
   ]
 }
