@@ -226,6 +226,13 @@
       "endDate": "2027-01-08",
       "startTime": "11:00",
       "endTime": "15:00"
+    },
+    {
+      "name": "Mysterious Merchant at Stronghold",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-27",
+      "startTime": "20:37",
+      "endTime": "20:37"
     }
   ]
 }
