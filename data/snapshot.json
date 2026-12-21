@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T00:15:12+00:00",
-  "accountCount": 141,
+  "generatedAt": "2026-12-21T00:25:22+00:00",
+  "accountCount": 139,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
     "@acckund": "2026-08-26T01:34:35",
@@ -697,20 +697,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Galactic Underwear",
-      "account": "@skatopsixos7",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Rogue",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-05-14T12:44:27",
-      "originalJoinDate": "2026-05-14T12:44:27",
-      "lastOnline": "2026-11-25T18:35:25",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "YggDaSill",
       "account": "@kreatch",
       "rank": "Veteran",
@@ -860,8 +846,8 @@
       "comment": ".",
       "joinDate": "2025-05-01T08:53:44",
       "originalJoinDate": "2025-05-01T08:53:44",
-      "lastOnline": "2026-12-20T02:29:36",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2303,20 +2289,6 @@
       "joinDate": "2026-01-19T03:43:25",
       "originalJoinDate": "2026-01-19T03:43:25",
       "lastOnline": "2026-09-05T06:31:18",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Vitamin",
-      "account": "@Vitamin#72769",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Wizard",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-09-14T19:36:55",
-      "originalJoinDate": "2026-03-07T02:58:14",
-      "lastOnline": "2026-11-22T01:17:55",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4099,20 +4071,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "BLOCKYBALBOA",
-      "account": "@skatopsixos7",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Fighter",
-      "level": "5",
-      "comment": "",
-      "joinDate": "2026-05-14T12:45:08",
-      "originalJoinDate": "2026-05-14T12:44:27",
-      "lastOnline": "2026-06-07T12:28:32",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Gyda Thorunn",
       "account": "@Oliver1416#77740",
       "rank": "Veteran",
@@ -4123,20 +4081,6 @@
       "joinDate": "2026-06-26T17:34:22",
       "originalJoinDate": "2026-06-26T17:34:22",
       "lastOnline": "2026-12-19T23:22:58",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "BlockTuah",
-      "account": "@skatopsixos7",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Paladin",
-      "level": "5",
-      "comment": "",
-      "joinDate": "2026-05-14T12:45:34",
-      "originalJoinDate": "2026-05-14T12:44:27",
-      "lastOnline": "2026-06-07T12:28:43",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4926,6 +4870,26 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-20T19:21:47",
+      "kind": "exit",
+      "text": "Galactic Underwear@skatopsixos7 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:21:45",
+      "kind": "exit",
+      "text": "BLOCKYBALBOA@skatopsixos7 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:21:43",
+      "kind": "exit",
+      "text": "BlockTuah@skatopsixos7 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-20T19:19:42",
+      "kind": "exit",
+      "text": "Vitamin@Vitamin#72769 was kicked from the guild by Elanor@zorlonix"
+    },
     {
       "date": "2026-12-20T19:12:43",
       "kind": "exit",
