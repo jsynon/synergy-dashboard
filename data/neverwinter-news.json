@@ -1,9 +1,51 @@
 {
   "source": "https://www.playneverwinter.com/en/news",
   "api": "https://api.arcgames.com/v1.0/games/nw/news",
-  "generatedAt": "2026-12-18T18:08:54.991Z",
+  "generatedAt": "2026-12-21T19:00:25.065Z",
   "count": 100,
   "articles": [
+    {
+      "id": "11584463",
+      "title": "25% Bonus Zen & Zen Sale",
+      "summary": "Adventurers that are always looking to make a good deal can now profit from 25% Bonus Zen on PC and from 25% off Zen packs on Xbox and PlayStation!",
+      "date": "2026-12-21",
+      "url": "https://www.playneverwinter.com/en/news-details/11584463",
+      "image": "https://pwimages-a.akamaihd.net/arc/14/48/14488e435a9629059bac64f38f1827fb1796828315.jpg",
+      "platforms": [
+        "pc",
+        "ps",
+        "xbox"
+      ],
+      "tags": [
+        "nw-launcher",
+        "nw-news",
+        "neverwinter",
+        "nw-xbox",
+        "nw-playstation"
+      ]
+    },
+    {
+      "id": "11584751",
+      "title": "Patch Notes for 12/21/2026",
+      "summary": "Check out all the exciting changes coming to Neverwinter in our latest patch notes!",
+      "date": "2026-12-21",
+      "url": "https://www.playneverwinter.com/en/news-details/11584751",
+      "image": "https://pwimages-a.akamaihd.net/arc/3d/94/3d94ddae47e8502ca2521258ba0c78fb1795430082.png",
+      "platforms": [
+        "pc",
+        "ps",
+        "xbox"
+      ],
+      "tags": [
+        "nw-launcher",
+        "nw-patch-notes",
+        "nw-news",
+        "neverwinter",
+        "patch-notes",
+        "nw-xbox",
+        "nw-playstation"
+      ]
+    },
     {
       "id": "11584718",
       "title": "Recap: NW Next Stream - M34 Zone Expansion",
@@ -1976,46 +2018,6 @@
       "date": "2025-12-15",
       "url": "https://www.playneverwinter.com/en/news-details/11579139",
       "image": "https://pwimages-a.akamaihd.net/arc/bd/7d/bd7d80f441103153b35534604434da451765794707.jpg",
-      "platforms": [
-        "pc",
-        "ps",
-        "xbox"
-      ],
-      "tags": [
-        "nw-launcher",
-        "nw-news",
-        "neverwinter",
-        "nw-xbox",
-        "nw-playstation"
-      ]
-    },
-    {
-      "id": "11579034",
-      "title": "Refinement Week",
-      "summary": "Lord Neverember has declared it a Refinement holiday!",
-      "date": "2025-12-08",
-      "url": "https://www.playneverwinter.com/en/news-details/11579034",
-      "image": "https://pwimages-a.akamaihd.net/arc/8e/7d/8e7d20a3282aa15bee048fe2d84f553f1764777163.jpg",
-      "platforms": [
-        "pc",
-        "ps",
-        "xbox"
-      ],
-      "tags": [
-        "nw-launcher",
-        "nw-news",
-        "neverwinter",
-        "nw-xbox",
-        "nw-playstation"
-      ]
-    },
-    {
-      "id": "11579019",
-      "title": "2x Ravenloft Campaign Currency",
-      "summary": "The mists have chosen to assist adventurers in completing the Ravenloft Campaign!",
-      "date": "2025-12-08",
-      "url": "https://www.playneverwinter.com/en/news-details/11579019",
-      "image": "https://pwimages-a.akamaihd.net/arc/da/d5/dad54081cbc94e5f82d6b9f835a2931b1764775662.jpg",
       "platforms": [
         "pc",
         "ps",

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T08:59:05.959Z",
+  "generatedAt": "2026-12-21T19:01:27.917Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3395,
+  "messagesScanned": 3396,
   "postsFound": 144,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **2**\n<:TimeX:1124529972883767398> __<t:1798322400:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **3**\n<:TimeX:1124529972883767398> __<t:1798322400:t>__",
               "inline": true
             },
             {
@@ -36,7 +36,17 @@
             },
             {
               "name": "‎",
+              "value": "<:Tank:878310168289505301>   **__Tank__ (1)**\n<:Tank:878310168289505301> `3` **Vas612**",
+              "inline": true
+            },
+            {
+              "name": "‎",
               "value": "<:Ranged:592446395596931072>   **__Ranged__ (2)**\n<:Ranged:592446395596931072> `1` **Elanor**\n<:Ranged:592446395596931072> `2` **Lethal**",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "‎",
               "inline": true
             },
             {
@@ -46,8 +56,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b29bc3c&is=6b286abc&hm=493834c3512b0afb492709fa48682210a6dd3ced0263db01733cf6ff16142a15&",
-            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b29bc3c&is=6b286abc&hm=493834c3512b0afb492709fa48682210a6dd3ced0263db01733cf6ff16142a15&",
+            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2a64fc&is=6b29137c&hm=b0fa4bd9eff0fb67289e2839c9cac7a53fb628d367bcebde7f10aa0305e21135&",
+            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2a64fc&is=6b29137c&hm=b0fa4bd9eff0fb67289e2839c9cac7a53fb628d367bcebde7f10aa0305e21135&",
             "width": 1752,
             "height": 1188,
             "content_type": "image/png",
@@ -432,6 +442,7 @@
       "eventStart": "2026-12-26T22:00:00.000Z",
       "organizer": "Alune",
       "participants": [
+        "Vas612",
         "Elanor",
         "Lethal"
       ]
@@ -3132,7 +3143,7 @@
     "lastFullScanAt": "2026-12-21T01:11:45.435Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1584447118901387365"
+        "newestMessageId": "1584637943434321981"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3153,7 +3164,7 @@
         "newestMessageId": "1404436089262833764"
       },
       "1201999851802591273": {
-        "newestMessageId": "1583492296777670670"
+        "newestMessageId": "1584586983060021379"
       },
       "1202325116147740743": {
         "newestMessageId": "1580964562596008132"
@@ -3180,7 +3191,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1584278060163797205"
+        "newestMessageId": "1584561796822605937"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
@@ -3324,7 +3335,7 @@
         "newestMessageId": "1578064412101841108"
       },
       "1470322933766426715": {
-        "newestMessageId": "1584360647507054784"
+        "newestMessageId": "1584524350609039482"
       },
       "1475844331330863124": {
         "newestMessageId": "1558369854896209993"
@@ -3420,7 +3431,7 @@
         "newestMessageId": "1576591223198584963"
       },
       "1582841357825872075": {
-        "newestMessageId": "1584411912395956316"
+        "newestMessageId": "1584606445947846766"
       }
     }
   }
