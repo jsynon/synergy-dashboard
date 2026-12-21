@@ -225,35 +225,90 @@
       // this week.
       const joinsWeek = Object.entries(joinDates).filter(([account, date]) => displayNames.has(account) && inWeek(date)).length;
       if (joinsWeek) items.push(`${joinsWeek} new member${joinsWeek === 1 ? "" : "s"} joined this week`);
-      // A rank change in the first two weeks after a character
-      // joins is the guild leader matching a new alt to its
-      // account's rank, not a promotion the character earned, so
-      // it never counts here. (Earned promotions begin at about a
-      // month in, when the first rank comes due.)
+      // Promotions count per account, not per character: one
+      // account promoted across ten characters is one promotion.
+      // Three kinds of rank change are not promotions and never
+      // count. A new alt matched to its account's rank (the
+      // account's main character has no rank change, or the
+      // character joined within the last two weeks). A returning
+      // member restored to their old rank, which shows as rapid
+      // multi-step rank changes on a recently joined character.
+      // And a demotion, where the rank reached is no higher than
+      // a rank the account already held in the recorded log — or,
+      // for an account with no recorded rank history, a rank its
+      // tenure passed long ago, which is a demotion or a
+      // restoration rather than a newly earned rank.
       const MATCH_WINDOW_MS = 14 * 24 * 60 * 60 * 1000;
+      const RANK_ORDER = { Initiate: 1, Wayfarer: 2, Stalwart: 3, Veteran: 4, Elder: 5, Officer: 6, "Guild Leader": 7 };
+      // Months of tenure each rank is earned at.
+      const RANK_TENURE_MONTHS = { Wayfarer: 1, Stalwart: 3, Veteran: 6, Elder: 12 };
       const rankEventParts = (event) => /^(.+?)@(.+?)'s guild rank is now (.+)$/.exec(event.text || "");
+      const parsedRankEvents = guildEvents
+        .filter((event) => event.kind === "rank")
+        .map((event) => {
+          const parts = rankEventParts(event);
+          if (!parts) return null;
+          return {
+            character: parts[1].trim(),
+            account: `@${parts[2].trim().toLowerCase()}`,
+            rank: parts[3].trim(),
+            order: RANK_ORDER[parts[3].trim()] || 0,
+            when: tickerDate(event.date),
+          };
+        })
+        .filter((event) => event && event.when && event.order)
+        .sort((a, b) => a.when - b.when);
       const isJoinMatch = (event) => {
-        const parts = rankEventParts(event);
-        if (!parts) return false;
-        const joined = characterJoins.get(`${parts[1].trim().toLowerCase()}|@${parts[2].trim().toLowerCase()}`);
-        const when = tickerDate(event.date);
-        if (!joined || !when) return false;
-        const gap = when.valueOf() - joined.valueOf();
+        const joined = characterJoins.get(`${event.character.toLowerCase()}|${event.account}`);
+        if (!joined) return false;
+        const gap = event.when.valueOf() - joined.valueOf();
         return gap >= 0 && gap <= MATCH_WINDOW_MS;
       };
-      const promosWeek = guildEvents
-        .filter((event) => event.kind === "rank" && inWeek(event.date) && !isJoinMatch(event))
-        .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+      // Highest rank each account held before this week, from the
+      // recorded log.
+      const priorRank = new Map();
+      parsedRankEvents.forEach((event) => {
+        if (event.when.valueOf() < weekStart) {
+          priorRank.set(event.account, Math.max(priorRank.get(event.account) || 0, event.order));
+        }
+      });
+      const promosByAccount = new Map();
+      parsedRankEvents
+        .filter((event) => event.when.valueOf() >= weekStart && !isJoinMatch(event))
+        .forEach((event) => {
+          if (!promosByAccount.has(event.account)) promosByAccount.set(event.account, []);
+          promosByAccount.get(event.account).push(event);
+        });
+      const promosWeek = [];
+      promosByAccount.forEach((events, account) => {
+        const top = events.reduce((best, event) => (event.order > best.order ? event : best), events[0]);
+        const latest = events[events.length - 1];
+        // Alt matching: the main character's rank did not change,
+        // so only alts were brought up to the account's rank.
+        const main = mainCharacters.get(account);
+        if (main && !events.some((event) => event.character.toLowerCase() === main.name.toLowerCase())) return;
+        // Demotion or restoration: no higher than a rank already
+        // held before this week.
+        const prior = priorRank.get(account) || 0;
+        if (prior && top.order <= prior) return;
+        // No recorded rank history and the rank's tenure mark
+        // passed more than three months ago: a demotion or a
+        // restoration, not a newly earned rank.
+        if (!prior && RANK_TENURE_MONTHS[top.rank]) {
+          const accountJoined = tickerDate(joinDates[account]);
+          if (accountJoined) {
+            const tenureMonths = (top.when.valueOf() - accountJoined.valueOf()) / (30.44 * 24 * 60 * 60 * 1000);
+            if (tenureMonths > RANK_TENURE_MONTHS[top.rank] + 3) return;
+          }
+        }
+        promosWeek.push({ account, rank: top.rank, when: latest.when, character: top.character });
+      });
+      promosWeek.sort((a, b) => b.when - a.when);
       if (promosWeek.length) {
         let text = `${promosWeek.length} promotion${promosWeek.length === 1 ? "" : "s"} this week`;
-        const parts = rankEventParts(promosWeek[0]);
-        if (parts) {
-          // The item names the account's main character — its
-          // oldest character — not whichever character the log
-          // entry happens to name.
-          const main = mainCharacters.get(`@${parts[2].trim().toLowerCase()}`);
-          text += ` — most recently, ${main ? main.name : parts[1]} reached ${parts[3]}`;
-        }
+        const recent = promosWeek[0];
+        const main = mainCharacters.get(recent.account);
+        text += ` — most recently, ${main ? main.name : recent.character} reached ${recent.rank}`;
         items.push(text);
       }
       // Counted like the Guild Photographer board: by Discord
