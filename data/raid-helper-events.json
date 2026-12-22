@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T19:01:27.917Z",
+  "generatedAt": "2026-12-22T01:29:17.499Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3396,
+  "messagesScanned": 3397,
   "postsFound": 144,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -56,8 +56,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2a64fc&is=6b29137c&hm=b0fa4bd9eff0fb67289e2839c9cac7a53fb628d367bcebde7f10aa0305e21135&",
-            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2a64fc&is=6b29137c&hm=b0fa4bd9eff0fb67289e2839c9cac7a53fb628d367bcebde7f10aa0305e21135&",
+            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2b0dbc&is=6b29bc3c&hm=608c5baeb42b27648f2146a93e337f8e0b656d9e74548757660e0394351fecc7&",
+            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2b0dbc&is=6b29bc3c&hm=608c5baeb42b27648f2146a93e337f8e0b656d9e74548757660e0394351fecc7&",
             "width": 1752,
             "height": 1188,
             "content_type": "image/png",
@@ -187,135 +187,6 @@
                 "id": "1199145171707772949",
                 "name": "Settings"
               }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1582142457615745035",
-      "channel": "🧊│𝙹𝚘𝚝𝚞𝚗𝚜𝚔𝚊𝚛",
-      "content": "",
-      "embeds": [
-        {
-          "type": "rich",
-          "description": "**<:A:675573195029479424> <:J:675573195402641409> <:S:675573196396691496> <:M:675573195826397195> <:J:675573195402641409> <:S:675573196396691496> **\n\nCome get gear and learn mechanics. 1st timers welcome and encouraged. We use discords for callouts if possible.",
-          "color": 16711680,
-          "fields": [
-            {
-              "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> Alune\n<:Date:593930359985405983> __<t:1797717600:D>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:SignUps:593930418932285440> **7** (+4)\n<:Time:593930235658108939> __<t:1797717600:t>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "⠀\n<:Countdown:858794526176444467> __<t:1797717600:R>__",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Tank:878310168289505301>   **__Tank__ (1)**\n<:Tank:878310168289505301> `9` **Tib**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (5)**\n<:Ranged:592446395596931072> `1` **Alune**\n<:Ranged:592446395596931072> `5` **Mezotis@Mezo**\n<:Ranged:592446395596931072> `6` **Jade Providan**\n<:Ranged:592446395596931072> `10` **Woodenwolf/**\n<:Ranged:592446395596931072> `11` **Amaya**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Support:878310168344035338>   **__Support__ (1)**\n<:Support:878310168344035338> `4` **Rilay**",
-              "inline": true
-            },
-            {
-              "name": "‎",
-              "value": "<:Bench:1551909915155767378> Bench (3) : <:Melee:734439523328720913> `2` **DCooked**, <:Melee:734439523328720913> `3` **EsKay**, <:Healer:898011741735235645> `8` **Zerospace**",
-              "inline": false
-            },
-            {
-              "name": "‎",
-              "value": "<:Tentative:1551909992901378171> Tentative (1) : <:Ranged:592446395596931072> `12` **Elanor**\n<:Absence:1551910028926124052> Absence (1) :  `7` **Balvor Fordragon**",
-              "inline": false
-            },
-            {
-              "name": "‎",
-              "value": "-# **[Web View](https://raid-helper.xyz/event/1582142457615745035)** | **[Comp](https://raid-helper.xyz/raidplan/1582142457615745035)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20261219T220000Z%2F20261219T220000Z&text=AJS/MJS)** | [Premium](https://raid-helper.xyz/premium/) | <#964991521524944960>",
-              "inline": false
-            }
-          ],
-          "image": {
-            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b2a39e6&is=6b28e866&hm=52f77d4418a891452a1061a71c97f259e564abf64e7b2d034599b2e68076b1ae&",
-            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1582137802278043841/mystical-winter-giant-stockcake.jpg?ex=6b2a39e6&is=6b28e866&hm=52f77d4418a891452a1061a71c97f259e564abf64e7b2d034599b2e68076b1ae&",
-            "width": 512,
-            "height": 512,
-            "content_type": "image/jpeg",
-            "placeholder": "27YJDwIWH2d2lniJNJiId2aIp894+4YJ",
-            "placeholder_version": 1,
-            "flags": 0
-          },
-          "content_scan_version": 4
-        }
-      ],
-      "components": [
-        {
-          "type": 1,
-          "id": 1,
-          "components": [
-            {
-              "type": 3,
-              "id": 2,
-              "custom_id": "event-1582142457615745035",
-              "placeholder": "This event is closed.",
-              "min_values": 1,
-              "max_values": 1,
-              "disabled": true,
-              "options": [
-                {
-                  "label": "Tank",
-                  "value": "878310168289505301-1",
-                  "emoji": {
-                    "id": "878310168289505301",
-                    "name": "Tank"
-                  }
-                },
-                {
-                  "label": "Melee",
-                  "value": "734439523328720913-2",
-                  "emoji": {
-                    "id": "734439523328720913",
-                    "name": "Melee"
-                  }
-                },
-                {
-                  "label": "Ranged",
-                  "value": "592446395596931072-3",
-                  "emoji": {
-                    "id": "592446395596931072",
-                    "name": "Ranged"
-                  }
-                },
-                {
-                  "label": "Healer",
-                  "value": "898011741735235645-4",
-                  "emoji": {
-                    "id": "898011741735235645",
-                    "name": "Healer"
-                  }
-                },
-                {
-                  "label": "Support",
-                  "value": "878310168344035338-5",
-                  "emoji": {
-                    "id": "878310168344035338",
-                    "name": "Support"
-                  }
-                }
-              ]
             }
           ]
         }
@@ -3143,7 +3014,7 @@
     "lastFullScanAt": "2026-12-21T01:11:45.435Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1584637943434321981"
+        "newestMessageId": "1584680915412721678"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3431,7 +3302,7 @@
         "newestMessageId": "1576591223198584963"
       },
       "1582841357825872075": {
-        "newestMessageId": "1584606445947846766"
+        "newestMessageId": "1584659041467236387"
       }
     }
   }
