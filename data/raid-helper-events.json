@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:22:13.238Z",
+  "generatedAt": "2026-12-23T23:00:57.728Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
   "messagesScanned": 3398,
@@ -69,7 +69,8 @@
             "placeholder": "5eYJBYLY6Nh7Z4Z/drdnavdmcxgF",
             "placeholder_version": 1,
             "flags": 0
-          }
+          },
+          "content_scan_version": 4
         }
       ],
       "components": [
@@ -3018,7 +3019,7 @@
     "lastFullScanAt": "2026-12-21T01:11:45.435Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1585247508559429653"
+        "newestMessageId": "1585429678720548865"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
