@@ -193,7 +193,8 @@
     "@zgilos#0747": "2026-09-01T20:30:59",
     "@zixx_76#82208": "2026-04-01T22:31:59",
     "@zorlonix": "2025-05-10T16:53:52",
-    "@zyzou812zyz": "2026-11-19T19:53:49"
+    "@zyzou812zyz": "2026-11-19T19:53:49",
+    "@mingmamba#52623": "2026-09-23T00:00:00"
   },
   "roster": [
     {
@@ -855,7 +856,7 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "xBlindão_OP",
+      "name": "xBlind\u00e3o_OP",
       "account": "@lockfighter",
       "rank": "Wayfarer",
       "rankOrder": 2,
@@ -981,7 +982,7 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Blindão_GWF",
+      "name": "Blind\u00e3o_GWF",
       "account": "@lockfighter",
       "rank": "Wayfarer",
       "rankOrder": 2,
@@ -1079,7 +1080,7 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Blindão_GF",
+      "name": "Blind\u00e3o_GF",
       "account": "@lockfighter",
       "rank": "Wayfarer",
       "rankOrder": 2,
@@ -1667,7 +1668,7 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Огњен Црвени",
+      "name": "\u041e\u0433\u045a\u0435\u043d \u0426\u0440\u0432\u0435\u043d\u0438",
       "account": "@nikolacreep15",
       "rank": "Elder",
       "rankOrder": 5,
@@ -2073,7 +2074,7 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Pathô",
+      "name": "Path\u00f4",
       "account": "@epc86#8640",
       "rank": "Veteran",
       "rankOrder": 4,
@@ -2955,7 +2956,7 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Elızabeth",
+      "name": "El\u0131zabeth",
       "account": "@havuzbasi",
       "rank": "Elder",
       "rankOrder": 5,
@@ -3347,7 +3348,7 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Joãozinho",
+      "name": "Jo\u00e3ozinho",
       "account": "@jmfb#0684",
       "rank": "Initiate",
       "rankOrder": 1,
@@ -4761,7 +4762,7 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Fíníneach",
+      "name": "F\u00edn\u00edneach",
       "account": "@wellimreallybad#1789",
       "rank": "Stalwart",
       "rankOrder": 3,
@@ -5151,17 +5152,17 @@
     {
       "date": "2026-12-20T07:27:16",
       "kind": "rank",
-      "text": "xBlindão_OP@lockfighter's guild rank is now Wayfarer"
+      "text": "xBlind\u00e3o_OP@lockfighter's guild rank is now Wayfarer"
     },
     {
       "date": "2026-12-20T07:27:13",
       "kind": "rank",
-      "text": "Blindão_GWF@lockfighter's guild rank is now Wayfarer"
+      "text": "Blind\u00e3o_GWF@lockfighter's guild rank is now Wayfarer"
     },
     {
       "date": "2026-12-20T07:27:10",
       "kind": "rank",
-      "text": "Blindão_GF@lockfighter's guild rank is now Wayfarer"
+      "text": "Blind\u00e3o_GF@lockfighter's guild rank is now Wayfarer"
     },
     {
       "date": "2026-12-20T07:26:18",
@@ -5181,7 +5182,7 @@
     {
       "date": "2026-12-20T07:25:55",
       "kind": "rank",
-      "text": "Fíníneach@wellimreallybad#1789's guild rank is now Stalwart"
+      "text": "F\u00edn\u00edneach@wellimreallybad#1789's guild rank is now Stalwart"
     },
     {
       "date": "2026-12-20T07:25:32",
@@ -5531,7 +5532,7 @@
     {
       "date": "2026-12-12T22:07:43",
       "kind": "join",
-      "text": "Joãozinho@jmfb#0684 has joined the guild after being invited by Elanor@zorlonix"
+      "text": "Jo\u00e3ozinho@jmfb#0684 has joined the guild after being invited by Elanor@zorlonix"
     },
     {
       "date": "2026-12-12T21:36:54",
@@ -5606,7 +5607,7 @@
     {
       "date": "2026-12-11T11:25:13",
       "kind": "rank",
-      "text": "Elızabeth@havuzbasi's guild rank is now Elder"
+      "text": "El\u0131zabeth@havuzbasi's guild rank is now Elder"
     },
     {
       "date": "2026-12-11T11:14:10",
@@ -5631,7 +5632,7 @@
     {
       "date": "2026-12-11T01:09:15",
       "kind": "join",
-      "text": "Blindão_GF@lockfighter has joined the guild after being invited by Elanor@zorlonix"
+      "text": "Blind\u00e3o_GF@lockfighter has joined the guild after being invited by Elanor@zorlonix"
     },
     {
       "date": "2026-12-10T19:11:16",
@@ -5716,7 +5717,7 @@
     {
       "date": "2026-12-05T19:27:50",
       "kind": "join",
-      "text": "Blindão_GWF@lockfighter has joined the guild after being invited by Rilay OP@maxswirid#1637"
+      "text": "Blind\u00e3o_GWF@lockfighter has joined the guild after being invited by Rilay OP@maxswirid#1637"
     },
     {
       "date": "2026-12-05T11:17:40",
@@ -5746,12 +5747,12 @@
     {
       "date": "2026-12-03T20:15:51",
       "kind": "rank",
-      "text": "Fíníneach@wellimreallybad#1789's guild rank is now Wayfarer"
+      "text": "F\u00edn\u00edneach@wellimreallybad#1789's guild rank is now Wayfarer"
     },
     {
       "date": "2026-12-03T17:01:23",
       "kind": "join",
-      "text": "Fíníneach@wellimreallybad#1789 has joined the guild after being invited by crisem97@crisem97"
+      "text": "F\u00edn\u00edneach@wellimreallybad#1789 has joined the guild after being invited by crisem97@crisem97"
     },
     {
       "date": "2026-12-03T16:41:32",
@@ -5831,7 +5832,7 @@
     {
       "date": "2026-11-30T14:25:26",
       "kind": "join",
-      "text": "xBlindão_OP@lockfighter has joined the guild after being invited by Elanor@zorlonix"
+      "text": "xBlind\u00e3o_OP@lockfighter has joined the guild after being invited by Elanor@zorlonix"
     },
     {
       "date": "2026-11-30T14:23:52",
@@ -12021,12 +12022,12 @@
     {
       "date": "2026-08-12T18:09:14",
       "kind": "exit",
-      "text": "Khamül@rxcloud26#64891 was kicked from the guild by Elanor@zorlonix"
+      "text": "Kham\u00fcl@rxcloud26#64891 was kicked from the guild by Elanor@zorlonix"
     },
     {
       "date": "2026-08-12T18:09:14",
       "kind": "exit",
-      "text": "Khamül was kicked from the guild by Elanor"
+      "text": "Kham\u00fcl was kicked from the guild by Elanor"
     },
     {
       "date": "2026-08-11T23:36:56",
@@ -13344,7 +13345,7 @@
       "account": "@hellscrye",
       "action": "deposit",
       "category": "Misc",
-      "item": "Rotting Ogre’s Femur",
+      "item": "Rotting Ogre\u2019s Femur",
       "amount": 1
     },
     {
@@ -13713,7 +13714,7 @@
       "account": "@n00b#52235",
       "action": "withdraw",
       "category": "Fashion",
-      "item": "Mirehunter’s Vest",
+      "item": "Mirehunter\u2019s Vest",
       "amount": 1
     },
     {
@@ -14217,7 +14218,7 @@
       "account": "@hellscrye",
       "action": "deposit",
       "category": "Fashion",
-      "item": "Mirehunter’s Vest",
+      "item": "Mirehunter\u2019s Vest",
       "amount": 1
     },
     {
@@ -14838,7 +14839,7 @@
       "account": "@seulus",
       "action": "deposit",
       "category": "Events",
-      "item": "Riotous Rothé",
+      "item": "Riotous Roth\u00e9",
       "amount": 1
     },
     {
