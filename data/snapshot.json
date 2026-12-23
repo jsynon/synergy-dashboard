@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:17:44+00:00",
+  "generatedAt": "2026-12-23T05:23:02+00:00",
   "accountCount": 144,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -109,7 +109,7 @@
     "@mezotis#65886": "2026-06-14T22:53:46",
     "@milvon351": "2026-06-19T06:48:35",
     "@mimdaad#5316": "2026-12-06T20:12:36",
-    "@mingmamba#52623": "2026-12-22T23:59:37",
+    "@mingmamba#52623": "2026-09-23T00:00:00",
     "@morinela2#5008": "2026-02-13T09:40:40",
     "@mrpikachulite#37610": "2026-10-13T21:57:23",
     "@mrzenigata#08011": "2024-10-30T12:09:41",
@@ -194,8 +194,7 @@
     "@zgilos#0747": "2026-09-01T20:30:59",
     "@zixx_76#82208": "2026-04-01T22:31:59",
     "@zorlonix": "2025-05-10T16:53:52",
-    "@zyzou812zyz": "2026-11-19T19:53:49",
-    "@mingmamba#52623": "2026-09-23T00:00:00"
+    "@zyzou812zyz": "2026-11-19T19:53:49"
   },
   "roster": [
     {
@@ -3379,13 +3378,13 @@
     {
       "name": "Mingmamba",
       "account": "@Mingmamba#52623",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Stalwart",
+      "rankOrder": 3,
       "class": "Ranger",
       "level": "20",
       "comment": "",
       "joinDate": "2026-12-22T23:59:37",
-      "originalJoinDate": "2026-12-22T23:59:37",
+      "originalJoinDate": "2026-09-23T00:00:00",
       "lastOnline": null,
       "onlineNow": true,
       "leaveOfAbsence": false
@@ -4974,6 +4973,16 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-23T00:19:06",
+      "kind": "rank",
+      "text": "Mingmamba@Mingmamba#52623's guild rank is now Stalwart"
+    },
+    {
+      "date": "2026-12-23T00:19:03",
+      "kind": "rank",
+      "text": "Mingmamba@Mingmamba#52623's guild rank is now Wayfarer"
+    },
     {
       "date": "2026-12-22T23:59:37",
       "kind": "join",
