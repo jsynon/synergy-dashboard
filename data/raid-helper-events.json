@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:25:59.298Z",
+  "generatedAt": "2026-12-23T10:08:35.696Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
   "messagesScanned": 3397,
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **3**\n<:TimeX:1124529972883767398> __<t:1798322400:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **3** (+1)\n<:TimeX:1124529972883767398> __<t:1798322400:t>__",
               "inline": true
             },
             {
@@ -51,6 +51,11 @@
             },
             {
               "name": "‎",
+              "value": "<:Bench:1551909915155767378> Bench (1) : <:Melee:734439523328720913> `4` **Hoss (kara)**",
+              "inline": false
+            },
+            {
+              "name": "‎",
               "value": "-# **[Web View](https://raid-helper.xyz/event/1584358656219021423)** | **[Comp](https://raid-helper.xyz/raidplan/1584358656219021423)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20261226T220000Z%2F20261226T220000Z&text=AJS/MJS)** | [Premium](https://raid-helper.xyz/premium/)",
               "inline": false
             }
@@ -64,8 +69,7 @@
             "placeholder": "5eYJBYLY6Nh7Z4Z/drdnavdmcxgF",
             "placeholder_version": 1,
             "flags": 0
-          },
-          "content_scan_version": 4
+          }
         }
       ],
       "components": [
@@ -3113,7 +3117,7 @@
         "newestMessageId": "1414027790038073354"
       },
       "1249849511103168573": {
-        "newestMessageId": "1584080394121257013"
+        "newestMessageId": "1585141360313245728"
       },
       "1309413801652650045": {
         "newestMessageId": "1309424181967847488"
