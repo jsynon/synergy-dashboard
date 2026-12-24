@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:59:55+00:00",
+  "generatedAt": "2026-12-24T17:03:23+00:00",
   "accountCount": 145,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -236,8 +236,8 @@
       "comment": "Heals/DPS. +ASH/ADP/AJS",
       "joinDate": "2025-12-21T09:55:00",
       "originalJoinDate": "2025-12-21T09:55:00",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-24T12:01:46",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -516,8 +516,8 @@
       "comment": "",
       "joinDate": "2025-01-20T07:32:12",
       "originalJoinDate": "2025-01-20T07:32:12",
-      "lastOnline": "2026-12-23T15:29:39",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1167,8 +1167,8 @@
     {
       "name": "Sulva",
       "account": "@sullivanwarmonk1#5131",
-      "rank": "Stalwart",
-      "rankOrder": 3,
+      "rank": "Veteran",
+      "rankOrder": 4,
       "class": "Rogue",
       "level": "20",
       "comment": "",
@@ -1181,8 +1181,8 @@
     {
       "name": "Gotnoname",
       "account": "@gotnoname4#9308",
-      "rank": "Stalwart",
-      "rankOrder": 3,
+      "rank": "Veteran",
+      "rankOrder": 4,
       "class": "Paladin",
       "level": "20",
       "comment": "",
@@ -1300,8 +1300,8 @@
       "comment": "ASH,ADP & AJS",
       "joinDate": "2025-12-22T20:05:08",
       "originalJoinDate": "2025-12-21T09:55:00",
-      "lastOnline": "2026-12-24T11:19:29",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1454,8 +1454,8 @@
       "comment": "123k",
       "joinDate": "2026-07-31T21:15:45",
       "originalJoinDate": "2026-07-31T21:15:45",
-      "lastOnline": "2026-12-24T08:22:33",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2371,8 +2371,8 @@
     {
       "name": "Belar Aeth'las",
       "account": "@wolfsonge",
-      "rank": "Veteran",
-      "rankOrder": 4,
+      "rank": "Elder",
+      "rankOrder": 5,
       "class": "Ranger",
       "level": "20",
       "comment": "",
@@ -2987,8 +2987,8 @@
     {
       "name": "Drauga Belaruus",
       "account": "@wolfsonge",
-      "rank": "Veteran",
-      "rankOrder": 4,
+      "rank": "Elder",
+      "rankOrder": 5,
       "class": "Warlock",
       "level": "20",
       "comment": "looking for mlmd/ash/ajs/mjs/mdwp/asod/msod",
@@ -5016,6 +5016,26 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-24T12:03:02",
+      "kind": "rank",
+      "text": "Drauga Belaruus@wolfsonge's guild rank is now Elder"
+    },
+    {
+      "date": "2026-12-24T12:02:59",
+      "kind": "rank",
+      "text": "Belar Aeth'las@wolfsonge's guild rank is now Elder"
+    },
+    {
+      "date": "2026-12-24T12:02:40",
+      "kind": "rank",
+      "text": "Gotnoname@gotnoname4#9308's guild rank is now Veteran"
+    },
+    {
+      "date": "2026-12-24T12:01:42",
+      "kind": "rank",
+      "text": "Sulva@sullivanwarmonk1#5131's guild rank is now Veteran"
+    },
     {
       "date": "2026-12-24T11:59:29",
       "kind": "rank",
