@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T18:48:01.772Z",
+  "generatedAt": "2026-12-24T23:29:14.929Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
-  "messagesScanned": 3398,
+  "messagesScanned": 3400,
   "postsFound": 144,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **4** (+2)\n<:TimeX:1124529972883767398> __<t:1798322400:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **5** (+2)\n<:TimeX:1124529972883767398> __<t:1798322400:t>__",
               "inline": true
             },
             {
@@ -46,7 +46,7 @@
             },
             {
               "name": "‎",
-              "value": "‎",
+              "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `7` **Alune**",
               "inline": true
             },
             {
@@ -320,7 +320,8 @@
         "Vas612",
         "Elanor",
         "Lethal",
-        "Jade Providan"
+        "Jade Providan",
+        "Alune"
       ]
     },
     {
@@ -3019,7 +3020,7 @@
     "lastFullScanAt": "2026-12-21T01:11:45.435Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1585719923504709663"
+        "newestMessageId": "1585788119591157844"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3118,7 +3119,7 @@
         "newestMessageId": "1414027790038073354"
       },
       "1249849511103168573": {
-        "newestMessageId": "1585141360313245728"
+        "newestMessageId": "1585789028333129903"
       },
       "1309413801652650045": {
         "newestMessageId": "1309424181967847488"
@@ -3262,7 +3263,7 @@
         "newestMessageId": "1516871022614413363"
       },
       "1499641964243452025": {
-        "newestMessageId": "1584358656219021423"
+        "newestMessageId": "1585800796971343935"
       },
       "1502387375668465755": {
         "newestMessageId": "1579959078162272357"
@@ -3307,7 +3308,7 @@
         "newestMessageId": "1576591223198584963"
       },
       "1582841357825872075": {
-        "newestMessageId": "1585321678089494660"
+        "newestMessageId": "1585762557652762644"
       }
     }
   }
