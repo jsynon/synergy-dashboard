@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:00:57.728Z",
+  "generatedAt": "2026-12-24T03:18:58.367Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
   "messagesScanned": 3398,
@@ -61,8 +61,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2d07fc&is=6b2bb67c&hm=bbdf090f337d3bc20a2f3f12e2b9d959ef120216ac1a568f7afe21018b25502a&",
-            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2d07fc&is=6b2bb67c&hm=bbdf090f337d3bc20a2f3f12e2b9d959ef120216ac1a568f7afe21018b25502a&",
+            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2db0bc&is=6b2c5f3c&hm=51aa7d840ca0ceeae9a4ec922e2ce8895be85bd721523263835e718d73f45d2a&",
+            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2db0bc&is=6b2c5f3c&hm=51aa7d840ca0ceeae9a4ec922e2ce8895be85bd721523263835e718d73f45d2a&",
             "width": 1752,
             "height": 1188,
             "content_type": "image/png",
@@ -3019,7 +3019,7 @@
     "lastFullScanAt": "2026-12-21T01:11:45.435Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1585429678720548865"
+        "newestMessageId": "1585483883174957057"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3067,7 +3067,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1584561796822605937"
+        "newestMessageId": "1585457124920655907"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
@@ -3211,7 +3211,7 @@
         "newestMessageId": "1578064412101841108"
       },
       "1470322933766426715": {
-        "newestMessageId": "1584907449868230748"
+        "newestMessageId": "1585437729863503945"
       },
       "1475844331330863124": {
         "newestMessageId": "1558369854896209993"
