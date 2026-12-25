@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:00:33+00:00",
+  "generatedAt": "2026-12-25T03:04:41+00:00",
   "accountCount": 146,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -237,7 +237,7 @@
       "comment": "Heals/DPS. +ASH/ADP/AJS",
       "joinDate": "2025-12-21T09:55:00",
       "originalJoinDate": "2025-12-21T09:55:00",
-      "lastOnline": "2026-12-24T18:26:23",
+      "lastOnline": "2026-12-24T21:47:52",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1301,8 +1301,8 @@
       "comment": "ASH,ADP & AJS",
       "joinDate": "2025-12-22T20:05:08",
       "originalJoinDate": "2025-12-21T09:55:00",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-24T21:53:24",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1427,8 +1427,8 @@
       "comment": "",
       "joinDate": "2026-04-01T00:43:23",
       "originalJoinDate": "2026-04-01T00:43:23",
-      "lastOnline": "2026-12-24T20:37:31",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2995,7 +2995,7 @@
       "comment": "looking for mlmd/ash/ajs/mjs/mdwp/asod/msod",
       "joinDate": "2026-02-08T14:32:12",
       "originalJoinDate": "2026-01-19T03:43:25",
-      "lastOnline": "2026-12-24T06:08:44",
+      "lastOnline": "2026-12-24T21:59:04",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3457,8 +3457,8 @@
       "comment": "",
       "joinDate": "2026-06-27T20:20:48",
       "originalJoinDate": "2026-04-01T00:43:23",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-24T21:46:14",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3527,8 +3527,8 @@
       "comment": "MJS/MDP/MSH",
       "joinDate": "2026-11-22T16:20:40",
       "originalJoinDate": "2026-11-22T16:20:40",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-24T21:38:02",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3625,8 +3625,8 @@
       "comment": "",
       "joinDate": "2026-11-23T22:07:06",
       "originalJoinDate": "2026-11-23T22:07:06",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-24T21:53:32",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -12313,6 +12313,24 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-24T21:43:43",
+      "player": "Amethyst Felis-Koit",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Greater Companion Experience Treatise",
+      "amount": 2
+    },
+    {
+      "date": "2026-12-24T21:43:31",
+      "player": "Amethyst Felis-Koit",
+      "account": "@wispling#1230",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Red Fish",
+      "amount": 1
+    },
     {
       "date": "2026-12-24T20:42:08",
       "player": "Amethyst Felis-Koit",
