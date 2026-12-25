@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:13:10+00:00",
+  "generatedAt": "2026-12-25T16:17:40+00:00",
   "accountCount": 147,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -12333,6 +12333,105 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-25T11:16:34",
+      "player": "Zymandis",
+      "account": "@feyrom",
+      "action": "deposit",
+      "category": "Fashion",
+      "item": "Scenes of the Sword Coast",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T11:09:16",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Artifacts",
+      "item": "Tymora's Luckiest Coin",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T11:02:08",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Events",
+      "item": "Tymora's Luckiest Coin",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T11:02:08",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Events",
+      "item": "Jarl's Gaze",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T11:02:07",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Events",
+      "item": "Alchemist Experimenter",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T11:02:02",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Events",
+      "item": "Bloodied Greatsword of the Devourer",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T11:02:00",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Events",
+      "item": "Blighted Defender's Pants of Ythryn",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T10:47:18",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Events",
+      "item": "Lysaera - Account",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T10:47:09",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Mounts",
+      "item": "Black Ice Warhorse - Account",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T10:47:09",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Events",
+      "item": "Black Ice Warhorse - Account",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T10:46:51",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Aberrant Gorgon",
+      "amount": 1
+    },
     {
       "date": "2026-12-25T09:20:38",
       "player": "albion",
