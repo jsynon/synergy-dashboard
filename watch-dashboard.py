@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
+from pathlib import Path
 """Watch Neverwinter guild-log exports; rebuild snapshot and push to GitHub on change."""
 import hashlib, shutil, subprocess, sys, time
-from pathlib import Path
+try:
+    _log = open(Path(__file__).resolve().parent / "watch-dashboard.log", "a", buffering=1)
+    sys.stdout = sys.stderr = _log
+except Exception:
+    pass
 
 PROJECT = Path(__file__).resolve().parent
 SOURCE = Path(r"C:\Program Files (x86)\Neverwinter_en\Neverwinter\Live\guildlogs")
