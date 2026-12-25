@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:17:40+00:00",
+  "generatedAt": "2026-12-25T19:13:49+00:00",
   "accountCount": 147,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -12333,6 +12333,132 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-25T13:14:49",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Boxes",
+      "item": "Buried Treasure Lockbox",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-25T13:14:40",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Black Opal",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T13:14:38",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Alexandrite",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T13:14:27",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Tymora's Luckiest Coin",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T13:13:59",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Carmine Bulette",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T13:13:42",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Yeth Hound",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T13:13:41",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Silverback Bear",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T13:13:24",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Companions",
+      "item": "Ox Stot",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T13:13:17",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Companions",
+      "item": "Boar Shoat",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T13:13:16",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Companions",
+      "item": "Makos",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T13:13:05",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Watermelon Sorbet",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-25T13:12:47",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Scroll of Life",
+      "amount": 2
+    },
+    {
+      "date": "2026-12-25T13:12:28",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Crown of the Concussed",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-25T13:11:56",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 300000
+    },
     {
       "date": "2026-12-25T11:16:34",
       "player": "Zymandis",
