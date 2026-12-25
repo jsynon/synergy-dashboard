@@ -20,7 +20,7 @@ def digest(paths):
 
 def run(*args):
     print(">", " ".join(args), flush=True)
-    return subprocess.run(args, cwd=PROJECT, text=True, capture_output=True)
+    return subprocess.run(args, cwd=PROJECT, text=True, capture_output=True, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
 
 def update(paths):
     roster, activity, bank = paths
