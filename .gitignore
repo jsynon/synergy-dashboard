@@ -3,3 +3,7 @@ data/*.csv
 
 watch-dashboard.log
 watch-dashboard.py
+install-autostart.bat
+watch-dashboard.bat
+watch-dashboard-background.bat
+fix-task.bat
