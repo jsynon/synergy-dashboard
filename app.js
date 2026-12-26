@@ -212,7 +212,7 @@
     }).join(''):(rankSelection?(query?'<div class="empty-state">No promotion accounts match this search and rank through the next 12 months.</div>':'<div class="empty-state">No accounts are promoting to '+rankSelectionName+' now or within the next 12 months.</div>'):(query?'<div class="empty-state">No promotion accounts match this search through the next 12 months.</div>':'<div class="empty-state">No accounts are eligible now or reaching a promotion milestone in the next 12 months.</div>'));
   }
   function renderInactivityAlerts(){
-    const limits={1:7,2:14,3:30,4:60,5:90};
+    const limits={1:7,2:14,3:21,4:30,5:45};
     const rankNames={1:'Initiate',2:'Wayfarer',3:'Stalwart',4:'Veteran',5:'Elder'};
     const accounts=new Map();
     for(const member of state.roster){
