@@ -362,9 +362,10 @@
       groups.push({ ...nowGroup, openByDefault: true });
       firstGameGroup = false;
     }
+    const currentMonthKey = today.slice(0, 7);
     for (const group of [...monthGroups.values()].sort((a, b) => a.id.localeCompare(b.id))) {
       group.items.sort((a, b) => (a.start - b.start) || a.event.name.localeCompare(b.event.name));
-      groups.push({ ...group, openByDefault: firstGameGroup });
+      groups.push({ ...group, openByDefault: firstGameGroup || group.id === currentMonthKey });
       firstGameGroup = false;
     }
 
