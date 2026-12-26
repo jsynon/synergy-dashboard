@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T14:03:04+00:00",
-  "accountCount": 145,
+  "generatedAt": "2026-12-26T14:13:53+00:00",
+  "accountCount": 146,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
     "@acckund": "2026-08-26T01:34:35",
@@ -36,6 +36,7 @@
     "@csapkodojack1": "2026-05-02T14:12:51",
     "@culain#2764": "2026-02-04T16:12:58",
     "@d00fus#2812": "2026-01-06T09:07:01",
+    "@dalligna": "2026-12-26T08:50:28",
     "@damar9292": "2026-09-20T16:29:31",
     "@dammit_donut#24914": "2026-11-27T11:54:58",
     "@daniel#5542": "2026-03-12T15:55:36",
@@ -212,7 +213,7 @@
       "comment": "adp",
       "joinDate": "2025-01-21T09:21:41",
       "originalJoinDate": "2025-01-21T09:21:41",
-      "lastOnline": "2026-12-25T23:00:05",
+      "lastOnline": "2026-12-26T08:51:05",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -520,7 +521,7 @@
       "comment": "",
       "joinDate": "2025-01-20T07:32:12",
       "originalJoinDate": "2025-01-20T07:32:12",
-      "lastOnline": "2026-12-26T08:02:42",
+      "lastOnline": "2026-12-26T09:05:25",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -534,7 +535,7 @@
       "comment": "",
       "joinDate": "2025-05-08T16:30:02",
       "originalJoinDate": "2025-01-21T09:21:41",
-      "lastOnline": "2026-12-25T08:40:47",
+      "lastOnline": "2026-12-26T08:51:59",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -590,7 +591,7 @@
       "comment": "",
       "joinDate": "2026-12-21T19:29:19",
       "originalJoinDate": "2026-12-20T18:51:34",
-      "lastOnline": "2026-12-26T08:10:39",
+      "lastOnline": "2026-12-26T08:53:07",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -604,7 +605,7 @@
       "comment": "",
       "joinDate": "2026-12-23T13:32:56",
       "originalJoinDate": "2026-12-20T18:51:34",
-      "lastOnline": "2026-12-26T08:01:44",
+      "lastOnline": "2026-12-26T08:53:52",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -758,7 +759,7 @@
       "comment": "down for anything pls inv :)",
       "joinDate": "2026-12-20T22:01:30",
       "originalJoinDate": "2026-12-20T18:51:34",
-      "lastOnline": "2026-12-26T08:01:20",
+      "lastOnline": "2026-12-26T08:53:25",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -886,6 +887,20 @@
       "originalJoinDate": "2026-02-04T16:12:58",
       "lastOnline": "2026-12-26T06:07:44",
       "onlineNow": false,
+      "leaveOfAbsence": false
+    },
+    {
+      "name": "AspirinaPoweR",
+      "account": "@dalligna",
+      "rank": "Initiate",
+      "rankOrder": 1,
+      "class": "Warlock",
+      "level": "20",
+      "comment": "",
+      "joinDate": "2026-12-26T08:50:28",
+      "originalJoinDate": "2026-12-26T08:50:28",
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1108,7 +1123,7 @@
       "comment": "",
       "joinDate": "2026-11-19T19:53:49",
       "originalJoinDate": "2026-11-19T19:53:49",
-      "lastOnline": "2026-12-23T08:05:06",
+      "lastOnline": "2026-12-26T08:54:53",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1290,8 +1305,8 @@
       "comment": "",
       "joinDate": "2026-12-25T18:40:50",
       "originalJoinDate": "2026-12-25T18:40:50",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-26T08:42:12",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1500,8 +1515,8 @@
       "comment": "",
       "joinDate": "2025-08-05T07:42:37",
       "originalJoinDate": "2025-01-20T07:32:12",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-26T08:18:38",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1976,7 +1991,7 @@
       "comment": "\\o/",
       "joinDate": "2026-02-15T01:41:00",
       "originalJoinDate": "2025-06-15T00:00:00",
-      "lastOnline": "2026-12-26T07:18:29",
+      "lastOnline": "2026-12-26T08:44:13",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2578,7 +2593,7 @@
       "comment": "",
       "joinDate": "2024-11-22T14:36:51",
       "originalJoinDate": "2024-11-22T14:36:51",
-      "lastOnline": "2026-12-26T07:03:29",
+      "lastOnline": "2026-12-26T09:07:23",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2606,7 +2621,7 @@
       "comment": "",
       "joinDate": "2024-11-22T14:37:44",
       "originalJoinDate": "2024-11-22T14:36:51",
-      "lastOnline": "2026-12-26T07:20:13",
+      "lastOnline": "2026-12-26T09:07:13",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2984,8 +2999,8 @@
       "comment": "",
       "joinDate": "2025-12-18T14:42:37",
       "originalJoinDate": "2025-12-18T14:42:37",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-26T08:43:10",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3390,7 +3405,7 @@
       "comment": "",
       "joinDate": "2026-12-12T22:07:43",
       "originalJoinDate": "2026-12-12T22:07:43",
-      "lastOnline": "2026-12-25T20:30:07",
+      "lastOnline": "2026-12-26T09:08:08",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3544,7 +3559,7 @@
       "comment": "puffypofi",
       "joinDate": "2026-02-15T01:49:43",
       "originalJoinDate": "2025-06-15T00:00:00",
-      "lastOnline": "2026-12-26T06:56:38",
+      "lastOnline": "2026-12-26T08:50:56",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3614,8 +3629,8 @@
       "comment": "",
       "joinDate": "2026-11-23T22:07:06",
       "originalJoinDate": "2026-11-23T22:07:06",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-26T09:10:24",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3796,7 +3811,7 @@
       "comment": "",
       "joinDate": "2026-04-21T11:56:34",
       "originalJoinDate": "2024-11-22T14:36:51",
-      "lastOnline": "2026-12-26T07:03:40",
+      "lastOnline": "2026-12-26T09:06:55",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4412,7 +4427,7 @@
       "comment": "",
       "joinDate": "2026-12-18T16:55:32",
       "originalJoinDate": "2026-12-18T16:55:32",
-      "lastOnline": "2026-12-25T17:44:39",
+      "lastOnline": "2026-12-26T08:58:59",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4608,8 +4623,8 @@
       "comment": "",
       "joinDate": "2026-10-13T21:57:23",
       "originalJoinDate": "2026-10-13T21:57:23",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-26T08:18:50",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4930,8 +4945,8 @@
       "comment": "",
       "joinDate": "2026-12-06T20:12:36",
       "originalJoinDate": "2026-12-06T20:12:36",
-      "lastOnline": "2026-12-26T08:13:00",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4958,8 +4973,8 @@
       "comment": "",
       "joinDate": "2026-12-19T12:49:12",
       "originalJoinDate": "2026-12-19T12:49:12",
-      "lastOnline": "2026-12-25T19:19:18",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4978,6 +4993,11 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-26T08:50:28",
+      "kind": "join",
+      "text": "AspirinaPoweR@dalligna has joined the guild after being invited by Elanor@zorlonix"
+    },
     {
       "date": "2026-12-26T02:58:02",
       "kind": "join",
