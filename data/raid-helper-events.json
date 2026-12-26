@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T18:08:01.792Z",
+  "generatedAt": "2026-12-26T21:54:00.524Z",
   "channelsScanned": 94,
   "channelsUnreadable": [],
-  "messagesScanned": 3400,
+  "messagesScanned": 3401,
   "postsFound": 144,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **5** (+3)\n<:TimeX:1124529972883767398> __<t:1798322400:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **6** (+3)\n<:TimeX:1124529972883767398> __<t:1798322400:t>__",
               "inline": true
             },
             {
@@ -41,7 +41,7 @@
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (3)**\n<:Ranged:592446395596931072> `1` **Elanor**\n<:Ranged:592446395596931072> `2` **Lethal**\n<:Ranged:592446395596931072> `6` **Jade Providan**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (4)**\n<:Ranged:592446395596931072> `1` **Elanor**\n<:Ranged:592446395596931072> `2` **Lethal**\n<:Ranged:592446395596931072> `6` **Jade Providan**\n<:Ranged:592446395596931072> `9` **Maiken**",
               "inline": true
             },
             {
@@ -217,6 +217,7 @@
         "Elanor",
         "Lethal",
         "Jade Providan",
+        "Maiken",
         "Alune"
       ]
     },
@@ -3192,7 +3193,7 @@
         "newestMessageId": "1583920544342876311"
       },
       "1573158415876755486": {
-        "newestMessageId": "1576591223198584963"
+        "newestMessageId": "1586502241630822480"
       },
       "1582841357825872075": {
         "newestMessageId": "1586076597545336833"
