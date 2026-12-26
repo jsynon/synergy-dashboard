@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:17:45+00:00",
+  "generatedAt": "2026-12-26T13:31:55+00:00",
   "accountCount": 145,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -12335,6 +12335,15 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-26T08:22:36",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 10000000
+    },
     {
       "date": "2026-12-26T07:17:20",
       "player": "Silverbead",
