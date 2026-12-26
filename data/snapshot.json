@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T05:58:17+00:00",
-  "accountCount": 148,
+  "generatedAt": "2026-12-26T07:08:12+00:00",
+  "accountCount": 144,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
     "@acckund": "2026-08-26T01:34:35",
@@ -650,20 +650,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Nolanian",
-      "account": "@menofgods",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Fighter",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-07-08T02:04:16",
-      "originalJoinDate": "2026-06-01T01:37:45",
-      "lastOnline": "2026-11-27T18:20:26",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Arasys",
       "account": "@maximusretlav",
       "rank": "Initiate",
@@ -786,34 +772,6 @@
       "joinDate": "2026-02-25T16:04:03",
       "originalJoinDate": "2026-02-25T16:04:03",
       "lastOnline": "2026-12-21T18:40:08",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Ammy lightstep",
-      "account": "@menofgods",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Barbarian",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-08-13T22:15:24",
-      "originalJoinDate": "2026-06-01T01:37:45",
-      "lastOnline": "2026-11-05T16:03:11",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Navi GreenLight",
-      "account": "@menofgods",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Warlock",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-08-08T00:27:30",
-      "originalJoinDate": "2026-06-01T01:37:45",
-      "lastOnline": "2026-11-12T14:54:36",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1336,20 +1294,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "3tnA",
-      "account": "@cro3tna",
-      "rank": "Elder",
-      "rankOrder": 5,
-      "class": "Ranger",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2025-05-10T07:25:40",
-      "originalJoinDate": "2025-05-10T07:25:40",
-      "lastOnline": "2026-11-30T23:05:12",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "LITTLE GRONK",
       "account": "@hoopyt1357",
       "rank": "Elder",
@@ -1457,8 +1401,8 @@
       "comment": "",
       "joinDate": "2026-04-01T00:43:23",
       "originalJoinDate": "2026-04-01T00:43:23",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-26T00:59:23",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1569,7 +1513,7 @@
       "comment": "",
       "joinDate": "2026-11-22T21:42:25",
       "originalJoinDate": "2026-11-22T21:42:25",
-      "lastOnline": "2026-12-25T18:16:02",
+      "lastOnline": "2026-12-26T01:55:36",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1611,8 +1555,8 @@
       "comment": "Sirina",
       "joinDate": "2026-06-26T05:52:23",
       "originalJoinDate": "2025-03-31T09:32:35",
-      "lastOnline": "2026-12-25T15:13:08",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2031,8 +1975,8 @@
       "comment": "\\o/",
       "joinDate": "2026-02-15T01:41:00",
       "originalJoinDate": "2025-06-15T00:00:00",
-      "lastOnline": "2026-12-25T23:38:54",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2535,7 +2479,7 @@
       "comment": "",
       "joinDate": "2025-03-15T05:09:46",
       "originalJoinDate": "2025-03-15T05:09:46",
-      "lastOnline": "2026-12-24T20:22:30",
+      "lastOnline": "2026-12-26T01:27:15",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3137,8 +3081,8 @@
       "comment": "",
       "joinDate": "2026-11-26T02:32:41",
       "originalJoinDate": "2026-02-13T21:32:34",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-26T02:06:04",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3515,7 +3459,7 @@
       "comment": "",
       "joinDate": "2026-06-27T20:20:48",
       "originalJoinDate": "2026-04-01T00:43:23",
-      "lastOnline": "2026-12-26T00:47:02",
+      "lastOnline": "2026-12-26T01:44:19",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3642,20 +3586,6 @@
       "joinDate": "2026-04-01T22:32:11",
       "originalJoinDate": "2026-04-01T22:32:11",
       "lastOnline": "2026-12-25T22:42:38",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Kalasag",
-      "account": "@12thLuigi#56765",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Fighter",
-      "level": "20",
-      "comment": "MJS",
-      "joinDate": "2026-03-19T11:34:57",
-      "originalJoinDate": "2026-03-19T11:34:57",
-      "lastOnline": "2026-11-28T05:11:37",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4290,20 +4220,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "CELESTIA",
-      "account": "@vhorsmam#41559",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Paladin",
-      "level": "20",
-      "comment": "MJS/MSOD",
-      "joinDate": "2026-05-31T11:25:19",
-      "originalJoinDate": "2026-05-31T11:25:19",
-      "lastOnline": "2026-11-22T08:32:20",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Hermes",
       "account": "@niggi-1997#85685",
       "rank": "Veteran",
@@ -4346,20 +4262,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "CELESTIA SW",
-      "account": "@vhorsmam#41559",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Warlock",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-06-18T16:15:09",
-      "originalJoinDate": "2026-05-31T11:25:19",
-      "lastOnline": "2026-11-23T15:27:19",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Mezotis",
       "account": "@Mezotis#65886",
       "rank": "Veteran",
@@ -4370,20 +4272,6 @@
       "joinDate": "2026-06-14T22:53:46",
       "originalJoinDate": "2026-06-14T22:53:46",
       "lastOnline": "2026-12-25T23:52:40",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "12th Dennis",
-      "account": "@12thLuigi#56765",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Bard",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-07-31T00:00:03",
-      "originalJoinDate": "2026-03-19T11:34:57",
-      "lastOnline": "2026-09-26T05:58:28",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4565,8 +4453,8 @@
       "comment": "rc +++",
       "joinDate": "2026-08-25T01:07:58",
       "originalJoinDate": "2026-07-31T16:37:55",
-      "lastOnline": "2026-12-25T16:01:49",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4579,8 +4467,8 @@
       "comment": "",
       "joinDate": "2026-12-16T07:41:36",
       "originalJoinDate": "2026-07-31T16:37:55",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-26T01:48:09",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4818,20 +4706,6 @@
       "joinDate": "2026-10-03T08:36:30",
       "originalJoinDate": "2025-01-14T13:49:14",
       "lastOnline": "2026-12-25T05:01:59",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Ryn",
-      "account": "@vhorsmam#41559",
-      "rank": "Veteran",
-      "rankOrder": 4,
-      "class": "Cleric",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-10-04T08:34:42",
-      "originalJoinDate": "2026-05-31T11:25:19",
-      "lastOnline": "2026-11-29T10:37:46",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -5089,6 +4963,51 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-26T02:04:50",
+      "kind": "exit",
+      "text": "3tnA@cro3tna was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-26T02:03:37",
+      "kind": "exit",
+      "text": "Ryn@vhorsmam#41559 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-26T02:03:35",
+      "kind": "exit",
+      "text": "CELESTIA SW@vhorsmam#41559 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-26T02:03:33",
+      "kind": "exit",
+      "text": "CELESTIA@vhorsmam#41559 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-26T02:02:40",
+      "kind": "exit",
+      "text": "12th Dennis@12thLuigi#56765 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-26T02:02:37",
+      "kind": "exit",
+      "text": "Kalasag@12thLuigi#56765 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-26T02:01:46",
+      "kind": "exit",
+      "text": "Ammy lightstep@menofgods was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-26T02:01:42",
+      "kind": "exit",
+      "text": "Navi GreenLight@menofgods was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2026-12-26T02:01:40",
+      "kind": "exit",
+      "text": "Nolanian@menofgods was kicked from the guild by Elanor@zorlonix"
+    },
     {
       "date": "2026-12-25T21:53:55",
       "kind": "rank",
@@ -12396,6 +12315,186 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-26T01:47:36",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Flawless Sapphire",
+      "amount": 5
+    },
+    {
+      "date": "2026-12-26T01:47:28",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Alexandrite",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-26T01:47:21",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Amethyst",
+      "amount": 88
+    },
+    {
+      "date": "2026-12-26T01:47:15",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Aquamarine",
+      "amount": 83
+    },
+    {
+      "date": "2026-12-26T01:47:11",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Black Opal",
+      "amount": 2
+    },
+    {
+      "date": "2026-12-26T01:47:07",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Black Pearl",
+      "amount": 46
+    },
+    {
+      "date": "2026-12-26T01:47:01",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Jadeite",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-26T01:47:01",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Jadeite",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-26T01:46:58",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Jadeite",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-26T01:46:53",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Emerald",
+      "amount": 20
+    },
+    {
+      "date": "2026-12-26T01:46:52",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Blood Ruby",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-26T01:46:15",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Sky Beam",
+      "amount": 6
+    },
+    {
+      "date": "2026-12-26T01:46:15",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Red Fish",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-26T01:46:00",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Large Fireworks",
+      "amount": 7
+    },
+    {
+      "date": "2026-12-26T01:45:57",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Large Iceworks",
+      "amount": 23
+    },
+    {
+      "date": "2026-12-26T01:45:52",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Sky Lantern",
+      "amount": 99
+    },
+    {
+      "date": "2026-12-26T01:37:05",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Events",
+      "item": "Rare Rubellite Tourmaline",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-26T01:37:04",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Events",
+      "item": "Rare Mother of Pearl",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-26T01:37:03",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Events",
+      "item": "Rare Garnet",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-26T01:36:46",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 30000000
+    },
     {
       "date": "2026-12-26T00:29:23",
       "player": "Amethyst Felis-Koit",
