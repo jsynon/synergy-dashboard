@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:52:36.743Z",
+  "generatedAt": "2026-12-26T00:03:07.966Z",
   "channelsScanned": 97,
   "channelsUnreadable": [],
   "messagesScanned": 3402,
@@ -61,8 +61,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2faafc&is=6b2e597c&hm=57c442ccc41d7bb1e3e2acefae6672958c2690be81b177dccbfd9db660505bad&",
-            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b2faafc&is=6b2e597c&hm=57c442ccc41d7bb1e3e2acefae6672958c2690be81b177dccbfd9db660505bad&",
+            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b3053bc&is=6b2f023c&hm=eccfa4b975655561a8a4375ca2cd3f3bb82aec8fe7918c03c10a4ca9b6f3e0a9&",
+            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b3053bc&is=6b2f023c&hm=eccfa4b975655561a8a4375ca2cd3f3bb82aec8fe7918c03c10a4ca9b6f3e0a9&",
             "width": 1752,
             "height": 1188,
             "content_type": "image/png",
@@ -3021,7 +3021,7 @@
     "lastFullScanAt": "2026-12-21T01:11:45.435Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1585900465986478121"
+        "newestMessageId": "1586155676898558022"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
