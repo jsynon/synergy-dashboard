@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:58:30+00:00",
+  "generatedAt": "2026-12-27T13:48:46+00:00",
   "accountCount": 145,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -12394,6 +12394,123 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-27T07:15:09",
+      "player": "lance",
+      "account": "@glenn9966",
+      "action": "withdraw",
+      "category": "Fashion",
+      "item": "Peg Leg",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-27T07:12:16",
+      "player": "lance",
+      "account": "@glenn9966",
+      "action": "withdraw",
+      "category": "Artifacts",
+      "item": "Baphomet's Infernal Talisman",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-27T07:11:54",
+      "player": "lance",
+      "account": "@glenn9966",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Manticore",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-27T07:10:49",
+      "player": "lance",
+      "account": "@glenn9966",
+      "action": "withdraw",
+      "category": "Companions",
+      "item": "Zhentarim Warlock",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-27T07:08:18",
+      "player": "lance",
+      "account": "@glenn9966",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Blood Ruby",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-27T07:06:03",
+      "player": "lance",
+      "account": "@glenn9966",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 100000
+    },
+    {
+      "date": "2026-12-27T07:05:55",
+      "player": "lance",
+      "account": "@glenn9966",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Shard of Greater Empowerment",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-27T06:40:26",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Boxes",
+      "item": "Buried Treasure Lockbox",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-27T06:39:34",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Watermelon Sorbet",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-27T06:39:29",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Shard of Greater Empowerment",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-27T06:39:15",
+      "player": "Mingmamba",
+      "account": "@Mingmamba#52623",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 300000
+    },
+    {
+      "date": "2026-12-27T05:41:28",
+      "player": "Silverbead",
+      "account": "@n00b#52235",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Intense Injury Kit",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-27T05:40:45",
+      "player": "Silverbead",
+      "account": "@n00b#52235",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 400000
+    },
     {
       "date": "2026-12-27T02:44:37",
       "player": "Amethyst Felis-Koit",
