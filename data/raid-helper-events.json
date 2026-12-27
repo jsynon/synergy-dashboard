@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:54:00.524Z",
+  "generatedAt": "2026-12-27T01:33:18.454Z",
   "channelsScanned": 94,
   "channelsUnreadable": [],
   "messagesScanned": 3401,
@@ -17,21 +17,21 @@
         {
           "type": "rich",
           "description": "**<:A:675573195029479424> <:J:675573195402641409> <:S:675573196396691496> <:M:675573195826397195> <:J:675573195402641409> <:S:675573196396691496> **\n\nCome get new gear and learn mechanics. New players welcome. We use discord for callouts if possible.\nPS. If you aren't sure that you can make plz don't sign up! Too many ppl have been signing up for event and are not available at the specified time. This is to make it easier for folks who know they'll actually be available at the scheduled time.",
-          "color": 3447003,
+          "color": 16711680,
           "fields": [
             {
               "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> Alune\n<:DateX:1124529967611523272> __<t:1798322400:D>__",
+              "value": "<:LeaderX:1124529969926779050> Alune\n<:Date:593930359985405983> __<t:1798322400:D>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **6** (+3)\n<:TimeX:1124529972883767398> __<t:1798322400:t>__",
+              "value": "<:SignUps:593930418932285440> **6** (+3)\n<:Time:593930235658108939> __<t:1798322400:t>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1798322400:R>__",
+              "value": "⠀\n<:Countdown:858794526176444467> __<t:1798322400:R>__",
               "inline": true
             },
             {
@@ -66,15 +66,16 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b30fc7c&is=6b2faafc&hm=b1a81593e33c349539b7be19c0bbd504e4df16301cc6e2e87dbefc410eb85c65&",
-            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b30fc7c&is=6b2faafc&hm=b1a81593e33c349539b7be19c0bbd504e4df16301cc6e2e87dbefc410eb85c65&",
+            "url": "https://cdn.discordapp.com/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b31a53c&is=6b3053bc&hm=105f9feb800e4e9797a79393de396eb2d66d93bc90bfb159f645775c3dd3f992&",
+            "proxy_url": "https://media.discordapp.net/attachments/1526213755241893938/1584358391738798121/Opera_Snapshot_2026-12-20_185420_static.wikia.nocookie.net.png?ex=6b31a53c&is=6b3053bc&hm=105f9feb800e4e9797a79393de396eb2d66d93bc90bfb159f645775c3dd3f992&",
             "width": 1752,
             "height": 1188,
             "content_type": "image/png",
             "placeholder": "5eYJBYLY6Nh7Z4Z/drdnavdmcxgF",
             "placeholder_version": 1,
             "flags": 0
-          }
+          },
+          "content_scan_version": 4
         }
       ],
       "components": [
@@ -83,119 +84,55 @@
           "id": 1,
           "components": [
             {
-              "type": 2,
+              "type": 3,
               "id": 2,
-              "custom_id": "event-878310168289505301-1",
-              "style": 1,
-              "label": "Tank",
-              "emoji": {
-                "id": "878310168289505301",
-                "name": "Tank"
-              }
-            },
-            {
-              "type": 2,
-              "id": 3,
-              "custom_id": "event-734439523328720913-2",
-              "style": 1,
-              "label": "Melee",
-              "emoji": {
-                "id": "734439523328720913",
-                "name": "Melee"
-              }
-            },
-            {
-              "type": 2,
-              "id": 4,
-              "custom_id": "event-592446395596931072-3",
-              "style": 1,
-              "label": "Ranged",
-              "emoji": {
-                "id": "592446395596931072",
-                "name": "Ranged"
-              }
-            },
-            {
-              "type": 2,
-              "id": 5,
-              "custom_id": "event-898011741735235645-4",
-              "style": 1,
-              "label": "Healer",
-              "emoji": {
-                "id": "898011741735235645",
-                "name": "Healer"
-              }
-            },
-            {
-              "type": 2,
-              "id": 6,
-              "custom_id": "event-878310168344035338-5",
-              "style": 1,
-              "label": "Support",
-              "emoji": {
-                "id": "878310168344035338",
-                "name": "Support"
-              }
-            }
-          ]
-        },
-        {
-          "type": 1,
-          "id": 7,
-          "components": [
-            {
-              "type": 2,
-              "id": 8,
-              "custom_id": "event-1551909915155767378-6",
-              "style": 2,
-              "label": "Bench",
-              "emoji": {
-                "id": "1551909915155767378",
-                "name": "Bench"
-              }
-            },
-            {
-              "type": 2,
-              "id": 9,
-              "custom_id": "event-1551909947820998698-7",
-              "style": 2,
-              "label": "Late",
-              "emoji": {
-                "id": "1551909947820998698",
-                "name": "Late"
-              }
-            },
-            {
-              "type": 2,
-              "id": 10,
-              "custom_id": "event-1551909992901378171-8",
-              "style": 2,
-              "label": "Tentative",
-              "emoji": {
-                "id": "1551909992901378171",
-                "name": "Tentative"
-              }
-            },
-            {
-              "type": 2,
-              "id": 11,
-              "custom_id": "event-1551910028926124052-9",
-              "style": 2,
-              "label": "Absence",
-              "emoji": {
-                "id": "1551910028926124052",
-                "name": "Absence"
-              }
-            },
-            {
-              "type": 2,
-              "id": 12,
-              "custom_id": "signupsettings-1584358656219021423",
-              "style": 2,
-              "emoji": {
-                "id": "1199145171707772949",
-                "name": "Settings"
-              }
+              "custom_id": "event-1584358656219021423",
+              "placeholder": "This event is closed.",
+              "min_values": 1,
+              "max_values": 1,
+              "disabled": true,
+              "options": [
+                {
+                  "label": "Tank",
+                  "value": "878310168289505301-1",
+                  "emoji": {
+                    "id": "878310168289505301",
+                    "name": "Tank"
+                  }
+                },
+                {
+                  "label": "Melee",
+                  "value": "734439523328720913-2",
+                  "emoji": {
+                    "id": "734439523328720913",
+                    "name": "Melee"
+                  }
+                },
+                {
+                  "label": "Ranged",
+                  "value": "592446395596931072-3",
+                  "emoji": {
+                    "id": "592446395596931072",
+                    "name": "Ranged"
+                  }
+                },
+                {
+                  "label": "Healer",
+                  "value": "898011741735235645-4",
+                  "emoji": {
+                    "id": "898011741735235645",
+                    "name": "Healer"
+                  }
+                },
+                {
+                  "label": "Support",
+                  "value": "878310168344035338-5",
+                  "emoji": {
+                    "id": "878310168344035338",
+                    "name": "Support"
+                  }
+                }
+              ]
             }
           ]
         }
