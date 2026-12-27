@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T13:50:19+00:00",
-  "accountCount": 145,
+  "generatedAt": "2026-12-27T14:07:33+00:00",
+  "accountCount": 144,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
     "@acckund": "2026-08-26T01:34:35",
@@ -213,8 +213,8 @@
       "comment": "adp",
       "joinDate": "2025-01-21T09:21:41",
       "originalJoinDate": "2025-01-21T09:21:41",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-27T09:01:52",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -326,20 +326,6 @@
       "joinDate": "2026-11-16T23:14:09",
       "originalJoinDate": "2026-06-23T11:31:27",
       "lastOnline": "2026-12-26T22:05:11",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "albion",
-      "account": "@glenn9966",
-      "rank": "Initiate",
-      "rankOrder": 1,
-      "class": "Rogue",
-      "level": "20",
-      "comment": "Legacy Vet. Head Hunter-title, see bio.",
-      "joinDate": "2026-12-20T18:51:34",
-      "originalJoinDate": "2026-12-20T18:51:34",
-      "lastOnline": "2026-12-27T07:01:17",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -535,8 +521,8 @@
       "comment": "",
       "joinDate": "2025-05-08T16:30:02",
       "originalJoinDate": "2025-01-21T09:21:41",
-      "lastOnline": "2026-12-26T18:55:28",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -579,34 +565,6 @@
       "originalJoinDate": "2026-03-12T16:55:58",
       "lastOnline": "2026-12-27T07:56:40",
       "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "Jake",
-      "account": "@glenn9966",
-      "rank": "Initiate",
-      "rankOrder": 1,
-      "class": "Barbarian",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-12-21T19:29:19",
-      "originalJoinDate": "2026-12-20T18:51:34",
-      "lastOnline": "2026-12-27T06:59:09",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "dirk",
-      "account": "@glenn9966",
-      "rank": "Initiate",
-      "rankOrder": 1,
-      "class": "Cleric",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-12-23T13:32:56",
-      "originalJoinDate": "2026-12-20T18:51:34",
-      "lastOnline": null,
-      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -750,20 +708,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "undenson",
-      "account": "@glenn9966",
-      "rank": "Initiate",
-      "rankOrder": 1,
-      "class": "Paladin",
-      "level": "20",
-      "comment": "down for anything pls inv :)",
-      "joinDate": "2026-12-20T22:01:30",
-      "originalJoinDate": "2026-12-20T18:51:34",
-      "lastOnline": "2026-12-27T08:48:00",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Yggdrasil",
       "account": "@kreatch",
       "rank": "Veteran",
@@ -802,20 +746,6 @@
       "joinDate": "2026-09-29T11:36:33",
       "originalJoinDate": "2026-09-29T11:36:33",
       "lastOnline": "2026-12-27T05:09:06",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
-      "name": "lance",
-      "account": "@glenn9966",
-      "rank": "Initiate",
-      "rankOrder": 1,
-      "class": "Ranger",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-12-26T20:39:15",
-      "originalJoinDate": "2026-12-20T18:51:34",
-      "lastOnline": "2026-12-27T08:43:48",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1347,8 +1277,8 @@
       "comment": "",
       "joinDate": "2026-12-24T06:29:41",
       "originalJoinDate": "2026-04-21T12:36:14",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-27T08:57:36",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4189,8 +4119,8 @@
       "comment": "",
       "joinDate": "2026-10-22T19:52:33",
       "originalJoinDate": "2026-06-04T15:29:23",
-      "lastOnline": "2026-12-26T14:48:10",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4595,7 +4525,7 @@
       "comment": "",
       "joinDate": "2026-09-12T00:12:12",
       "originalJoinDate": "2026-06-04T15:29:23",
-      "lastOnline": "2026-12-26T14:49:01",
+      "lastOnline": "2026-12-27T08:57:46",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4637,8 +4567,8 @@
       "comment": "",
       "joinDate": "2026-10-13T21:57:23",
       "originalJoinDate": "2026-10-13T21:57:23",
-      "lastOnline": "2026-12-27T05:12:12",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4693,7 +4623,7 @@
       "comment": "",
       "joinDate": "2026-09-19T23:22:05",
       "originalJoinDate": "2026-06-04T15:29:23",
-      "lastOnline": "2026-12-26T14:49:16",
+      "lastOnline": "2026-12-27T08:58:04",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4987,8 +4917,8 @@
       "comment": "",
       "joinDate": "2026-12-19T12:49:12",
       "originalJoinDate": "2026-12-19T12:49:12",
-      "lastOnline": "2026-12-26T12:20:08",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -5007,6 +4937,31 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-27T09:04:07",
+      "kind": "exit",
+      "text": "lance@glenn9966 has left the guild"
+    },
+    {
+      "date": "2026-12-27T09:03:07",
+      "kind": "exit",
+      "text": "undenson@glenn9966 has left the guild"
+    },
+    {
+      "date": "2026-12-27T09:02:36",
+      "kind": "exit",
+      "text": "Jake@glenn9966 has left the guild"
+    },
+    {
+      "date": "2026-12-27T09:02:11",
+      "kind": "exit",
+      "text": "albion@glenn9966 has left the guild"
+    },
+    {
+      "date": "2026-12-27T09:01:49",
+      "kind": "exit",
+      "text": "dirk@glenn9966 has left the guild"
+    },
     {
       "date": "2026-12-26T22:57:45",
       "kind": "rank",
