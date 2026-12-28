@@ -240,6 +240,26 @@
       "endDate": "2027-01-03",
       "startTime": "23:22",
       "endTime": "23:22"
+    },
+    {
+      "name": "2x Currency: Dread Ring",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-28"
+    },
+    {
+      "name": "2x Guild Marks",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-28"
+    },
+    {
+      "name": "2x Influence",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-28"
+    },
+    {
+      "name": "2x Shards of Power",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-28"
     }
   ]
 }
