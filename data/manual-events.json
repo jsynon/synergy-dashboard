@@ -26,12 +26,12 @@
       "endDate": "2026-11-17"
     },
     {
-      "name": "Of Minds and Madness \u2013 Last Chance!",
+      "name": "Of Minds and Madness – Last Chance!",
       "startDate": "2026-11-17",
       "endDate": "2026-11-25"
     },
     {
-      "name": "Monoliths of Madness \u2013 Last Chance!",
+      "name": "Monoliths of Madness – Last Chance!",
       "startDate": "2026-11-24",
       "endDate": "2026-12-01"
     },
@@ -233,6 +233,13 @@
       "endDate": "2026-12-27",
       "startTime": "20:37",
       "endTime": "20:37"
+    },
+    {
+      "name": "Mysterious Merchant at Stronghold",
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-03",
+      "startTime": "23:22",
+      "endTime": "23:22"
     }
   ]
 }
