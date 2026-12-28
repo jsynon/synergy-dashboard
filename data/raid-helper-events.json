@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:10:25.822Z",
+  "generatedAt": "2026-12-28T19:05:47.056Z",
   "channelsScanned": 94,
   "channelsUnreadable": [],
   "messagesScanned": 3405,
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **5**\n<:TimeX:1124529972883767398> __<t:1798495200:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **9** (+1)\n<:TimeX:1124529972883767398> __<t:1798495200:t>__",
               "inline": true
             },
             {
@@ -36,7 +36,7 @@
             },
             {
               "name": "‎",
-              "value": "<:Tank:878310168289505301>   **__Tank__ (1)**\n<:Tank:878310168289505301> `1` **crisem97**",
+              "value": "<:Tank:878310168289505301>   **__Tank__ (2)**\n<:Tank:878310168289505301> `1` **crisem97**\n<:Tank:878310168289505301> `9` **Unknown Oath**",
               "inline": true
             },
             {
@@ -46,8 +46,23 @@
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (2)**\n<:Ranged:592446395596931072> `2` **Jade Providance/J**\n<:Ranged:592446395596931072> `4` **paranoidgnome**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (4)**\n<:Ranged:592446395596931072> `2` **Jade Providance/J**\n<:Ranged:592446395596931072> `4` **paranoidgnome**\n<:Ranged:592446395596931072> `6` **Mepikchulite**\n<:Ranged:592446395596931072> `7` **Amaya**",
               "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `10` **Elanor**",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Bench:1551909915155767378> Bench (1) : <:Support:878310168344035338> `11` **Paks/Bellator**",
+              "inline": false
+            },
+            {
+              "name": "‎",
+              "value": "<:Absence:1551910028926124052> Absence (1) :  `8` **Strider.hyperloam**",
+              "inline": false
             },
             {
               "name": "‎",
@@ -199,7 +214,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **7**\n<:TimeX:1124529972883767398> __<t:1798570800:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **9** (+1)\n<:TimeX:1124529972883767398> __<t:1798570800:t>__",
               "inline": true
             },
             {
@@ -214,7 +229,7 @@
             },
             {
               "name": "‎",
-              "value": "<:Melee:734439523328720913>   **__Melee__ (1)**\n<:Melee:734439523328720913> `7` **Vithka@skeet8**",
+              "value": "<:Melee:734439523328720913>   **__Melee__ (2)**\n<:Melee:734439523328720913> `7` **Vithka@skeet8**\n<:Melee:734439523328720913> `10` **Guardian Ang**",
               "inline": true
             },
             {
@@ -224,8 +239,13 @@
             },
             {
               "name": "‎",
-              "value": "<:Healer:898011741735235645>   **__Healer__ (1)**\n<:Healer:898011741735235645> `4` **golisek**",
+              "value": "<:Healer:898011741735235645>   **__Healer__ (2)**\n<:Healer:898011741735235645> `4` **golisek**\n<:Healer:898011741735235645> `9` **Strider.hyperl**",
               "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Tentative:1551909992901378171> Tentative (1) : <:Tank:878310168289505301> `8` **thorhammern**",
+              "inline": false
             },
             {
               "name": "‎",
@@ -382,10 +402,15 @@
       "organizer": "crisem97",
       "participants": [
         "crisem97",
+        "Unknown Oath",
         "Ruzzous",
         "Vithka@skeet803",
         "Jade Providance/J",
-        "paranoidgnome"
+        "paranoidgnome",
+        "Mepikchulite",
+        "Amaya",
+        "Elanor",
+        "Strider.hyperloam"
       ]
     },
     {
@@ -400,11 +425,13 @@
       "participants": [
         "crisem97",
         "Vithka@skeet8",
+        "Guardian Ang",
         "Elanor",
         "Flo",
         "Jade Providan",
         "paranoidgnom",
-        "golisek"
+        "golisek",
+        "Strider.hyperl"
       ]
     },
     {
