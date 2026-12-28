@@ -145,7 +145,11 @@
         });
         return moves;
       };
-      const bank = snapshot.bankEvents || [];
+      // Bank items only rank current guild members: a departed
+      // member's deposits stay in the log, but they no longer
+      // compete on the ticker.
+      const bank = (snapshot.bankEvents || []).filter((event) =>
+        displayNames.has(String(event.account || "").trim().toLowerCase()));
       // The guild leader's bank record starts over on this date,
       // here as on the Achievements boards: before it, his deposits
       // stocked the bank with a departed member's donated items, so
