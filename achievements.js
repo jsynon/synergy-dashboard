@@ -171,14 +171,22 @@ function bankBoardCounts(event) {
   return when ? when >= LEADER_BANK_START : false;
 }
 
+
+// Bank boards only rank current guild members: a departed member's
+// deposits stay in the log, but they no longer compete.
+function currentMemberAccounts(snapshot) {
+  return new Set(groupRosterByAccount(snapshot.roster).keys());
+}
+
 function buildBenefactor(snapshot) {
   const moves = bankMoveDeposits(snapshot.bankEvents || []);
+  const currentMembers = currentMemberAccounts(snapshot);
   const depositsByAccount = new Map();
   for (const event of snapshot.bankEvents || []) {
     if (event.action !== "deposit") continue;
     if (moves.has(event)) continue;
     const key = String(event.account || "").trim().toLowerCase();
-    if (!key) continue;
+    if (!key || !currentMembers.has(key)) continue;
     if (!bankBoardCounts(event)) continue;
     if (!depositsByAccount.has(key)) {
       depositsByAccount.set(key, { account: event.account, count: 0, players: new Map(), first: null });
@@ -219,6 +227,7 @@ function buildHighRoller(snapshot) {
   // out is not counted as given. Withdrawing gold the account
   // never deposited changes nothing.
   const totalsByAccount = new Map();
+  const currentMembers = currentMemberAccounts(snapshot);
   const ordered = (snapshot.bankEvents || [])
     .map((event) => [event, parseDate(event.date)])
     .filter((pair) => pair[1])
@@ -226,7 +235,7 @@ function buildHighRoller(snapshot) {
   for (const [event, when] of ordered) {
     if (String(event.item || "").trim().toLowerCase() !== "copper") continue;
     const key = String(event.account || "").trim().toLowerCase();
-    if (!key) continue;
+    if (!key || !currentMembers.has(key)) continue;
     if (!bankBoardCounts(event)) continue;
     const amount = Number(event.amount) || 0;
     if (amount <= 0) continue;
