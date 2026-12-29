@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T19:05:47.056Z",
+  "generatedAt": "2026-12-29T02:26:48.059Z",
   "channelsScanned": 94,
   "channelsUnreadable": [],
-  "messagesScanned": 3405,
+  "messagesScanned": 3409,
   "postsFound": 146,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -17,21 +17,21 @@
         {
           "type": "rich",
           "description": "**<:L:675573195704631296> <:A:675573195029479424> <:T:675573195436326923> <:E:675573195243388930> <:empty:592384590375550976> <:A:675573195029479424> <:D:675573194890936341> <:P:675573195797037057> **\n\nadp",
-          "color": 7419530,
+          "color": 16711680,
           "fields": [
             {
               "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> crisem97\n<:DateX:1124529967611523272> __<t:1798495200:D>__",
+              "value": "<:LeaderX:1124529969926779050> crisem97\n<:Date:593930359985405983> __<t:1798495200:D>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **9** (+1)\n<:TimeX:1124529972883767398> __<t:1798495200:t>__",
+              "value": "<:SignUps:593930418932285440> **9** (+1)\n<:Time:593930235658108939> __<t:1798495200:t>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1798495200:R>__",
+              "value": "⠀\n<:Countdown:858794526176444467> __<t:1798495200:R>__",
               "inline": true
             },
             {
@@ -70,7 +70,7 @@
               "inline": false
             }
           ],
-          "content_scan_version": 0
+          "content_scan_version": 4
         }
       ],
       "components": [
@@ -79,119 +79,55 @@
           "id": 1,
           "components": [
             {
-              "type": 2,
+              "type": 3,
               "id": 2,
-              "custom_id": "event-878310168289505301-1",
-              "style": 1,
-              "label": "Tank",
-              "emoji": {
-                "id": "878310168289505301",
-                "name": "Tank"
-              }
-            },
-            {
-              "type": 2,
-              "id": 3,
-              "custom_id": "event-734439523328720913-2",
-              "style": 1,
-              "label": "Melee",
-              "emoji": {
-                "id": "734439523328720913",
-                "name": "Melee"
-              }
-            },
-            {
-              "type": 2,
-              "id": 4,
-              "custom_id": "event-592446395596931072-3",
-              "style": 1,
-              "label": "Ranged",
-              "emoji": {
-                "id": "592446395596931072",
-                "name": "Ranged"
-              }
-            },
-            {
-              "type": 2,
-              "id": 5,
-              "custom_id": "event-898011741735235645-4",
-              "style": 1,
-              "label": "Healer",
-              "emoji": {
-                "id": "898011741735235645",
-                "name": "Healer"
-              }
-            },
-            {
-              "type": 2,
-              "id": 6,
-              "custom_id": "event-878310168344035338-5",
-              "style": 1,
-              "label": "Support",
-              "emoji": {
-                "id": "878310168344035338",
-                "name": "Support"
-              }
-            }
-          ]
-        },
-        {
-          "type": 1,
-          "id": 7,
-          "components": [
-            {
-              "type": 2,
-              "id": 8,
-              "custom_id": "event-1551909915155767378-6",
-              "style": 2,
-              "label": "Bench",
-              "emoji": {
-                "id": "1551909915155767378",
-                "name": "Bench"
-              }
-            },
-            {
-              "type": 2,
-              "id": 9,
-              "custom_id": "event-1551909947820998698-7",
-              "style": 2,
-              "label": "Late",
-              "emoji": {
-                "id": "1551909947820998698",
-                "name": "Late"
-              }
-            },
-            {
-              "type": 2,
-              "id": 10,
-              "custom_id": "event-1551909992901378171-8",
-              "style": 2,
-              "label": "Tentative",
-              "emoji": {
-                "id": "1551909992901378171",
-                "name": "Tentative"
-              }
-            },
-            {
-              "type": 2,
-              "id": 11,
-              "custom_id": "event-1551910028926124052-9",
-              "style": 2,
-              "label": "Absence",
-              "emoji": {
-                "id": "1551910028926124052",
-                "name": "Absence"
-              }
-            },
-            {
-              "type": 2,
-              "id": 12,
-              "custom_id": "signupsettings-1587060514020659273",
-              "style": 2,
-              "emoji": {
-                "id": "1199145171707772949",
-                "name": "Settings"
-              }
+              "custom_id": "event-1587060514020659273",
+              "placeholder": "This event is closed.",
+              "min_values": 1,
+              "max_values": 1,
+              "disabled": true,
+              "options": [
+                {
+                  "label": "Tank",
+                  "value": "878310168289505301-1",
+                  "emoji": {
+                    "id": "878310168289505301",
+                    "name": "Tank"
+                  }
+                },
+                {
+                  "label": "Melee",
+                  "value": "734439523328720913-2",
+                  "emoji": {
+                    "id": "734439523328720913",
+                    "name": "Melee"
+                  }
+                },
+                {
+                  "label": "Ranged",
+                  "value": "592446395596931072-3",
+                  "emoji": {
+                    "id": "592446395596931072",
+                    "name": "Ranged"
+                  }
+                },
+                {
+                  "label": "Healer",
+                  "value": "898011741735235645-4",
+                  "emoji": {
+                    "id": "898011741735235645",
+                    "name": "Healer"
+                  }
+                },
+                {
+                  "label": "Support",
+                  "value": "878310168344035338-5",
+                  "emoji": {
+                    "id": "878310168344035338",
+                    "name": "Support"
+                  }
+                }
+              ]
             }
           ]
         }
@@ -214,7 +150,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **9** (+1)\n<:TimeX:1124529972883767398> __<t:1798570800:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **10** (+2)\n<:TimeX:1124529972883767398> __<t:1798570800:t>__",
               "inline": true
             },
             {
@@ -234,13 +170,18 @@
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (4)**\n<:Ranged:592446395596931072> `1` **Elanor**\n<:Ranged:592446395596931072> `2` **Flo**\n<:Ranged:592446395596931072> `5` **Jade Providan**\n<:Ranged:592446395596931072> `6` **paranoidgnom**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (5)**\n<:Ranged:592446395596931072> `1` **Elanor**\n<:Ranged:592446395596931072> `2` **Flo**\n<:Ranged:592446395596931072> `5` **Jade Providan**\n<:Ranged:592446395596931072> `6` **paranoidgnom**\n<:Ranged:592446395596931072> `11` **Therai@whizz**",
               "inline": true
             },
             {
               "name": "‎",
               "value": "<:Healer:898011741735235645>   **__Healer__ (2)**\n<:Healer:898011741735235645> `4` **golisek**\n<:Healer:898011741735235645> `9` **Strider.hyperl**",
               "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Bench:1551909915155767378> Bench (1) : <:Tank:878310168289505301> `12` **Lardeson**",
+              "inline": false
             },
             {
               "name": "‎",
@@ -262,7 +203,8 @@
             "placeholder": "z0gGFIQJZpmNgoaEiYiokIYKaA==",
             "placeholder_version": 1,
             "flags": 0
-          }
+          },
+          "content_scan_version": 4
         }
       ],
       "components": [
@@ -430,6 +372,7 @@
         "Flo",
         "Jade Providan",
         "paranoidgnom",
+        "Therai@whizz",
         "golisek",
         "Strider.hyperl"
       ]
@@ -3148,7 +3091,7 @@
     "lastFullScanAt": "2026-12-28T03:22:13.303Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1586827251754729503"
+        "newestMessageId": "1587290705632690347"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3196,7 +3139,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1586827580583972905"
+        "newestMessageId": "1587256562269954149"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
@@ -3235,7 +3178,7 @@
         "newestMessageId": "1519914462109499424"
       },
       "1241255108205875252": {
-        "newestMessageId": "1586964619887644798"
+        "newestMessageId": "1587289462776406098"
       },
       "1245330593261162497": {
         "newestMessageId": "1414027790038073354"
@@ -3427,7 +3370,7 @@
         "newestMessageId": "1586502241630822480"
       },
       "1582841357825872075": {
-        "newestMessageId": "1586076597545336833"
+        "newestMessageId": "1587260083966836867"
       }
     }
   }
