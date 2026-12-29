@@ -1,9 +1,30 @@
 {
   "source": "https://www.playneverwinter.com/en/news",
   "api": "https://api.arcgames.com/v1.0/games/nw/news",
-  "generatedAt": "2026-12-21T19:00:25.065Z",
+  "generatedAt": "2026-12-29T18:51:57.354Z",
   "count": 100,
   "articles": [
+    {
+      "id": "11583920",
+      "title": "Beneath Sleeping Ice Battle Pass - Phase 2",
+      "summary": "Phase 2 of the Battle Pass is starting soon!",
+      "date": "2026-12-29",
+      "url": "https://www.playneverwinter.com/en/news-details/11583920",
+      "image": "https://pwimages-a.akamaihd.net/arc/08/c3/08c34bb25a69b3b736f921eaa7676b931794308319.png",
+      "platforms": [
+        "pc",
+        "ps",
+        "xbox"
+      ],
+      "tags": [
+        "nw-launcher",
+        "nw-news",
+        "neverwinter",
+        "nw-events",
+        "nw-xbox",
+        "nw-playstation"
+      ]
+    },
     {
       "id": "11584463",
       "title": "25% Bonus Zen & Zen Sale",
@@ -2007,26 +2028,6 @@
         "nw-news",
         "neverwinter",
         "patch-notes",
-        "nw-xbox",
-        "nw-playstation"
-      ]
-    },
-    {
-      "id": "11579139",
-      "title": "2x Path of the Fallen Campaign Currency",
-      "summary": "Help restore a fallen angel’s divinity with 2x Path of the Fallen Campaign Currency.",
-      "date": "2025-12-15",
-      "url": "https://www.playneverwinter.com/en/news-details/11579139",
-      "image": "https://pwimages-a.akamaihd.net/arc/bd/7d/bd7d80f441103153b35534604434da451765794707.jpg",
-      "platforms": [
-        "pc",
-        "ps",
-        "xbox"
-      ],
-      "tags": [
-        "nw-launcher",
-        "nw-news",
-        "neverwinter",
         "nw-xbox",
         "nw-playstation"
       ]
