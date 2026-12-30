@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T16:11:40.824Z",
+  "generatedAt": "2026-12-30T22:08:44.826Z",
   "channelsScanned": 94,
   "channelsUnreadable": [],
-  "messagesScanned": 3418,
+  "messagesScanned": 3419,
   "postsFound": 147,
   "unparsedPosts": 5,
   "botAuthors": [
@@ -21,17 +21,17 @@
           "fields": [
             {
               "name": "‎",
-              "value": "<:LeaderX:1124529969926779050> Azazel@eatsomewaf\n<:DateX:1124529967611523272> __<t:1798904640:D>__",
+              "value": "<:LeaderX:1124529969926779050> Azazel@eatsomewaf\n<:DateX:1124529967611523272> __<t:1798948800:D>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **1**\n<:TimeX:1124529972883767398> __<t:1798904640:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **1** (+1)\n<:TimeX:1124529972883767398> __<t:1798948800:t>__",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1798904640:R>__",
+              "value": "⠀\n<:CountdownX:1124530049329139772> __<t:1798948800:R>__",
               "inline": true
             },
             {
@@ -41,7 +41,12 @@
             },
             {
               "name": "‎",
-              "value": "-# **[Web View](https://raid-helper.xyz/event/1587857971663077457)** | **[Comp](https://raid-helper.xyz/raidplan/1587857971663077457)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20270102T154400Z%2F20270102T154400Z&text=ASOD%20Training)** | [Premium](https://raid-helper.xyz/premium/)",
+              "value": "<:Tentative:1551909992901378171> Tentative (1) : <:Ranged:592446395596931072> `2` **Sakuya@aksa07**",
+              "inline": false
+            },
+            {
+              "name": "‎",
+              "value": "-# **[Web View](https://raid-helper.xyz/event/1587857971663077457)** | **[Comp](https://raid-helper.xyz/raidplan/1587857971663077457)** | **[Gcal](https://www.google.com/calendar/event?action=TEMPLATE&dates=20270103T040000Z%2F20270103T040000Z&text=ASOD%20Training)** | [Premium](https://raid-helper.xyz/premium/)",
               "inline": false
             }
           ],
@@ -54,7 +59,8 @@
             "placeholder": "0IkGE4SbV3WfelWI3K/mj5s=",
             "placeholder_version": 1,
             "flags": 0
-          }
+          },
+          "content_scan_version": 4
         }
       ],
       "components": [
@@ -458,7 +464,7 @@
       "postedAt": "2026-12-30T15:40:41.419000+00:00",
       "title": "ASOD TRAINING",
       "eventDate": "2027-01-02",
-      "eventStart": "2027-01-02T15:44:00.000Z",
+      "eventStart": "2027-01-03T04:00:00.000Z",
       "organizer": "Azazel@eatsomewaf",
       "participants": [
         "Azazel@eatso"
@@ -3273,7 +3279,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1587642331685724163"
+        "newestMessageId": "1587890391565213930"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
@@ -3450,7 +3456,7 @@
         "newestMessageId": "1477118793665876079"
       },
       "1477884396441964594": {
-        "newestMessageId": "1484397788287598662"
+        "newestMessageId": "1587894263419506770"
       },
       "1488674899546345522": {
         "newestMessageId": "1537304911614705756"
