@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:03:58+00:00",
+  "generatedAt": "2026-12-30T01:00:30+00:00",
   "accountCount": 146,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -243,8 +243,8 @@
       "comment": "Heals/DPS. +ASH/ADP/AJS",
       "joinDate": "2025-12-21T09:55:00",
       "originalJoinDate": "2025-12-21T09:55:00",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T16:58:58",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -257,7 +257,7 @@
       "comment": "returning player, relearning game",
       "joinDate": "2026-06-23T11:31:27",
       "originalJoinDate": "2026-06-23T11:31:27",
-      "lastOnline": "2026-12-29T15:53:27",
+      "lastOnline": "2026-12-29T18:40:52",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -271,7 +271,7 @@
       "comment": "",
       "joinDate": "2026-11-02T22:55:57",
       "originalJoinDate": "2026-06-23T11:31:27",
-      "lastOnline": "2026-12-29T12:57:10",
+      "lastOnline": "2026-12-29T17:30:07",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -383,8 +383,8 @@
       "comment": "+T for anything",
       "joinDate": "2025-03-28T05:27:03",
       "originalJoinDate": "2025-03-28T05:27:03",
-      "lastOnline": "2026-12-28T00:22:53",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -411,7 +411,7 @@
       "comment": "",
       "joinDate": "2026-04-21T13:37:22",
       "originalJoinDate": "2025-05-10T16:53:52",
-      "lastOnline": "2026-12-29T06:33:00",
+      "lastOnline": "2026-12-29T16:18:58",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -425,8 +425,8 @@
       "comment": "Tank, lemme at 'em",
       "joinDate": "2026-11-02T14:08:55",
       "originalJoinDate": "2026-03-26T16:56:50",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T16:32:25",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -439,7 +439,7 @@
       "comment": "",
       "joinDate": "2025-07-18T05:23:12",
       "originalJoinDate": "2025-05-10T16:53:52",
-      "lastOnline": "2026-12-29T06:32:30",
+      "lastOnline": "2026-12-29T16:18:29",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -453,7 +453,7 @@
       "comment": "",
       "joinDate": "2025-09-18T03:23:23",
       "originalJoinDate": "2025-09-18T03:23:23",
-      "lastOnline": "2026-12-29T11:56:42",
+      "lastOnline": "2026-12-29T19:09:59",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -467,8 +467,8 @@
       "comment": "asod, ash, mdwp, mtos",
       "joinDate": "2025-11-13T17:10:14",
       "originalJoinDate": "2025-11-13T17:10:14",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T18:04:36",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -523,7 +523,7 @@
       "comment": "",
       "joinDate": "2026-12-27T14:15:53",
       "originalJoinDate": "2026-12-27T14:14:15",
-      "lastOnline": "2026-12-29T13:43:46",
+      "lastOnline": "2026-12-29T17:43:48",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -593,7 +593,7 @@
       "comment": "August 2026",
       "joinDate": "2026-08-15T13:19:27",
       "originalJoinDate": "2026-08-15T13:19:27",
-      "lastOnline": "2026-12-29T13:13:23",
+      "lastOnline": "2026-12-29T18:09:10",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -663,7 +663,7 @@
       "comment": "op heals, Mio alt",
       "joinDate": "2026-07-04T15:51:57",
       "originalJoinDate": "2026-03-26T16:56:50",
-      "lastOnline": "2026-12-29T09:37:39",
+      "lastOnline": "2026-12-29T16:25:27",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -677,7 +677,7 @@
       "comment": "",
       "joinDate": "2026-11-24T21:06:36",
       "originalJoinDate": "2026-02-13T21:32:34",
-      "lastOnline": "2026-12-29T15:02:15",
+      "lastOnline": "2026-12-29T16:52:42",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -691,7 +691,7 @@
       "comment": "",
       "joinDate": "2026-12-12T21:36:54",
       "originalJoinDate": "2026-12-08T17:54:46",
-      "lastOnline": "2026-12-29T04:27:51",
+      "lastOnline": "2026-12-29T18:13:15",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -705,7 +705,7 @@
       "comment": "",
       "joinDate": "2026-12-22T20:20:33",
       "originalJoinDate": "2026-12-22T20:20:33",
-      "lastOnline": "2026-12-28T18:19:21",
+      "lastOnline": "2026-12-29T18:08:13",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -761,7 +761,7 @@
       "comment": "+heal AJS/MJS",
       "joinDate": "2026-09-29T11:36:33",
       "originalJoinDate": "2026-09-29T11:36:33",
-      "lastOnline": "2026-12-29T09:48:44",
+      "lastOnline": "2026-12-29T19:47:44",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -775,7 +775,7 @@
       "comment": "",
       "joinDate": "2026-10-10T17:44:05",
       "originalJoinDate": "2026-10-10T17:44:05",
-      "lastOnline": "2026-12-29T09:05:58",
+      "lastOnline": "2026-12-29T16:55:13",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -803,7 +803,7 @@
       "comment": "",
       "joinDate": "2026-09-29T21:20:52",
       "originalJoinDate": "2026-09-29T11:36:33",
-      "lastOnline": "2026-12-29T09:45:36",
+      "lastOnline": "2026-12-29T16:46:17",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -859,7 +859,7 @@
       "comment": "",
       "joinDate": "2026-05-04T23:55:56",
       "originalJoinDate": "2026-04-15T21:09:34",
-      "lastOnline": "2026-12-27T05:47:53",
+      "lastOnline": "2026-12-29T16:56:43",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -873,7 +873,7 @@
       "comment": "",
       "joinDate": "2026-11-22T16:26:02",
       "originalJoinDate": "2026-11-22T16:26:02",
-      "lastOnline": "2026-12-29T11:48:35",
+      "lastOnline": "2026-12-29T19:58:16",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -887,7 +887,7 @@
       "comment": "",
       "joinDate": "2026-04-15T21:09:34",
       "originalJoinDate": "2026-04-15T21:09:34",
-      "lastOnline": "2026-12-28T17:19:17",
+      "lastOnline": "2026-12-29T17:38:10",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -901,8 +901,8 @@
       "comment": "",
       "joinDate": "2026-02-19T21:26:28",
       "originalJoinDate": "2026-02-19T21:26:28",
-      "lastOnline": "2026-12-28T20:17:14",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -929,7 +929,7 @@
       "comment": "",
       "joinDate": "2026-12-25T21:53:50",
       "originalJoinDate": "2026-11-22T16:26:02",
-      "lastOnline": "2026-12-29T11:46:17",
+      "lastOnline": "2026-12-29T19:47:14",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -999,7 +999,7 @@
       "comment": "",
       "joinDate": "2026-09-29T21:21:56",
       "originalJoinDate": "2026-09-29T11:36:33",
-      "lastOnline": "2026-12-29T09:51:27",
+      "lastOnline": "2026-12-29T19:50:31",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1041,8 +1041,8 @@
       "comment": "",
       "joinDate": "2026-12-11T01:09:15",
       "originalJoinDate": "2026-11-30T14:25:26",
-      "lastOnline": "2026-12-29T01:59:41",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1055,8 +1055,8 @@
       "comment": "",
       "joinDate": "2026-10-25T13:11:02",
       "originalJoinDate": "2026-04-27T23:26:27",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T17:20:03",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1097,8 +1097,8 @@
       "comment": "",
       "joinDate": "2026-12-27T14:14:15",
       "originalJoinDate": "2026-12-27T14:14:15",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T17:38:36",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1125,7 +1125,7 @@
       "comment": "",
       "joinDate": "2026-01-06T09:07:01",
       "originalJoinDate": "2026-01-06T09:07:01",
-      "lastOnline": "2026-12-29T12:38:56",
+      "lastOnline": "2026-12-29T17:49:24",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1167,7 +1167,7 @@
       "comment": "",
       "joinDate": "2026-01-06T09:11:29",
       "originalJoinDate": "2026-01-06T09:07:01",
-      "lastOnline": "2026-12-29T12:47:47",
+      "lastOnline": "2026-12-29T17:49:10",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1237,7 +1237,7 @@
       "comment": "",
       "joinDate": "2026-01-06T09:12:02",
       "originalJoinDate": "2026-01-06T09:07:01",
-      "lastOnline": "2026-12-29T12:37:33",
+      "lastOnline": "2026-12-29T17:48:59",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1265,8 +1265,8 @@
       "comment": "ASH,ADP & AJS",
       "joinDate": "2025-12-22T20:05:08",
       "originalJoinDate": "2025-12-21T09:55:00",
-      "lastOnline": "2026-12-29T15:59:03",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1293,8 +1293,8 @@
       "comment": "",
       "joinDate": "2026-12-26T22:57:14",
       "originalJoinDate": "2026-09-29T12:12:43",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T19:29:14",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1307,7 +1307,7 @@
       "comment": "",
       "joinDate": "2024-06-12T12:09:06",
       "originalJoinDate": "2024-06-12T12:09:06",
-      "lastOnline": "2026-12-29T15:26:01",
+      "lastOnline": "2026-12-29T19:33:32",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1349,8 +1349,8 @@
       "comment": "",
       "joinDate": "2026-12-02T14:46:16",
       "originalJoinDate": "2026-12-02T14:46:16",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T16:16:17",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1405,7 +1405,7 @@
       "comment": "",
       "joinDate": "2026-04-01T00:43:23",
       "originalJoinDate": "2026-04-01T00:43:23",
-      "lastOnline": "2026-12-28T22:09:06",
+      "lastOnline": "2026-12-29T18:29:38",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1433,7 +1433,7 @@
       "comment": "123k",
       "joinDate": "2026-07-31T21:15:45",
       "originalJoinDate": "2026-07-31T21:15:45",
-      "lastOnline": "2026-12-29T12:45:52",
+      "lastOnline": "2026-12-29T18:41:17",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1447,8 +1447,8 @@
       "comment": "",
       "joinDate": "2026-02-01T16:51:52",
       "originalJoinDate": "2026-02-01T16:51:52",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T19:06:38",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1461,7 +1461,7 @@
       "comment": "",
       "joinDate": "2026-01-31T18:55:48",
       "originalJoinDate": "2026-01-31T18:55:48",
-      "lastOnline": "2026-12-29T09:34:43",
+      "lastOnline": "2026-12-29T16:59:25",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1489,7 +1489,7 @@
       "comment": "",
       "joinDate": "2026-08-13T00:06:00",
       "originalJoinDate": "2026-01-18T14:34:53",
-      "lastOnline": "2026-12-28T23:23:21",
+      "lastOnline": "2026-12-29T19:54:06",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1573,7 +1573,7 @@
       "comment": "",
       "joinDate": "2026-04-26T00:23:52",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": "2026-12-29T15:39:26",
+      "lastOnline": "2026-12-29T17:54:25",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1601,7 +1601,7 @@
       "comment": "",
       "joinDate": "2026-11-14T16:14:22",
       "originalJoinDate": "2026-11-14T16:14:22",
-      "lastOnline": "2026-12-29T04:19:01",
+      "lastOnline": "2026-12-29T19:00:36",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1615,7 +1615,7 @@
       "comment": "",
       "joinDate": "2026-05-02T14:17:53",
       "originalJoinDate": "2026-05-02T14:13:43",
-      "lastOnline": "2026-12-27T17:42:21",
+      "lastOnline": "2026-12-29T19:30:47",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1629,7 +1629,7 @@
       "comment": "",
       "joinDate": "2025-09-23T14:46:50",
       "originalJoinDate": "2025-09-23T14:46:50",
-      "lastOnline": "2026-12-29T06:56:53",
+      "lastOnline": "2026-12-29T17:37:35",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1657,7 +1657,7 @@
       "comment": "",
       "joinDate": "2026-05-02T14:19:03",
       "originalJoinDate": "2026-05-02T14:13:43",
-      "lastOnline": "2026-12-27T17:48:07",
+      "lastOnline": "2026-12-29T19:33:07",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1685,7 +1685,7 @@
       "comment": "",
       "joinDate": "2026-05-09T13:12:08",
       "originalJoinDate": "2026-02-13T09:40:40",
-      "lastOnline": "2026-12-28T13:01:59",
+      "lastOnline": "2026-12-29T19:26:37",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1699,7 +1699,7 @@
       "comment": "",
       "joinDate": "2026-11-27T22:22:12",
       "originalJoinDate": "2026-11-27T22:22:12",
-      "lastOnline": "2026-12-28T20:28:38",
+      "lastOnline": "2026-12-29T19:16:57",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1783,8 +1783,8 @@
       "comment": "ASH/ADP/AJS/MJS",
       "joinDate": "2026-04-26T16:02:22",
       "originalJoinDate": "2026-04-26T16:02:22",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T16:10:03",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1839,7 +1839,7 @@
       "comment": "",
       "joinDate": "2026-12-25T02:54:08",
       "originalJoinDate": "2026-12-25T02:54:08",
-      "lastOnline": "2026-12-29T01:49:02",
+      "lastOnline": "2026-12-29T19:35:33",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1867,8 +1867,8 @@
       "comment": "",
       "joinDate": "2026-12-08T17:54:46",
       "originalJoinDate": "2026-12-08T17:54:46",
-      "lastOnline": "2026-12-29T04:02:39",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1909,7 +1909,7 @@
       "comment": "",
       "joinDate": "2026-05-02T14:17:06",
       "originalJoinDate": "2026-05-02T14:13:43",
-      "lastOnline": "2026-12-27T00:46:26",
+      "lastOnline": "2026-12-29T19:31:45",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1937,8 +1937,8 @@
       "comment": "",
       "joinDate": "2026-12-25T14:45:41",
       "originalJoinDate": "2026-12-19T23:59:04",
-      "lastOnline": "2026-12-29T06:05:25",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1951,7 +1951,7 @@
       "comment": "",
       "joinDate": "2026-11-03T13:22:52",
       "originalJoinDate": "2026-02-13T09:40:40",
-      "lastOnline": "2026-12-28T13:03:22",
+      "lastOnline": "2026-12-29T19:29:25",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2049,7 +2049,7 @@
       "comment": "Evilyn's baby boy ^^",
       "joinDate": "2026-07-02T13:21:49",
       "originalJoinDate": "2026-02-13T09:40:40",
-      "lastOnline": "2026-12-28T13:00:46",
+      "lastOnline": "2026-12-29T19:49:20",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2063,7 +2063,7 @@
       "comment": "",
       "joinDate": "2026-10-02T11:48:36",
       "originalJoinDate": "2026-02-13T09:40:40",
-      "lastOnline": "2026-12-28T13:06:36",
+      "lastOnline": "2026-12-29T19:51:11",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2105,8 +2105,8 @@
       "comment": "",
       "joinDate": "2026-02-14T17:25:59",
       "originalJoinDate": "2026-02-14T17:25:59",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T19:46:02",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -2133,7 +2133,7 @@
       "comment": "+msh +mjs +mdp",
       "joinDate": "2026-02-13T09:40:40",
       "originalJoinDate": "2026-02-13T09:40:40",
-      "lastOnline": "2026-12-28T14:15:34",
+      "lastOnline": "2026-12-29T19:21:32",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2189,8 +2189,8 @@
       "comment": "",
       "joinDate": "2026-11-16T14:47:25",
       "originalJoinDate": "2026-11-16T14:47:25",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T17:23:45",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -2203,7 +2203,7 @@
       "comment": "",
       "joinDate": "2026-02-13T09:47:34",
       "originalJoinDate": "2026-02-13T09:40:40",
-      "lastOnline": "2026-12-28T13:09:22",
+      "lastOnline": "2026-12-29T19:26:06",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2231,7 +2231,7 @@
       "comment": "",
       "joinDate": "2026-09-02T21:33:01",
       "originalJoinDate": "2026-04-27T23:26:27",
-      "lastOnline": "2026-12-29T14:22:12",
+      "lastOnline": "2026-12-29T17:18:45",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2259,7 +2259,7 @@
       "comment": "",
       "joinDate": "2026-09-03T00:54:09",
       "originalJoinDate": "2026-04-27T23:26:27",
-      "lastOnline": "2026-12-29T15:59:24",
+      "lastOnline": "2026-12-29T17:18:17",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2371,7 +2371,7 @@
       "comment": "",
       "joinDate": "2025-06-20T13:58:03",
       "originalJoinDate": "2025-06-20T13:58:03",
-      "lastOnline": "2026-12-28T11:39:15",
+      "lastOnline": "2026-12-29T18:39:57",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2497,7 +2497,7 @@
       "comment": "",
       "joinDate": "2026-01-06T09:12:24",
       "originalJoinDate": "2026-01-06T09:07:01",
-      "lastOnline": "2026-12-29T12:38:22",
+      "lastOnline": "2026-12-29T17:47:33",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2595,7 +2595,7 @@
       "comment": "",
       "joinDate": "2025-05-19T16:07:13",
       "originalJoinDate": "2025-05-10T16:53:52",
-      "lastOnline": "2026-12-29T06:32:06",
+      "lastOnline": "2026-12-29T16:17:27",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2665,7 +2665,7 @@
       "comment": "mjs/msh/adp",
       "joinDate": "2026-11-15T19:14:58",
       "originalJoinDate": "2026-11-15T19:14:58",
-      "lastOnline": "2026-12-28T14:38:11",
+      "lastOnline": "2026-12-29T19:21:17",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2735,8 +2735,8 @@
       "comment": "+MSH",
       "joinDate": "2026-11-03T12:57:16",
       "originalJoinDate": "2025-05-15T00:00:00",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T17:53:44",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -2791,8 +2791,8 @@
       "comment": "",
       "joinDate": "2026-12-22T22:31:06",
       "originalJoinDate": "2026-12-22T22:31:06",
-      "lastOnline": "2026-12-29T15:55:31",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -3029,8 +3029,8 @@
       "comment": "MDP",
       "joinDate": "2026-09-29T12:12:43",
       "originalJoinDate": "2026-09-29T12:12:43",
-      "lastOnline": "2026-12-29T15:55:07",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -3071,8 +3071,8 @@
       "comment": "",
       "joinDate": "2025-03-15T15:18:46",
       "originalJoinDate": "2025-03-15T15:18:46",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T16:07:45",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3085,8 +3085,8 @@
       "comment": "",
       "joinDate": "2026-11-26T02:32:41",
       "originalJoinDate": "2026-02-13T21:32:34",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T16:36:49",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3099,8 +3099,8 @@
       "comment": "+tank rc/randoms (also fake healer xD)",
       "joinDate": "2026-02-13T09:43:57",
       "originalJoinDate": "2026-02-13T09:40:40",
-      "lastOnline": "2026-12-28T13:10:36",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -3393,8 +3393,8 @@
       "comment": "",
       "joinDate": "2026-12-12T22:07:43",
       "originalJoinDate": "2026-12-12T22:07:43",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T16:10:27",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3407,8 +3407,8 @@
       "comment": "",
       "joinDate": "2026-09-29T21:23:41",
       "originalJoinDate": "2026-09-29T11:36:33",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T16:12:33",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3421,8 +3421,8 @@
       "comment": "",
       "joinDate": "2026-12-22T23:59:37",
       "originalJoinDate": "2026-09-23T00:00:00",
-      "lastOnline": "2026-12-29T10:00:02",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -3463,7 +3463,7 @@
       "comment": "",
       "joinDate": "2026-06-27T20:20:48",
       "originalJoinDate": "2026-04-01T00:43:23",
-      "lastOnline": "2026-12-28T21:13:04",
+      "lastOnline": "2026-12-29T18:44:04",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3533,8 +3533,8 @@
       "comment": "MJS/MDP/MSH",
       "joinDate": "2026-11-22T16:20:40",
       "originalJoinDate": "2026-11-22T16:20:40",
-      "lastOnline": "2026-12-29T15:34:38",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -3575,7 +3575,7 @@
       "comment": "",
       "joinDate": "2026-05-25T11:06:52",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:37:32",
+      "lastOnline": "2026-12-29T18:33:04",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3589,7 +3589,7 @@
       "comment": "",
       "joinDate": "2026-04-01T22:32:11",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": "2026-12-29T15:39:37",
+      "lastOnline": "2026-12-29T18:00:52",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3603,7 +3603,7 @@
       "comment": "",
       "joinDate": "2026-04-01T22:31:59",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:38:04",
+      "lastOnline": "2026-12-29T18:35:14",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3631,7 +3631,7 @@
       "comment": "",
       "joinDate": "2026-04-25T19:26:56",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": "2026-12-29T15:39:49",
+      "lastOnline": "2026-12-29T18:04:13",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3645,7 +3645,7 @@
       "comment": "",
       "joinDate": "2026-05-13T18:07:34",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:38:34",
+      "lastOnline": "2026-12-29T18:36:08",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3757,7 +3757,7 @@
       "comment": "",
       "joinDate": "2026-04-27T11:54:32",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:38:45",
+      "lastOnline": "2026-12-29T18:37:44",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3771,7 +3771,7 @@
       "comment": "",
       "joinDate": "2026-04-30T22:35:34",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": "2026-12-29T15:40:01",
+      "lastOnline": "2026-12-29T18:23:17",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3785,7 +3785,7 @@
       "comment": "",
       "joinDate": "2026-05-07T23:29:45",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:38:55",
+      "lastOnline": "2026-12-29T18:38:33",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3813,7 +3813,7 @@
       "comment": "",
       "joinDate": "2026-04-26T20:41:12",
       "originalJoinDate": "2024-06-12T12:09:06",
-      "lastOnline": "2026-12-29T15:13:22",
+      "lastOnline": "2026-12-29T19:33:50",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3841,7 +3841,7 @@
       "comment": "",
       "joinDate": "2026-04-21T13:37:04",
       "originalJoinDate": "2025-05-10T16:53:52",
-      "lastOnline": "2026-12-29T06:31:49",
+      "lastOnline": "2026-12-29T16:17:56",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -3869,8 +3869,8 @@
       "comment": "",
       "joinDate": "2026-11-26T16:10:55",
       "originalJoinDate": "2026-11-14T17:37:54",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T18:51:10",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3981,7 +3981,7 @@
       "comment": "",
       "joinDate": "2026-05-03T18:49:18",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": "2026-12-29T15:40:14",
+      "lastOnline": "2026-12-29T18:25:48",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4079,7 +4079,7 @@
       "comment": "",
       "joinDate": "2026-05-02T14:13:43",
       "originalJoinDate": "2026-05-02T14:13:43",
-      "lastOnline": "2026-12-27T00:49:04",
+      "lastOnline": "2026-12-29T19:35:03",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4135,7 +4135,7 @@
       "comment": "",
       "joinDate": "2026-05-01T18:30:40",
       "originalJoinDate": "2026-05-01T18:30:40",
-      "lastOnline": "2026-12-28T13:16:52",
+      "lastOnline": "2026-12-29T16:05:36",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4191,7 +4191,7 @@
       "comment": "",
       "joinDate": "2026-05-10T15:29:46",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:39:08",
+      "lastOnline": "2026-12-29T18:39:10",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4205,7 +4205,7 @@
       "comment": "",
       "joinDate": "2026-05-10T23:23:05",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": "2026-12-29T15:40:31",
+      "lastOnline": "2026-12-29T18:30:01",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4219,8 +4219,8 @@
       "comment": "+ tank/dps + adp/mjs/mdwp/msod/msh",
       "joinDate": "2026-06-26T17:34:22",
       "originalJoinDate": "2026-06-26T17:34:22",
-      "lastOnline": "2026-12-29T15:10:21",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4289,8 +4289,8 @@
       "comment": "",
       "joinDate": "2026-11-03T22:53:50",
       "originalJoinDate": "2026-06-15T21:39:37",
-      "lastOnline": "2026-12-29T00:48:32",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4303,7 +4303,7 @@
       "comment": "",
       "joinDate": "2026-06-17T15:18:31",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:39:18",
+      "lastOnline": "2026-12-29T18:41:12",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4317,7 +4317,7 @@
       "comment": "",
       "joinDate": "2026-06-20T01:51:25",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:39:31",
+      "lastOnline": "2026-12-29T18:42:34",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4331,7 +4331,7 @@
       "comment": "",
       "joinDate": "2026-06-20T02:05:37",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": "2026-12-29T15:40:41",
+      "lastOnline": "2026-12-29T18:34:34",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4359,7 +4359,7 @@
       "comment": "",
       "joinDate": "2026-06-24T13:53:32",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:39:42",
+      "lastOnline": "2026-12-29T18:43:22",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4373,7 +4373,7 @@
       "comment": "",
       "joinDate": "2026-06-24T15:06:32",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": "2026-12-29T15:38:51",
+      "lastOnline": "2026-12-29T18:35:24",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4415,8 +4415,8 @@
       "comment": "",
       "joinDate": "2026-12-18T16:55:32",
       "originalJoinDate": "2026-12-18T16:55:32",
-      "lastOnline": "2026-12-29T15:51:36",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4527,7 +4527,7 @@
       "comment": "Orko/himen",
       "joinDate": "2026-12-12T04:08:38",
       "originalJoinDate": "2026-06-06T06:13:56",
-      "lastOnline": "2026-12-29T13:30:40",
+      "lastOnline": "2026-12-29T17:23:32",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4583,7 +4583,7 @@
       "comment": "The Big Iron",
       "joinDate": "2026-12-13T16:47:49",
       "originalJoinDate": "2026-12-13T16:47:49",
-      "lastOnline": "2026-12-29T05:21:29",
+      "lastOnline": "2026-12-29T19:42:35",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4611,8 +4611,8 @@
       "comment": "",
       "joinDate": "2026-10-13T21:57:23",
       "originalJoinDate": "2026-10-13T21:57:23",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T17:04:10",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4625,7 +4625,7 @@
       "comment": "",
       "joinDate": "2026-09-07T09:29:24",
       "originalJoinDate": "2026-04-01T22:32:11",
-      "lastOnline": "2026-12-29T15:39:12",
+      "lastOnline": "2026-12-29T18:37:22",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4639,7 +4639,7 @@
       "comment": "",
       "joinDate": "2026-09-07T09:31:27",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:39:54",
+      "lastOnline": "2026-12-29T18:45:15",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4653,7 +4653,7 @@
       "comment": "",
       "joinDate": "2026-12-06T15:59:14",
       "originalJoinDate": "2026-09-29T12:12:43",
-      "lastOnline": "2026-12-29T15:54:51",
+      "lastOnline": "2026-12-29T19:43:06",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4681,7 +4681,7 @@
       "comment": "",
       "joinDate": "2026-09-15T13:30:22",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:40:08",
+      "lastOnline": "2026-12-29T18:46:36",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4695,7 +4695,7 @@
       "comment": "IGLWarlock Alt",
       "joinDate": "2026-10-30T17:38:36",
       "originalJoinDate": "2026-09-29T12:12:43",
-      "lastOnline": "2026-12-29T15:56:35",
+      "lastOnline": "2026-12-29T19:41:16",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4765,7 +4765,7 @@
       "comment": "",
       "joinDate": "2026-12-03T17:01:22",
       "originalJoinDate": "2026-09-29T12:12:43",
-      "lastOnline": "2026-12-29T15:53:42",
+      "lastOnline": "2026-12-29T19:38:43",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4821,7 +4821,7 @@
       "comment": "",
       "joinDate": "2026-12-26T02:58:02",
       "originalJoinDate": "2026-12-26T02:58:02",
-      "lastOnline": "2026-12-28T20:26:15",
+      "lastOnline": "2026-12-29T19:30:53",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4877,8 +4877,8 @@
       "comment": "",
       "joinDate": "2026-12-13T16:51:28",
       "originalJoinDate": "2026-12-13T16:51:28",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-29T19:48:02",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4891,8 +4891,8 @@
       "comment": "",
       "joinDate": "2026-12-24T12:54:58",
       "originalJoinDate": "2026-12-24T12:54:58",
-      "lastOnline": "2026-12-28T22:33:15",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4905,7 +4905,7 @@
       "comment": "",
       "joinDate": "2026-11-30T14:23:52",
       "originalJoinDate": "2026-04-01T22:31:59",
-      "lastOnline": "2026-12-29T15:40:23",
+      "lastOnline": "2026-12-29T18:46:59",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -4933,8 +4933,8 @@
       "comment": "",
       "joinDate": "2026-12-06T20:12:36",
       "originalJoinDate": "2026-12-06T20:12:36",
-      "lastOnline": "2026-12-29T05:10:11",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -4961,7 +4961,7 @@
       "comment": "",
       "joinDate": "2026-12-19T12:49:12",
       "originalJoinDate": "2026-12-19T12:49:12",
-      "lastOnline": "2026-12-29T08:46:18",
+      "lastOnline": "2026-12-29T19:06:23",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -12408,6 +12408,150 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-29T19:42:09",
+      "player": "Yxunomei",
+      "account": "@kyo#1079",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Black Stallion",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-29T19:40:30",
+      "player": "Yxunomei",
+      "account": "@kyo#1079",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Black Owlbear",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-29T19:40:17",
+      "player": "Yxunomei",
+      "account": "@kyo#1079",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Rage Drake",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-29T19:40:05",
+      "player": "Yxunomei",
+      "account": "@kyo#1079",
+      "action": "withdraw",
+      "category": "Mounts",
+      "item": "Dawn Unicorn",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-29T18:38:03",
+      "player": "Amethyst Felis-Koit",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Jadeite",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-29T18:37:58",
+      "player": "Amethyst Felis-Koit",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Violet Diamond",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-29T18:21:02",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Jadeite",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-29T18:20:40",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "deposit",
+      "category": "Companions",
+      "item": "Cave Bear",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-29T18:20:36",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Cave Bear",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-29T18:20:33",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Companions",
+      "item": "Wererat Thief",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-29T18:20:32",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Companions",
+      "item": "Wererat Thief",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-29T18:20:18",
+      "player": "Emerald Acrux",
+      "account": "@wispling#1230",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Preservation Ward",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-29T16:31:55",
+      "player": "Pantomime",
+      "account": "@vaneth9",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Crafted Potion of Accuracy Rank 4, +1",
+      "amount": 3
+    },
+    {
+      "date": "2026-12-29T16:09:03",
+      "player": "Rusher",
+      "account": "@rusherzs13",
+      "action": "withdraw",
+      "category": "Fashion",
+      "item": "Bottle of Midnightlight Candle Glow Dye",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-29T16:08:29",
+      "player": "Rusher",
+      "account": "@rusherzs13",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Violet Diamond",
+      "amount": 4
+    },
+    {
+      "date": "2026-12-29T16:08:19",
+      "player": "Rusher",
+      "account": "@rusherzs13",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 400000
+    },
     {
       "date": "2026-12-29T15:45:17",
       "player": "Vicious Helltalon",
