@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:36:22+00:00",
+  "generatedAt": "2026-12-30T19:00:31+00:00",
   "accountCount": 145,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -12399,6 +12399,42 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-30T13:36:01",
+      "player": "Merky",
+      "account": "@Dammit_Donut#24914",
+      "action": "withdraw",
+      "category": "Boxes",
+      "item": "Encroaching Frost Lockbox",
+      "amount": 2
+    },
+    {
+      "date": "2026-12-30T13:35:46",
+      "player": "Merky",
+      "account": "@Dammit_Donut#24914",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Watermelon Sorbet",
+      "amount": 2
+    },
+    {
+      "date": "2026-12-30T13:35:31",
+      "player": "Merky",
+      "account": "@Dammit_Donut#24914",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 100000
+    },
+    {
+      "date": "2026-12-30T13:35:24",
+      "player": "Merky",
+      "account": "@Dammit_Donut#24914",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Violet Diamond",
+      "amount": 2
+    },
     {
       "date": "2026-12-30T09:31:36",
       "player": "Mingmamba",
