@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:00:30+00:00",
+  "generatedAt": "2026-12-30T02:33:43+00:00",
   "accountCount": 146,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -12408,6 +12408,33 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-29T21:25:57",
+      "player": "TiTuS",
+      "account": "@mariotitosteam#12335",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Jadeite",
+      "amount": 5
+    },
+    {
+      "date": "2026-12-29T21:25:25",
+      "player": "TiTuS",
+      "account": "@mariotitosteam#12335",
+      "action": "withdraw",
+      "category": "Other",
+      "item": "Copper",
+      "amount": 500000
+    },
+    {
+      "date": "2026-12-29T21:25:20",
+      "player": "TiTuS",
+      "account": "@mariotitosteam#12335",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Violet Diamond",
+      "amount": 5
+    },
     {
       "date": "2026-12-29T19:42:09",
       "player": "Yxunomei",
