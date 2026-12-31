@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T12:59:04+00:00",
-  "accountCount": 147,
+  "generatedAt": "2026-12-31T13:02:13+00:00",
+  "accountCount": 146,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
     "@acckund": "2026-08-26T01:34:35",
@@ -665,8 +665,8 @@
       "comment": "op heals, Mio alt",
       "joinDate": "2026-07-04T15:51:57",
       "originalJoinDate": "2026-03-26T16:56:50",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-31T07:59:56",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -4800,20 +4800,6 @@
       "leaveOfAbsence": false
     },
     {
-      "name": "Jancul",
-      "account": "@janculadeen",
-      "rank": "Wayfarer",
-      "rankOrder": 2,
-      "class": "Paladin",
-      "level": "20",
-      "comment": "",
-      "joinDate": "2026-10-30T13:46:08",
-      "originalJoinDate": "2026-10-30T13:46:08",
-      "lastOnline": "2026-12-17T11:40:08",
-      "onlineNow": false,
-      "leaveOfAbsence": false
-    },
-    {
       "name": "Lewis Hamilton",
       "account": "@mrpikachulite#37610",
       "rank": "Wayfarer",
@@ -5011,6 +4997,11 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-31T08:01:29",
+      "kind": "exit",
+      "text": "Jancul@janculadeen was kicked from the guild by Elanor@zorlonix"
+    },
     {
       "date": "2026-12-31T07:58:36",
       "kind": "rank",
