@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:08:44.826Z",
+  "generatedAt": "2026-12-31T02:01:50.695Z",
   "channelsScanned": 94,
   "channelsUnreadable": [],
   "messagesScanned": 3419,
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **1** (+1)\n<:TimeX:1124529972883767398> __<t:1798948800:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **2** (+1)\n<:TimeX:1124529972883767398> __<t:1798948800:t>__",
               "inline": true
             },
             {
@@ -37,6 +37,16 @@
             {
               "name": "‎",
               "value": "<:Tank:878310168289505301>   **__Tank__ (1)**\n<:Tank:878310168289505301> `1` **Azazel@eatso**",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (1)**\n<:Ranged:592446395596931072> `3` **Elanor**",
+              "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "‎",
               "inline": true
             },
             {
@@ -59,8 +69,7 @@
             "placeholder": "0IkGE4SbV3WfelWI3K/mj5s=",
             "placeholder_version": 1,
             "flags": 0
-          },
-          "content_scan_version": 4
+          }
         }
       ],
       "components": [
@@ -467,7 +476,8 @@
       "eventStart": "2027-01-03T04:00:00.000Z",
       "organizer": "Azazel@eatsomewaf",
       "participants": [
-        "Azazel@eatso"
+        "Azazel@eatso",
+        "Elanor"
       ]
     },
     {
@@ -3279,7 +3289,7 @@
         "newestMessageId": "1221563335489884321"
       },
       "1221578189697060987": {
-        "newestMessageId": "1587890391565213930"
+        "newestMessageId": "1587983052552929423"
       },
       "1221582518784884819": {
         "newestMessageId": "1225426527349379174"
@@ -3414,7 +3424,7 @@
         "newestMessageId": "1578064412101841108"
       },
       "1470322933766426715": {
-        "newestMessageId": "1585945923953893429"
+        "newestMessageId": "1588009614216269908"
       },
       "1475844331330863124": {
         "newestMessageId": "1558369854896209993"
