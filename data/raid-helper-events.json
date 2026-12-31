@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:01:50.695Z",
+  "generatedAt": "2026-12-31T02:46:45.826Z",
   "channelsScanned": 94,
   "channelsUnreadable": [],
   "messagesScanned": 3419,
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **2** (+1)\n<:TimeX:1124529972883767398> __<t:1798948800:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **3** (+1)\n<:TimeX:1124529972883767398> __<t:1798948800:t>__",
               "inline": true
             },
             {
@@ -36,7 +36,7 @@
             },
             {
               "name": "‎",
-              "value": "<:Tank:878310168289505301>   **__Tank__ (1)**\n<:Tank:878310168289505301> `1` **Azazel@eatso**",
+              "value": "<:Tank:878310168289505301>   **__Tank__ (2)**\n<:Tank:878310168289505301> `1` **Azazel@eatso**\n<:Tank:878310168289505301> `4` **Nithys**",
               "inline": true
             },
             {
@@ -477,6 +477,7 @@
       "organizer": "Azazel@eatsomewaf",
       "participants": [
         "Azazel@eatso",
+        "Nithys",
         "Elanor"
       ]
     },
