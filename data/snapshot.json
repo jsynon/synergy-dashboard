@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:36:55+00:00",
+  "generatedAt": "2026-12-31T12:59:04+00:00",
   "accountCount": 147,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -287,7 +287,7 @@
       "comment": "",
       "joinDate": "2025-03-31T09:32:35",
       "originalJoinDate": "2025-03-31T09:32:35",
-      "lastOnline": "2026-12-31T02:42:50",
+      "lastOnline": "2026-12-31T07:54:26",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -959,8 +959,8 @@
       "comment": "",
       "joinDate": "2024-06-28T15:43:16",
       "originalJoinDate": "2024-02-28T14:35:54",
-      "lastOnline": "2026-12-31T07:17:32",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -987,7 +987,7 @@
       "comment": "",
       "joinDate": "2026-09-05T15:40:50",
       "originalJoinDate": "2026-09-05T15:40:50",
-      "lastOnline": "2026-12-31T07:29:06",
+      "lastOnline": "2026-12-31T07:52:43",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1099,8 +1099,8 @@
       "comment": "",
       "joinDate": "2026-12-27T14:14:15",
       "originalJoinDate": "2026-12-27T14:14:15",
-      "lastOnline": "2026-12-31T07:04:01",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1197,7 +1197,7 @@
       "comment": "-AFK-",
       "joinDate": "2025-09-23T05:13:34",
       "originalJoinDate": "2025-09-23T05:13:34",
-      "lastOnline": "2026-12-31T06:42:14",
+      "lastOnline": "2026-12-31T07:42:27",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -1295,8 +1295,8 @@
       "comment": "",
       "joinDate": "2026-12-25T18:40:50",
       "originalJoinDate": "2026-12-25T18:40:50",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-31T07:44:37",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -1358,8 +1358,8 @@
     {
       "name": "Raven Blackthorpe",
       "account": "@phreakishone#1266",
-      "rank": "Initiate",
-      "rankOrder": 1,
+      "rank": "Wayfarer",
+      "rankOrder": 2,
       "class": "Warlock",
       "level": "20",
       "comment": "",
@@ -1575,8 +1575,8 @@
       "comment": "Sirina",
       "joinDate": "2026-06-26T05:52:23",
       "originalJoinDate": "2025-03-31T09:32:35",
-      "lastOnline": "2026-12-31T02:48:32",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -1953,8 +1953,8 @@
       "comment": "",
       "joinDate": "2026-12-25T14:45:41",
       "originalJoinDate": "2026-12-19T23:59:04",
-      "lastOnline": "2026-12-31T00:37:25",
-      "onlineNow": false,
+      "lastOnline": null,
+      "onlineNow": true,
       "leaveOfAbsence": false
     },
     {
@@ -2471,7 +2471,7 @@
       "comment": "ALMD/ASH/ASOD/MLMD/MSH/MSOD DPS",
       "joinDate": "2026-02-06T03:54:17",
       "originalJoinDate": "2026-02-06T03:54:17",
-      "lastOnline": "2026-12-30T14:09:25",
+      "lastOnline": "2026-12-31T07:42:59",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -2611,8 +2611,8 @@
       "comment": "",
       "joinDate": "2024-11-22T14:37:44",
       "originalJoinDate": "2024-11-22T14:36:51",
-      "lastOnline": null,
-      "onlineNow": true,
+      "lastOnline": "2026-12-31T07:53:14",
+      "onlineNow": false,
       "leaveOfAbsence": false
     },
     {
@@ -3171,7 +3171,7 @@
       "comment": "",
       "joinDate": "2025-12-18T08:55:07",
       "originalJoinDate": "2025-09-23T05:13:34",
-      "lastOnline": "2026-12-31T06:41:02",
+      "lastOnline": "2026-12-31T07:41:46",
       "onlineNow": false,
       "leaveOfAbsence": false
     },
@@ -5011,6 +5011,11 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-31T07:58:36",
+      "kind": "rank",
+      "text": "Raven Blackthorpe@phreakishone#1266's guild rank is now Wayfarer"
+    },
     {
       "date": "2026-12-31T07:34:03",
       "kind": "join",
