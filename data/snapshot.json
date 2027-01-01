@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:35:43+00:00",
+  "generatedAt": "2027-01-01T04:45:52+00:00",
   "accountCount": 147,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -12537,6 +12537,150 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2026-12-31T23:44:42",
+      "player": "Elanor",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Events",
+      "item": "Shard of Greater Empowerment",
+      "amount": 7
+    },
+    {
+      "date": "2026-12-31T23:39:30",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Events",
+      "item": "Genie's Gift",
+      "amount": 2
+    },
+    {
+      "date": "2026-12-31T23:39:12",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Crafted Potion of Power Rank 4, +1",
+      "amount": 2
+    },
+    {
+      "date": "2026-12-31T23:39:10",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Crafted Potion of Power Rank 4, +1",
+      "amount": 25
+    },
+    {
+      "date": "2026-12-31T23:37:57",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Fashion",
+      "item": "Bregan D'aerthe Soldier's Tunic",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-31T23:37:57",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Bregan D'aerthe Soldier's Tunic",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-31T23:37:55",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Fashion",
+      "item": "Covert Branche Restoration Shirt",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-31T23:37:55",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Covert Branche Restoration Shirt",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-31T23:37:54",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Fashion",
+      "item": "Splendid Northdark Breeches",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-31T23:37:54",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Splendid Northdark Breeches",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-31T23:37:08",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Misc",
+      "item": "Bregan D'aerthe Soldier's Tunic",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-31T23:37:08",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Supplies",
+      "item": "Bregan D'aerthe Soldier's Tunic",
+      "amount": 1
+    },
+    {
+      "date": "2026-12-31T23:37:04",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Watermelon Sorbet",
+      "amount": 49
+    },
+    {
+      "date": "2026-12-31T23:37:04",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "withdraw",
+      "category": "Misc",
+      "item": "Watermelon Sorbet",
+      "amount": 49
+    },
+    {
+      "date": "2026-12-31T23:36:20",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Shattered Diamond Shard",
+      "amount": 7
+    },
+    {
+      "date": "2026-12-31T23:35:58",
+      "player": "Rydark",
+      "account": "@zorlonix",
+      "action": "deposit",
+      "category": "Events",
+      "item": "Shard of Greater Empowerment",
+      "amount": 6
+    },
     {
       "date": "2026-12-31T23:33:17",
       "player": "Vicious Helltalon",
