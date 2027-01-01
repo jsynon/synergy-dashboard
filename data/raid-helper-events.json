@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:25:18.944Z",
+  "generatedAt": "2027-01-01T17:29:08.784Z",
   "channelsScanned": 93,
   "channelsUnreadable": [],
   "messagesScanned": 3395,
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **4** (+2)\n<:TimeX:1124529972883767398> __<t:1798948800:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **3** (+3)\n<:TimeX:1124529972883767398> __<t:1798948800:t>__",
               "inline": true
             },
             {
@@ -41,13 +41,18 @@
             },
             {
               "name": "‎",
-              "value": "<:Melee:734439523328720913>   **__Melee__ (1)**\n<:Melee:734439523328720913> `6` **Guardian Ang**",
+              "value": "<:Melee:734439523328720913>   **__Melee__ (1)**\n<:Melee:734439523328720913> `5` **Guardian Ang**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (2)**\n<:Ranged:592446395596931072> `3` **Elanor**\n<:Ranged:592446395596931072> `5` **Regdar**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (1)**\n<:Ranged:592446395596931072> `3` **Elanor**",
               "inline": true
+            },
+            {
+              "name": "‎",
+              "value": "<:Bench:1551909915155767378> Bench (1) : <:Ranged:592446395596931072> `6` **Regdar**",
+              "inline": false
             },
             {
               "name": "‎",
@@ -61,8 +66,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1445848335721435338/1587857899399684209/valkariel.jpg?ex=6b3871a8&is=6b372028&hm=26cb6f5b1898677ecd655b92f0d75c5861ca24d3e7080d168c2228d9b99ee356&",
-            "proxy_url": "https://media.discordapp.net/attachments/1445848335721435338/1587857899399684209/valkariel.jpg?ex=6b3871a8&is=6b372028&hm=26cb6f5b1898677ecd655b92f0d75c5861ca24d3e7080d168c2228d9b99ee356&",
+            "url": "https://cdn.discordapp.com/attachments/1445848335721435338/1587857899399684209/valkariel.jpg?ex=6b391a68&is=6b37c8e8&hm=a2dd017ea92207e282886445651dcc450dc9bf8557fd6cae091388a1909f50ba&",
+            "proxy_url": "https://media.discordapp.net/attachments/1445848335721435338/1587857899399684209/valkariel.jpg?ex=6b391a68&is=6b37c8e8&hm=a2dd017ea92207e282886445651dcc450dc9bf8557fd6cae091388a1909f50ba&",
             "width": 1163,
             "height": 522,
             "content_type": "image/jpeg",
@@ -392,8 +397,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1586945086329983130/da6d5ac7-4cb7-4f2b-8701-999528e19d32.webp?ex=6b386b48&is=6b3719c8&hm=4b8c8f4f20e35cfb0c78cfa0ff5c8d02c766e187cd4295203ab1e20085889174&",
-            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1586945086329983130/da6d5ac7-4cb7-4f2b-8701-999528e19d32.webp?ex=6b386b48&is=6b3719c8&hm=4b8c8f4f20e35cfb0c78cfa0ff5c8d02c766e187cd4295203ab1e20085889174&",
+            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1586945086329983130/da6d5ac7-4cb7-4f2b-8701-999528e19d32.webp?ex=6b391408&is=6b37c288&hm=f20b6d1dae0cfbd4f05febc005991990445efee763819b66e680646ff2252d8f&",
+            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1586945086329983130/da6d5ac7-4cb7-4f2b-8701-999528e19d32.webp?ex=6b391408&is=6b37c288&hm=f20b6d1dae0cfbd4f05febc005991990445efee763819b66e680646ff2252d8f&",
             "width": 2016,
             "height": 1152,
             "content_type": "image/webp",
@@ -478,8 +483,7 @@
       "participants": [
         "Azazel@eatso",
         "Guardian Ang",
-        "Elanor",
-        "Regdar"
+        "Elanor"
       ]
     },
     {
@@ -3243,13 +3247,13 @@
     "lastFullScanAt": "2026-12-31T16:46:10.524Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1588468404853932346"
+        "newestMessageId": "1588605493419704352"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
       },
       "1066433754249302137": {
-        "newestMessageId": "1588434197574324256"
+        "newestMessageId": "1588604872452743331"
       },
       "1076451546344194078": {
         "newestMessageId": "1573639011975700522"
