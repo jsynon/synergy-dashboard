@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:15:32+00:00",
+  "generatedAt": "2027-01-01T16:30:41+00:00",
   "accountCount": 146,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -5040,6 +5040,26 @@
     }
   ],
   "events": [
+    {
+      "date": "2027-01-01T11:29:20",
+      "kind": "exit",
+      "text": "Ruzzy@djscooter12#8602 was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2027-01-01T11:27:02",
+      "kind": "exit",
+      "text": "MALK1N@wolfraan was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2027-01-01T11:26:59",
+      "kind": "exit",
+      "text": "DARTHIIR@wolfraan was kicked from the guild by Elanor@zorlonix"
+    },
+    {
+      "date": "2027-01-01T11:21:30",
+      "kind": "exit",
+      "text": "Hadryl Kay'ron@almavarno was kicked from the guild by Elanor@zorlonix"
+    },
     {
       "date": "2027-01-01T10:14:11",
       "kind": "exit",
