@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:51:29+00:00",
+  "generatedAt": "2027-01-02T03:20:21+00:00",
   "accountCount": 144,
   "accountJoinDates": {
     "@12thluigi#56765": "2026-03-19T11:34:57",
@@ -12589,6 +12589,15 @@
     }
   ],
   "bankEvents": [
+    {
+      "date": "2027-01-01T21:14:01",
+      "player": "Vicious Helltalon",
+      "account": "@hellscrye",
+      "action": "deposit",
+      "category": "Supplies",
+      "item": "Shard of Empowerment",
+      "amount": 4
+    },
     {
       "date": "2027-01-01T18:10:15",
       "player": "Elanor",
