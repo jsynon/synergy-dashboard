@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:42:31.811Z",
+  "generatedAt": "2027-01-02T06:25:38.474Z",
   "channelsScanned": 93,
   "channelsUnreadable": [],
   "messagesScanned": 3395,
@@ -26,7 +26,7 @@
             },
             {
               "name": "‎",
-              "value": "<:SignUpsX:1124529971428339752> **4** (+3)\n<:TimeX:1124529972883767398> __<t:1798948800:t>__",
+              "value": "<:SignUpsX:1124529971428339752> **5** (+2)\n<:TimeX:1124529972883767398> __<t:1798948800:t>__",
               "inline": true
             },
             {
@@ -41,22 +41,22 @@
             },
             {
               "name": "‎",
-              "value": "<:Melee:734439523328720913>   **__Melee__ (1)**\n<:Melee:734439523328720913> `5` **Guardian Ang**",
+              "value": "<:Melee:734439523328720913>   **__Melee__ (1)**\n<:Melee:734439523328720913> `4` **Guardian Ang**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Ranged:592446395596931072>   **__Ranged__ (2)**\n<:Ranged:592446395596931072> `3` **Elanor**\n<:Ranged:592446395596931072> `7` **Carric**",
+              "value": "<:Ranged:592446395596931072>   **__Ranged__ (3)**\n<:Ranged:592446395596931072> `3` **Elanor**\n<:Ranged:592446395596931072> `6` **Carric**\n<:Ranged:592446395596931072> `7` **Hoss (kara)(k**",
               "inline": true
             },
             {
               "name": "‎",
-              "value": "<:Bench:1551909915155767378> Bench (1) : <:Ranged:592446395596931072> `6` **Regdar**",
+              "value": "<:Bench:1551909915155767378> Bench (1) : <:Ranged:592446395596931072> `5` **Regdar**",
               "inline": false
             },
             {
               "name": "‎",
-              "value": "<:Tentative:1551909992901378171> Tentative (2) : <:Ranged:592446395596931072> `2` **Sakuya@aksa07**, <:Tank:878310168289505301> `4` **Nithys**",
+              "value": "<:Tentative:1551909992901378171> Tentative (1) : <:Ranged:592446395596931072> `2` **Sakuya@aksa07**\n<:Absence:1551910028926124052> Absence (1) :  `8` **Nithys**",
               "inline": false
             },
             {
@@ -66,8 +66,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1445848335721435338/1587857899399684209/valkariel.jpg?ex=6b391a68&is=6b37c8e8&hm=a2dd017ea92207e282886445651dcc450dc9bf8557fd6cae091388a1909f50ba&",
-            "proxy_url": "https://media.discordapp.net/attachments/1445848335721435338/1587857899399684209/valkariel.jpg?ex=6b391a68&is=6b37c8e8&hm=a2dd017ea92207e282886445651dcc450dc9bf8557fd6cae091388a1909f50ba&",
+            "url": "https://cdn.discordapp.com/attachments/1445848335721435338/1587857899399684209/valkariel.jpg?ex=6b39c328&is=6b3871a8&hm=6f02079672fedf80c7816de0fd14ba5609d2aefee858e53ad402b4ac9d2f4fac&",
+            "proxy_url": "https://media.discordapp.net/attachments/1445848335721435338/1587857899399684209/valkariel.jpg?ex=6b39c328&is=6b3871a8&hm=6f02079672fedf80c7816de0fd14ba5609d2aefee858e53ad402b4ac9d2f4fac&",
             "width": 1163,
             "height": 522,
             "content_type": "image/jpeg",
@@ -397,8 +397,8 @@
             }
           ],
           "image": {
-            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1586945086329983130/da6d5ac7-4cb7-4f2b-8701-999528e19d32.webp?ex=6b391408&is=6b37c288&hm=f20b6d1dae0cfbd4f05febc005991990445efee763819b66e680646ff2252d8f&",
-            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1586945086329983130/da6d5ac7-4cb7-4f2b-8701-999528e19d32.webp?ex=6b391408&is=6b37c288&hm=f20b6d1dae0cfbd4f05febc005991990445efee763819b66e680646ff2252d8f&",
+            "url": "https://cdn.discordapp.com/attachments/1430627174234460300/1586945086329983130/da6d5ac7-4cb7-4f2b-8701-999528e19d32.webp?ex=6b39bcc8&is=6b386b48&hm=b43dd16da394020b19ccb189ab9fc449c32939943d8de065a9ab09204ed2da44&",
+            "proxy_url": "https://media.discordapp.net/attachments/1430627174234460300/1586945086329983130/da6d5ac7-4cb7-4f2b-8701-999528e19d32.webp?ex=6b39bcc8&is=6b386b48&hm=b43dd16da394020b19ccb189ab9fc449c32939943d8de065a9ab09204ed2da44&",
             "width": 2016,
             "height": 1152,
             "content_type": "image/webp",
@@ -484,7 +484,8 @@
         "Azazel@eatso",
         "Guardian Ang",
         "Elanor",
-        "Carric"
+        "Carric",
+        "Hoss (kara)(k"
       ]
     },
     {
@@ -3248,7 +3249,7 @@
     "lastFullScanAt": "2026-12-31T16:46:10.524Z",
     "channels": {
       "964991521524944959": {
-        "newestMessageId": "1588668439801765953"
+        "newestMessageId": "1588751209727135879"
       },
       "1056342825882624030": {
         "newestMessageId": "1422053821554753667"
@@ -3341,7 +3342,7 @@
         "newestMessageId": "1414027790038073354"
       },
       "1249849511103168573": {
-        "newestMessageId": "1586970028266365150"
+        "newestMessageId": "1588708341893304350"
       },
       "1309413801652650045": {
         "newestMessageId": "1309424181967847488"
